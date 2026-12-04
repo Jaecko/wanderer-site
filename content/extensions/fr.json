@@ -140,7 +140,6 @@
           "h2": "Peut-il trouver ce qui se vend sous le prix d'un marchand ?",
           "paragraphs": [
             "Oui, avec l'onglet Bonnes affaires. Ajoutez un objet en le déposant depuis vos sacs sur sa case, avec un Maj+clic, ou avec Ajouter aux bonnes affaires dans Vendre et Acheter. Tout chercher montre, pour chacun, combien se vendent sous le prix du marchand, ce qu'ils coûtent, ce que le marchand rend et votre gain.",
-            "L'achat est surveillé. Seul ce qui est sous le prix du marchand est proposé, jamais vos propres enchères. Tout acheter vérifie d'abord le prix final du jeu et n'achète rien s'il a bougé, même d'un cuivre ; puis il vous demande, avec le coût, ce que rend le marchand et le gain. Chez un marchand, un bouton au-dessus de sa fenêtre revend ce que vous avez acheté ainsi, et rien d'autre dans vos sacs.",
             "Un petit guide Pour commencer explique les deux façons de gagner de l'or à l'hôtel des ventes : revendre à un marchand, sans risque, et remettre un objet en vente plus cher, qui est un pari. Les risques de chacune y sont dits."
           ]
         },
@@ -150,7 +149,7 @@
           "paragraphs": [
             "Oui, avec l'onglet Équipement. Il lit tout l'hôtel des ventes d'un coup, ce que le jeu permet toutes les 15 minutes, et montre la fiche de votre personnage avec, pour chaque emplacement, la pièce qui vaut l'achat : le meilleur rapport qualité prix ou le plus gros gain, à vous de choisir, pour ce que vous jouez (le même choix que les infobulles de Wanderer). Un emplacement montre le gain sur son icône et le prix dessous, ou dit pourquoi il n'en a pas.",
             "Cliquez sur un emplacement pour voir la pièce, ce qu'elle remplace, ce qu'elle coûte une fois l'ancienne reprise par un marchand, et les autres choix. Le pointeur sur une pièce en habille votre personnage. Vous pouvez vous limiter à ce que votre or permet de payer, ou fixer un prix plafond. Une pièce à variante (de l'Ours, de l'Aigle...) est nommée avec elle et a son propre prix. Les résultats restent après la fermeture de la fenêtre ou un rechargement.",
-            "WoW Forever interdit aux addons d'acheter à l'hôtel des ventes : Acheter ouvre donc cette pièce précise dans la fenêtre du jeu, où vous l'achetez vous-même."
+            "Pour l'acheter, le bouton vous donne la pièce en lien dans le chat : un Maj+clic dessus, et le jeu la cherche dans sa propre fenêtre de l'hôtel des ventes, où vous l'achetez vous-même."
           ]
         },
         {
@@ -184,10 +183,6 @@
         {
           "q": "Wanderer Auction achète-t-il ou vend-il quelque chose tout seul ?",
           "a": "Non. Chaque vente demande votre geste, chaque achat, enchère et annulation est confirmé d'abord. Chez un marchand, rien n'est acheté sauf si vous cliquez sur +N ou activez l'achat à l'arrivée, plafonné par visite."
-        },
-        {
-          "q": "Wanderer Auction peut-il acheter une pièce d'équipement à ma place ?",
-          "a": "Non. WoW Forever interdit aux addons d'acheter à l'hôtel des ventes. Dans l'onglet Équipement, Acheter ouvre cette pièce précise dans la fenêtre du jeu, et vous l'y achetez."
         },
         {
           "q": "Et si je tape un mauvais prix par erreur ?",

@@ -140,7 +140,6 @@
           "h2": "Ele acha o que se vende abaixo do preço de um mercador?",
           "paragraphs": [
             "Sim, com a aba Pechinchas. Adicione um item soltando-o das suas bolsas sobre a sua caixa, com Shift+clique, ou com Adicionar às pechinchas em Vender e Comprar. Buscar tudo mostra, para cada um, quantos se vendem abaixo do preço do mercador, quanto custam, quanto o mercador devolve e o seu ganho.",
-            "A compra é vigiada. Só se oferece o que está abaixo do preço do mercador, nunca os seus próprios leilões. Comprar tudo confere antes o preço final do jogo e não compra nada se ele mudou, nem por um cobre; depois pergunta a você, com o custo, o que o mercador dá e o ganho. Num mercador, um botão acima da janela dele revende o que você comprou assim, e nada mais das suas bolsas.",
             "Um guia curto, Para começar, conta as duas formas de ganhar ouro na casa de leilões, revender a um mercador, que é seguro, e pôr um item de novo mais caro, que é uma aposta, com os riscos de cada uma."
           ]
         },
@@ -150,7 +149,7 @@
           "paragraphs": [
             "Sim, com a aba Equipamento. Ele lê a casa de leilões inteira de uma vez, o que o jogo permite a cada 15 minutos, e mostra a ficha do seu personagem com, para cada lugar, a peça que vale a compra: o melhor custo-benefício ou o maior ganho, você escolhe, para o que você joga (a mesma escolha das dicas do Wanderer). Um lugar mostra o ganho no seu ícone e o preço embaixo, ou diz por que não tem.",
             "Clique num lugar para ver a peça, o que ela substitui, quanto custa depois que um mercador recompra a antiga, e as outras opções. O ponteiro sobre uma peça veste seu personagem com ela. Você pode ficar no que o ouro que carrega paga, ou fixar um preço máximo. Uma peça com variante (do Urso, da Águia...) é nomeada com ela e tem o seu próprio preço. Os resultados ficam depois de fechar a janela ou recarregar.",
-            "O WoW Forever não deixa nenhum addon comprar na casa de leilões, então Comprar abre essa mesma peça na janela do jogo, onde você mesmo a compra."
+            "Para comprar, o botão dá a peça como link no chat: Shift+clique nele e o jogo a procura na própria janela da casa de leilões, onde você mesmo a compra."
           ]
         },
         {
@@ -184,10 +183,6 @@
         {
           "q": "O Wanderer Auction compra ou vende alguma coisa sozinho?",
           "a": "Não. Cada venda precisa de um gesto seu, e cada compra, lance e cancelamento é confirmado antes. Num mercador, nada é comprado a menos que você clique em +N ou ligue a compra ao chegar, com limite por visita."
-        },
-        {
-          "q": "O Wanderer Auction pode comprar uma peça de equipamento por mim?",
-          "a": "Não. O WoW Forever não deixa nenhum addon comprar na casa de leilões. Na aba Equipamento, Comprar abre essa mesma peça na janela do jogo, e você a compra lá."
         },
         {
           "q": "E se eu digitar um preço errado sem querer?",

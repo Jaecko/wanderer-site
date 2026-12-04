@@ -140,7 +140,6 @@
           "h2": "Can it find what sells under a merchant's price?",
           "paragraphs": [
             "Yes, with the Good deals tab. Add an item by dropping it from your bags on its box, with a Shift+click, or with Add to the good deals in Sell and Buy. Search them all shows, for each one, how many sell under the merchant's price, what they cost, what the merchant gives back and your gain.",
-            "The purchase is guarded. Only what lies under the merchant's price is offered, never your own auctions. Buy all checks the game's final price first and buys nothing if it moved, even by a copper; then it asks you, with the cost, what the merchant gives and the gain. At a merchant, one button above his window sells back what you bought this way, and nothing else from your bags.",
             "A short Getting started guide tells the two ways of making gold at the auction house, selling back to a merchant, which is safe, and putting an item up again dearer, which is a bet, with the risks of each."
           ]
         },
@@ -150,7 +149,7 @@
           "paragraphs": [
             "Yes, with the Gear tab. It reads the whole auction house at once, which the game allows every 15 minutes, and shows your character's sheet with, for each place, the piece worth buying: the best value or the biggest gain, your choice, for what you play (the same choice as Wanderer's tooltips). A place shows the gain on its icon and the price below, or says why it has none.",
             "Click a place to see the piece, what it replaces, what it costs once a merchant takes back the old one, and the other choices. The pointer over a piece dresses your character in it. You can keep to what you can pay with the gold you carry, or set a price ceiling. A piece with a variant (of the Bear, of the Eagle...) is named with it and has its own price. The results stay after you close the window or reload.",
-            "WoW Forever lets no addon buy at the auction house, so Buy opens that very piece in the game's own window, where you buy it yourself."
+            "To buy it, the button gives you the piece as a link in the chat: Shift+click it and the game looks it up in its own auction house window, where you buy it yourself."
           ]
         },
         {
@@ -184,10 +183,6 @@
         {
           "q": "Does Wanderer Auction buy or sell anything by itself?",
           "a": "No. Every sale needs your gesture, every purchase, bid and cancel is confirmed first. At a merchant, nothing is bought unless you click +N or turn on buying on arrival, capped per visit."
-        },
-        {
-          "q": "Can Wanderer Auction buy a piece of gear for me?",
-          "a": "No. WoW Forever lets no addon buy at the auction house. In the Gear tab, Buy opens that very piece in the game's own window, and you buy it there."
         },
         {
           "q": "What if I type a wrong price by mistake?",

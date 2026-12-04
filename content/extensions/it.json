@@ -140,7 +140,6 @@
           "h2": "Può trovare ciò che si vende sotto il prezzo di un mercante?",
           "paragraphs": [
             "Sì, con la scheda Occasioni. Aggiungi un oggetto trascinandolo dalle borse sulla sua casella, con Maiusc+clic, o con Aggiungi alle occasioni in Vendi e Compra. Cerca tutto mostra, per ciascuno, quanti si vendono sotto il prezzo del mercante, quanto costano, quanto restituisce il mercante e il tuo guadagno.",
-            "L'acquisto è sorvegliato. Si propone solo ciò che sta sotto il prezzo del mercante, mai le tue aste. Compra tutto controlla prima il prezzo finale del gioco e non compra nulla se si è mosso, anche di un rame; poi ti chiede, con il costo, quanto dà il mercante e il guadagno. Presso un mercante, un pulsante sopra la sua finestra rivende ciò che hai comprato così, e nient'altro delle tue borse.",
             "Una breve guida, Per iniziare, racconta i due modi di fare oro alla casa d'aste, rivendere a un mercante, che è sicuro, e rimettere un oggetto in vendita più caro, che è una scommessa, con i rischi di ciascuno."
           ]
         },
@@ -150,7 +149,7 @@
           "paragraphs": [
             "Sì, con la scheda Equipaggiamento. Legge tutta la casa d'aste in una volta, cosa che il gioco permette ogni 15 minuti, e mostra la scheda del tuo personaggio con, per ogni posto, il pezzo che vale la pena comprare: il miglior rapporto qualità prezzo o il guadagno maggiore, scegli tu, per ciò che giochi (la stessa scelta dei suggerimenti di Wanderer). Un posto mostra il guadagno sulla sua icona e il prezzo sotto, o dice perché non ne ha.",
             "Fai clic su un posto per vedere il pezzo, ciò che sostituisce, quanto costa una volta che un mercante riprende il vecchio, e le altre scelte. Il puntatore su un pezzo lo fa indossare al tuo personaggio. Puoi limitarti a ciò che paghi con l'oro che porti, o fissare un prezzo massimo. Un pezzo con variante (dell'Orso, dell'Aquila...) è nominato con essa e ha il suo prezzo. I risultati restano dopo la chiusura della finestra o un ricaricamento.",
-            "WoW Forever non lascia comprare a nessun addon alla casa d'aste, quindi Compra apre proprio quel pezzo nella finestra del gioco, dove lo compri tu."
+            "Per comprarlo, il pulsante ti dà il pezzo come link in chat: Maiusc+clic sul link e il gioco lo cerca nella propria finestra della casa d'aste, dove lo compri tu."
           ]
         },
         {
@@ -184,10 +183,6 @@
         {
           "q": "Wanderer Auction compra o vende qualcosa da solo?",
           "a": "No. Ogni vendita richiede un tuo gesto, ogni acquisto, offerta e annullamento viene confermato prima. Da un mercante, nulla viene comprato se non clicchi +N o non attivi l'acquisto all'arrivo, con un limite per visita."
-        },
-        {
-          "q": "Wanderer Auction può comprare per me un pezzo di equipaggiamento?",
-          "a": "No. WoW Forever non lascia comprare a nessun addon alla casa d'aste. Nella scheda Equipaggiamento, Compra apre proprio quel pezzo nella finestra del gioco, e lo compri lì."
         },
         {
           "q": "E se scrivo un prezzo sbagliato per errore?",

@@ -57,6 +57,13 @@
           ]
         },
         {
+          "id": "kit",
+          "h2": "Quels objets acceptent mon kit d'armure ou ma pierre d'affûtage ?",
+          "paragraphs": [
+            "Quand vous visez avec un objet prévu pour certaines pièces seulement, un kit d'armure, une pierre d'affûtage, un parchemin d'enchantement, les objets de vos sacs qui l'acceptent ressortent et les autres se grisent. Tout revient quand vous annulez. C'est le jugement du jeu qui décide : une pièce qui le refuserait n'est jamais éclairée. Il faut un Wanderer à jour."
+          ]
+        },
+        {
           "id": "bank",
           "h2": "Peut-on consulter sa banque de n'importe où ?",
           "paragraphs": [
@@ -109,7 +116,8 @@
           "h2": "Comment choisit-il un prix de vente ?",
           "paragraphs": [
             "Choisissez un objet : son prix est recherché aussitôt. Le prix optimisé se place juste sous la première offre crédible et se mesure aux quatorze derniers jours ; les offres appâts, bien trop basses pour être réelles, sont écartées, et une ligne explique ce prix. Vendre vite ou Au prix du marché sont à un choix de distance.",
-            "Tapez un prix comme vous voulez, 1.5 ou 1g50s ou 75s. Un prix sous la moitié de la valeur habituelle d'un objet, ou au-dessus de trois fois, s'affiche en rouge et vous est demandé avant la mise en vente, et « Retenir comme votre prix » en fait le prix le plus bas jamais proposé pour cet objet. Ce que vous réservez dans Wanderer Bags passe en tête, les objets identiques partent ensemble, et Tout vendre aligne tout ce qui rapporte plus ici que chez un marchand : Espace met en vente le suivant."
+            "Tapez un prix comme vous voulez, 1.5 ou 1g50s ou 75s. Un prix sous la moitié de la valeur habituelle d'un objet, ou au-dessus de trois fois, s'affiche en rouge et vous est demandé avant la mise en vente, et « Retenir comme votre prix » en fait le prix le plus bas jamais proposé pour cet objet. Ce que vous réservez dans Wanderer Bags passe en tête, les objets identiques partent ensemble, et Tout vendre aligne tout ce qui rapporte plus ici que chez un marchand : Espace met en vente le suivant.",
+            "La vente dit aussi combien d'autres vendeurs sont au prix le plus bas. Quand assez de prix se tiennent au-dessus d'un prix le plus bas tenu par un ou deux vendeurs seuls, souvent un appât pour vous faire vendre moins cher, le prix conseillé l'écarte et prend le suivant."
           ]
         },
         {
@@ -125,6 +133,24 @@
           "h2": "Comment chercher et acheter ?",
           "paragraphs": [
             "Cherchez par nom dans les catégories du jeu, avec la rareté, les niveaux, les objets utilisables seulement et vos favoris ; vos dernières recherches attendent sous le champ de recherche. Un prix s'affiche en vert quand il est bien sous son prix habituel, en rouge quand il est bien au-dessus. Les marchandises s'achètent à la quantité, leur coût total annoncé d'abord, les objets au rachat ou à l'enchère, et chaque achat et chaque enchère est confirmé."
+          ]
+        },
+        {
+          "id": "deals",
+          "h2": "Peut-il trouver ce qui se vend sous le prix d'un marchand ?",
+          "paragraphs": [
+            "Oui, avec l'onglet Bonnes affaires. Ajoutez un objet en le déposant depuis vos sacs sur sa case, avec un Maj+clic, ou avec Ajouter aux bonnes affaires dans Vendre et Acheter. Tout chercher montre, pour chacun, combien se vendent sous le prix du marchand, ce qu'ils coûtent, ce que le marchand rend et votre gain.",
+            "L'achat est surveillé. Seul ce qui est sous le prix du marchand est proposé, jamais vos propres enchères. Tout acheter vérifie d'abord le prix final du jeu et n'achète rien s'il a bougé, même d'un cuivre ; puis il vous demande, avec le coût, ce que rend le marchand et le gain. Chez un marchand, un bouton au-dessus de sa fenêtre revend ce que vous avez acheté ainsi, et rien d'autre dans vos sacs.",
+            "Un petit guide Pour commencer explique les deux façons de gagner de l'or à l'hôtel des ventes : revendre à un marchand, sans risque, et remettre un objet en vente plus cher, qui est un pari. Les risques de chacune y sont dits."
+          ]
+        },
+        {
+          "id": "gear",
+          "h2": "Peut-il trouver la meilleure pièce d'équipement à acheter pour mon personnage ?",
+          "paragraphs": [
+            "Oui, avec l'onglet Équipement. Il lit tout l'hôtel des ventes d'un coup, ce que le jeu permet toutes les 15 minutes, et montre la fiche de votre personnage avec, pour chaque emplacement, la pièce qui vaut l'achat : le meilleur rapport qualité prix ou le plus gros gain, à vous de choisir, pour ce que vous jouez (le même choix que les infobulles de Wanderer). Un emplacement montre le gain sur son icône et le prix dessous, ou dit pourquoi il n'en a pas.",
+            "Cliquez sur un emplacement pour voir la pièce, ce qu'elle remplace, ce qu'elle coûte une fois l'ancienne reprise par un marchand, et les autres choix. Le pointeur sur une pièce en habille votre personnage. Vous pouvez vous limiter à ce que votre or permet de payer, ou fixer un prix plafond. Une pièce à variante (de l'Ours, de l'Aigle...) est nommée avec elle et a son propre prix. Les résultats restent après la fermeture de la fenêtre ou un rechargement.",
+            "WoW Forever interdit aux addons d'acheter à l'hôtel des ventes : Acheter ouvre donc cette pièce précise dans la fenêtre du jeu, où vous l'achetez vous-même."
           ]
         },
         {
@@ -158,6 +184,10 @@
         {
           "q": "Wanderer Auction achète-t-il ou vend-il quelque chose tout seul ?",
           "a": "Non. Chaque vente demande votre geste, chaque achat, enchère et annulation est confirmé d'abord. Chez un marchand, rien n'est acheté sauf si vous cliquez sur +N ou activez l'achat à l'arrivée, plafonné par visite."
+        },
+        {
+          "q": "Wanderer Auction peut-il acheter une pièce d'équipement à ma place ?",
+          "a": "Non. WoW Forever interdit aux addons d'acheter à l'hôtel des ventes. Dans l'onglet Équipement, Acheter ouvre cette pièce précise dans la fenêtre du jeu, et vous l'y achetez."
         },
         {
           "q": "Et si je tape un mauvais prix par erreur ?",
@@ -399,7 +429,8 @@
           "h2": "Compte-t-il les trajets aériens, les bateaux et ma pierre de foyer ?",
           "paragraphs": [
             "Oui. Pour atteindre une étape, le chemin guidé prend la route la plus rapide entre vos pieds, les trajets aériens que ce personnage a découverts, les bateaux, zeppelins et le tram du monde d'origine, et vous mène étape par étape : vers le maître de vol, vol vers, bateau vers.",
-            "Si vous le souhaitez, votre pierre de foyer compte aussi quand son auberge est connue : encore en recharge, son attente est comptée, et elle n'est prise que si elle reste la plus rapide."
+            "Si vous le souhaitez, votre pierre de foyer compte aussi quand son auberge est connue : encore en recharge, son attente est comptée, et elle n'est prise que si elle reste la plus rapide.",
+            "Dans l'Atlas, faites glisser une étape le long de l'itinéraire pour changer sa place, une marque dorée montrant où elle ira. L'étape que vous suivez reste suivie."
           ]
         },
         {
@@ -581,6 +612,13 @@
           "h2": "Ma fiche de personnage peut-elle être plus belle ?",
           "paragraphs": [
             "Oui. Wanderer Outfits habille la fiche de personnage : votre personnage au centre, vos pièces sur deux colonnes autour, et à côté vos caractéristiques, vos tenues et vos titres. Chaque clic fonctionne comme sur la fiche du jeu, et un lien rend celle du jeu."
+          ]
+        },
+        {
+          "id": "kit",
+          "h2": "Puis-je poser un kit d'armure ou une pierre sur une pièce depuis la fiche ?",
+          "paragraphs": [
+            "Oui. Sur la fiche du personnage, quand vous visez avec un kit d'armure, une pierre ou un parchemin, les pièces qui l'acceptent ressortent et les autres se grisent. Un clic sur une pièce y pose l'objet, comme sur la fiche du jeu. Tant qu'un objet est visé, un clic ou un glisser n'enlève jamais une pièce par erreur, en combat non plus."
           ]
         },
         {

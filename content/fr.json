@@ -80,7 +80,8 @@
       "h2": "Mes cadres d'unité et barres de vie peuvent-ils être épurés dans WoW Forever ?",
       "paragraphs": [
         "Votre cadre, votre cible, votre groupe, vos boss et leurs barres d'incantation prennent l'allure de Wanderer : un portrait carré avec votre niveau et votre repos, la vie et la puissance à côté, exactement à sa hauteur, la barre d'incantation dessous. Le code du jeu, ses valeurs et les tailles du mode Édition restent intacts, et trois autres allures sont à un choix de distance.",
-        "Si vous le souhaitez, une bande douce montre ce que vos dégâts sur la durée infligeront encore, avec un crâne qui se remplit quand ils couvrent ce qui reste, et une bande vert profond ce que vos soins sur la durée soigneront encore. En combat, la barre de vie d'un monstre dit qui il vise : vert quand il est sur vous, jaune quand vous le perdez ou allez le prendre, rouge quand il est sur un autre. Un monstre ou un allié marqué d'un symbole de raid montre toujours sa barre de vie au-dessus de sa tête."
+        "Si vous le souhaitez, une bande douce montre ce que vos dégâts sur la durée infligeront encore, avec un crâne qui se remplit quand ils couvrent ce qui reste, et une bande vert profond ce que vos soins sur la durée soigneront encore. En combat, la barre de vie d'un monstre dit qui il vise : vert quand il est sur vous, jaune quand vous le perdez ou allez le prendre, rouge quand il est sur un autre. Un monstre ou un allié marqué d'un symbole de raid montre toujours sa barre de vie au-dessus de sa tête.",
+        "Un monstre qui ne combat personne des vôtres, pris par un autre joueur, reste gris : les couleurs de menace ne servent que pour vos combats et ceux de votre groupe."
       ],
       "image": {
         "file": "frames",
@@ -88,11 +89,20 @@
       }
     },
     {
+      "id": "assistant",
+      "h2": "Les sorts et les bonus de ma classe peuvent-ils s'afficher sous mon cadre ?",
+      "paragraphs": [
+        "Oui. Une rangée d'icônes sous votre cadre montre les sorts propres à votre classe avec leur compte à rebours et leurs charges, comme sur vos barres d'action : poisons et Débiter, totems, sceaux et auras, armures, munitions, fragments d'âme, pierres de soins, gemmes de mana et eau, Feu intérieur, cris et postures.",
+        "En combat, elle montre ce qui compte à ce moment. Au repos, seulement ce qui manque, touche à sa fin ou s'épuise, avec un liseré orange et une icône assombrie. Jamais elle ne vous dit quel sort lancer, jamais un son. Une étincelle sur votre barre de ressource suit le tic d'énergie de 2 secondes, ou la règle des 5 secondes sur votre mana. Un druide en ours ou en félin garde son mana sous les yeux sur une troisième barre, et l'humeur du familier d'un chasseur se place près de son cadre, en orange quand il veut manger. Tout se règle sous Cadres d'unités, Assistant de classe, activé par défaut, et la rangée reste à la place de votre cadre si un autre addon de cadres (ElvUI...) est installé."
+      ]
+    },
+    {
       "id": "items",
       "h2": "Puis-je voir d'un coup d'œil si un objet est meilleur pour ma spécialisation ?",
       "paragraphs": [
         "Sur un objet que vous pourriez porter, une ligne dit comment il se compare à ce que vous portez, pour votre façon de jouer : l'ours et le félin à part chez un druide farouche. Les poids sont calculés à partir de votre propre équipement et de vos talents, ou réglés à la main, et les échelles de Pawn s'importent et s'exportent telles que Raidbots et les guides de classe les donnent.",
-        "Chaque infobulle dit ce qu'un marchand en donnerait, et un composant dit quels métiers l'utilisent, les vôtres en doré."
+        "Chaque infobulle dit ce qu'un marchand en donnerait, et un composant dit quels métiers l'utilisent, les vôtres en doré.",
+        "Un druide farouche peut aussi choisir le jeu hybride : un seul équipement pour les deux formes, le félin seul et l'ours en foule ou en donjon. Les comparaisons pèsent alors la moitié de chacun. C'est un choix sous Ce que vous jouez, et ceux qui ne le choisissent pas ne voient jamais de troisième ligne."
       ],
       "image": {
         "file": "items",

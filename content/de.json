@@ -80,7 +80,8 @@
       "h2": "Können meine Einheitenfenster und Lebensleisten in WoW Forever klar aussehen?",
       "paragraphs": [
         "Dein Fenster, dein Ziel, deine Gruppe, deine Bosse und ihre Zauberleisten bekommen den Stil von Wanderer: ein quadratisches Porträt mit deiner Stufe und deiner Erholung, Gesundheit und Kraft daneben in genau seiner Höhe, die Zauberleiste darunter. Der Code des Spiels, seine Werte und die Größen aus dem Bearbeitungsmodus bleiben unberührt, und drei andere Ansichten sind nur eine Wahl entfernt.",
-        "Auf Wunsch zeigt ein sanftes Band, was deine regelmäßigen Schadenseffekte noch anrichten werden, mit einem Schädel, der sich füllt, wenn sie den Rest abdecken, und ein tiefgrünes Band, was deine regelmäßigen Heilungen noch heilen werden. Im Kampf zeigt die Lebensleiste eines Monsters, wen es angreift: grün, wenn es auf dir ist, gelb, wenn du es verlierst oder gleich ziehst, rot, wenn es auf jemand anderem ist. Ein Monster oder ein Verbündeter mit einer Schlachtzugsmarkierung zeigt seine Lebensleiste immer über dem Kopf."
+        "Auf Wunsch zeigt ein sanftes Band, was deine regelmäßigen Schadenseffekte noch anrichten werden, mit einem Schädel, der sich füllt, wenn sie den Rest abdecken, und ein tiefgrünes Band, was deine regelmäßigen Heilungen noch heilen werden. Im Kampf zeigt die Lebensleiste eines Monsters, wen es angreift: grün, wenn es auf dir ist, gelb, wenn du es verlierst oder gleich ziehst, rot, wenn es auf jemand anderem ist. Ein Monster oder ein Verbündeter mit einer Schlachtzugsmarkierung zeigt seine Lebensleiste immer über dem Kopf.",
+        "Ein Monster, das gegen niemanden von euch kämpft, weil ein anderer Spieler es genommen hat, bleibt grau: Die Bedrohungsfarben gelten nur für deine Kämpfe und die deiner Gruppe."
       ],
       "image": {
         "file": "frames",
@@ -88,11 +89,20 @@
       }
     },
     {
+      "id": "assistant",
+      "h2": "Können die Zauber und Stärkungen meiner Klasse unter meinem Rahmen erscheinen?",
+      "paragraphs": [
+        "Ja. Eine Reihe von Symbolen unter deinem Rahmen zeigt die eigenen Zauber deiner Klasse mit Abklingzeit und Aufladungen, wie auf deinen Aktionsleisten: Gifte und Zerhäckseln, Totems, Siegel und Auren, Rüstungen, Munition, Seelensplitter, Gesundheitssteine, Manasteine und Wasser, Inneres Feuer, Rufe und Haltungen.",
+        "Im Kampf zeigt sie, was dann zählt. In Ruhe zeigt sie nur, was fehlt, endet oder knapp wird, mit orangem Rand und abgedunkeltem Symbol. Sie sagt dir nie, welchen Zauber du wirken sollst, und macht nie ein Geräusch. Ein Funke auf deiner Ressourcenleiste folgt dem Energietick von 2 Sekunden oder der 5-Sekunden-Regel deines Manas. Ein Druide in Bären- oder Katzengestalt behält sein Mana auf einer dritten Leiste im Blick, und die Stimmung des Begleiters eines Jägers steht neben seinem Rahmen, orange, wenn er Futter will. Alles liegt unter Einheitenrahmen, Klassenassistent, standardmäßig an, und die Reihe bleibt dort, wo dein Rahmen steht, wenn ein anderes Rahmen-Addon (ElvUI ...) installiert ist."
+      ]
+    },
+    {
       "id": "items",
       "h2": "Kann ich auf einen Blick sehen, ob ein Gegenstand für meine Spezialisierung besser ist?",
       "paragraphs": [
         "Über einem Gegenstand, den du tragen könntest, sagt eine Zeile, wie er sich mit dem vergleicht, was du trägst, für deine Spielweise: Bär und Katze getrennt bei einem wilden Druiden. Die Gewichte werden aus deiner eigenen Ausrüstung und deinen Talenten ermittelt oder von Hand eingestellt, und die Skalen von Pawn lassen sich importieren und exportieren, wie Raidbots und die Klassenleitfäden sie liefern.",
-        "Jeder Tooltip nennt, was ein Händler zahlen würde, und ein Reagenz sagt, welche Berufe es verwenden, deine in Gold."
+        "Jeder Tooltip nennt, was ein Händler zahlen würde, und ein Reagenz sagt, welche Berufe es verwenden, deine in Gold.",
+        "Ein wilder Druide kann auch das Hybridspiel wählen: eine Ausrüstung für beide Gestalten, die Katze allein und der Bär in einer Menge oder einem Dungeon. Die Vergleiche gewichten dann je zur Hälfte. Es ist eine Wahl unter Was du spielst, und wer sie nicht trifft, sieht nie eine dritte Zeile."
       ],
       "image": {
         "file": "items",

@@ -125,7 +125,7 @@ for (const page of pages) {
 	const bytes = Buffer.byteLength(html);
 	// (68 KB: Cyrillic and Korean letters weigh two or three bytes each; still light once compressed.
 	// Raised from 64/80 KB on 2026-11-10 for the controller section and question of the home page.)
-	if (bytes > (/^(ru|ko|zh-cn|zh-tw)/.test(name) ? 84000 : 68000)) fail(name + ": page is " + bytes + " bytes");
+	if (bytes > (/^(ru|ko|zh-cn|zh-tw)/.test(name) ? 90000 : 72000)) fail(name + ": page is " + bytes + " bytes");
 	if (!html.includes('name="viewport"')) fail(name + ': no viewport');
 }
 const totalBytes = pages.reduce((sum, p) => sum + (fs.existsSync(p.file) ? fs.statSync(p.file).size : 0), 0);

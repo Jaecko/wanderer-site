@@ -57,6 +57,13 @@
           ]
         },
         {
+          "id": "kit",
+          "h2": "Quais itens aceitam o meu kit de armadura ou a minha pedra de amolar?",
+          "paragraphs": [
+            "Enquanto você mira com um item feito só para certas peças, um kit de armadura, uma pedra de amolar, um pergaminho de encantamento, os itens das suas bolsas que o aceitam se destacam e os outros ficam esmaecidos. Tudo volta ao cancelar. Quem decide é o julgamento do próprio jogo: uma peça que o recusaria nunca se acende. É preciso um Wanderer atualizado."
+          ]
+        },
+        {
           "id": "bank",
           "h2": "Dá para ver o banco de qualquer lugar?",
           "paragraphs": [
@@ -109,7 +116,8 @@
           "h2": "Como ele escolhe o preço de venda?",
           "paragraphs": [
             "Escolha um item e seu preço é buscado na hora. O preço otimizado fica logo abaixo da primeira oferta confiável, comparado aos últimos catorze dias; as ofertas-isca baixas demais para serem reais ficam de fora, e uma linha explica o porquê desse preço. Vender rápido ou o preço de mercado estão a uma escolha de distância.",
-            "Digite o preço como quiser: 1.5, 1g50s ou 75s. Um preço abaixo da metade do valor habitual de um item, ou acima do triplo, aparece em vermelho e é perguntado antes de anunciar, e «Guardar como seu preço» faz dele o menor já oferecido para esse item. O que você separa no Wanderer Bags vem primeiro, itens idênticos são anunciados juntos, e Vender tudo enfileira tudo o que rende mais aqui do que num mercador: Espaço anuncia o próximo."
+            "Digite o preço como quiser: 1.5, 1g50s ou 75s. Um preço abaixo da metade do valor habitual de um item, ou acima do triplo, aparece em vermelho e é perguntado antes de anunciar, e «Guardar como seu preço» faz dele o menor já oferecido para esse item. O que você separa no Wanderer Bags vem primeiro, itens idênticos são anunciados juntos, e Vender tudo enfileira tudo o que rende mais aqui do que num mercador: Espaço anuncia o próximo.",
+            "Vender também diz quantos outros vendem ao menor preço. Quando há preços suficientes acima de um menor preço mantido por só um ou dois vendedores, muitas vezes uma isca para você vender mais barato, o preço aconselhado o pula e pega o seguinte."
           ]
         },
         {
@@ -125,6 +133,24 @@
           "h2": "Como buscar e comprar?",
           "paragraphs": [
             "Busque por nome dentro das categorias do jogo, com raridade, níveis, só itens utilizáveis e seus favoritos; suas últimas buscas esperam embaixo do campo de busca. Um preço aparece em verde quando está bem abaixo do habitual, em vermelho quando está bem acima. Mercadorias são compradas por quantidade, com o total informado antes, itens por arremate ou por lance, e cada compra e cada lance é confirmado."
+          ]
+        },
+        {
+          "id": "deals",
+          "h2": "Ele acha o que se vende abaixo do preço de um mercador?",
+          "paragraphs": [
+            "Sim, com a aba Pechinchas. Adicione um item soltando-o das suas bolsas sobre a sua caixa, com Shift+clique, ou com Adicionar às pechinchas em Vender e Comprar. Buscar tudo mostra, para cada um, quantos se vendem abaixo do preço do mercador, quanto custam, quanto o mercador devolve e o seu ganho.",
+            "A compra é vigiada. Só se oferece o que está abaixo do preço do mercador, nunca os seus próprios leilões. Comprar tudo confere antes o preço final do jogo e não compra nada se ele mudou, nem por um cobre; depois pergunta a você, com o custo, o que o mercador dá e o ganho. Num mercador, um botão acima da janela dele revende o que você comprou assim, e nada mais das suas bolsas.",
+            "Um guia curto, Para começar, conta as duas formas de ganhar ouro na casa de leilões, revender a um mercador, que é seguro, e pôr um item de novo mais caro, que é uma aposta, com os riscos de cada uma."
+          ]
+        },
+        {
+          "id": "gear",
+          "h2": "Ele acha a melhor peça de equipamento para comprar para o meu personagem?",
+          "paragraphs": [
+            "Sim, com a aba Equipamento. Ele lê a casa de leilões inteira de uma vez, o que o jogo permite a cada 15 minutos, e mostra a ficha do seu personagem com, para cada lugar, a peça que vale a compra: o melhor custo-benefício ou o maior ganho, você escolhe, para o que você joga (a mesma escolha das dicas do Wanderer). Um lugar mostra o ganho no seu ícone e o preço embaixo, ou diz por que não tem.",
+            "Clique num lugar para ver a peça, o que ela substitui, quanto custa depois que um mercador recompra a antiga, e as outras opções. O ponteiro sobre uma peça veste seu personagem com ela. Você pode ficar no que o ouro que carrega paga, ou fixar um preço máximo. Uma peça com variante (do Urso, da Águia...) é nomeada com ela e tem o seu próprio preço. Os resultados ficam depois de fechar a janela ou recarregar.",
+            "O WoW Forever não deixa nenhum addon comprar na casa de leilões, então Comprar abre essa mesma peça na janela do jogo, onde você mesmo a compra."
           ]
         },
         {
@@ -158,6 +184,10 @@
         {
           "q": "O Wanderer Auction compra ou vende alguma coisa sozinho?",
           "a": "Não. Cada venda precisa de um gesto seu, e cada compra, lance e cancelamento é confirmado antes. Num mercador, nada é comprado a menos que você clique em +N ou ligue a compra ao chegar, com limite por visita."
+        },
+        {
+          "q": "O Wanderer Auction pode comprar uma peça de equipamento por mim?",
+          "a": "Não. O WoW Forever não deixa nenhum addon comprar na casa de leilões. Na aba Equipamento, Comprar abre essa mesma peça na janela do jogo, e você a compra lá."
         },
         {
           "q": "E se eu digitar um preço errado sem querer?",
@@ -399,7 +429,8 @@
           "h2": "Ele conta as rotas de voo, os barcos e minha pedra de regresso?",
           "paragraphs": [
             "Sim. Para chegar a uma etapa, o caminho guiado pega a via mais rápida entre seus próprios pés, as rotas de voo que este personagem descobriu, os barcos, zepelins e o bonde do mundo original, e guia você trecho por trecho: até o mestre de voo, voe para, o barco para.",
-            "Se quiser, sua pedra de regresso também conta quando a estalagem dela é conhecida: ainda em recarga, a espera é contada, e ela só é usada quando continua sendo a melhor opção."
+            "Se quiser, sua pedra de regresso também conta quando a estalagem dela é conhecida: ainda em recarga, a espera é contada, e ela só é usada quando continua sendo a melhor opção.",
+            "No Atlas, arraste uma etapa ao longo da rota para mudar o lugar dela, e uma marca dourada mostra para onde ela vai. A etapa que você segue continua sendo a seguida."
           ]
         },
         {
@@ -581,6 +612,13 @@
           "h2": "Minha ficha de personagem pode ficar mais bonita?",
           "paragraphs": [
             "Sim. O Wanderer Outfits veste a ficha de personagem: seu personagem no centro, suas peças em duas colunas ao redor, e ao lado suas características, seus trajes e seus títulos. Cada clique funciona como na ficha do jogo, e um link traz a do jogo de volta."
+          ]
+        },
+        {
+          "id": "kit",
+          "h2": "Posso pôr um kit de armadura ou uma pedra numa peça pela ficha?",
+          "paragraphs": [
+            "Sim. Na ficha do personagem, enquanto você mira com um kit de armadura, uma pedra ou um pergaminho, as peças que o aceitam se destacam e as outras ficam esmaecidas. Um clique numa peça aplica o item nela, como na ficha do jogo. Enquanto um item é mirado, um clique ou um arrasto nunca tira uma peça por engano, nem em combate."
           ]
         },
         {

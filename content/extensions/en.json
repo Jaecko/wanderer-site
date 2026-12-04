@@ -57,6 +57,13 @@
           ]
         },
         {
+          "id": "kit",
+          "h2": "Which items take my armor kit or sharpening stone?",
+          "paragraphs": [
+            "While you aim an item meant for some pieces only, an armor kit, a sharpening stone, an enchanting scroll, the items of your bags that take it stand out and the others are greyed. All come back when you cancel. The game's own judgment decides, so a piece that would refuse it is never lit. It needs an up to date Wanderer."
+          ]
+        },
+        {
           "id": "bank",
           "h2": "Can I see my bank from anywhere?",
           "paragraphs": [
@@ -109,7 +116,8 @@
           "h2": "How does it choose a selling price?",
           "paragraphs": [
             "Choose an item and its price is looked up at once. The optimized price sits just under the first credible offer, weighed against the last fourteen days; bait offers far too low to be real are left out, and a line says why that price. Sell fast or the market's price are one choice away.",
-            "Type a price as you like, 1.5 or 1g50s or 75s. A price under half of an item's usual value, or over three times, shows in red and is asked before posting, and \"Keep as your price\" makes yours the least ever offered for that item. What you set aside in Wanderer Bags comes first, identical items are posted together, and Sell everything lines up all that brings more here than at a merchant: Space posts the next one."
+            "Type a price as you like, 1.5 or 1g50s or 75s. A price under half of an item's usual value, or over three times, shows in red and is asked before posting, and \"Keep as your price\" makes yours the least ever offered for that item. What you set aside in Wanderer Bags comes first, identical items are posted together, and Sell everything lines up all that brings more here than at a merchant: Space posts the next one.",
+            "Selling also says how many others sell at the cheapest price. When enough prices stand above a cheapest one held by one or two sellers alone, often a lure to make you sell lower, the advised price skips it and takes the next one."
           ]
         },
         {
@@ -125,6 +133,24 @@
           "h2": "How do I search and buy?",
           "paragraphs": [
             "Search by name within the game's categories, with rarity, levels, usable items only and your favorites; your last searches wait under the search box. A price shows in green when it is well under its usual price, in red when well over. Commodities are bought by quantity with their total said first, items by buyout or bid, and every purchase and bid is confirmed."
+          ]
+        },
+        {
+          "id": "deals",
+          "h2": "Can it find what sells under a merchant's price?",
+          "paragraphs": [
+            "Yes, with the Good deals tab. Add an item by dropping it from your bags on its box, with a Shift+click, or with Add to the good deals in Sell and Buy. Search them all shows, for each one, how many sell under the merchant's price, what they cost, what the merchant gives back and your gain.",
+            "The purchase is guarded. Only what lies under the merchant's price is offered, never your own auctions. Buy all checks the game's final price first and buys nothing if it moved, even by a copper; then it asks you, with the cost, what the merchant gives and the gain. At a merchant, one button above his window sells back what you bought this way, and nothing else from your bags.",
+            "A short Getting started guide tells the two ways of making gold at the auction house, selling back to a merchant, which is safe, and putting an item up again dearer, which is a bet, with the risks of each."
+          ]
+        },
+        {
+          "id": "gear",
+          "h2": "Can it find the best piece of gear to buy for my character?",
+          "paragraphs": [
+            "Yes, with the Gear tab. It reads the whole auction house at once, which the game allows every 15 minutes, and shows your character's sheet with, for each place, the piece worth buying: the best value or the biggest gain, your choice, for what you play (the same choice as Wanderer's tooltips). A place shows the gain on its icon and the price below, or says why it has none.",
+            "Click a place to see the piece, what it replaces, what it costs once a merchant takes back the old one, and the other choices. The pointer over a piece dresses your character in it. You can keep to what you can pay with the gold you carry, or set a price ceiling. A piece with a variant (of the Bear, of the Eagle...) is named with it and has its own price. The results stay after you close the window or reload.",
+            "WoW Forever lets no addon buy at the auction house, so Buy opens that very piece in the game's own window, where you buy it yourself."
           ]
         },
         {
@@ -158,6 +184,10 @@
         {
           "q": "Does Wanderer Auction buy or sell anything by itself?",
           "a": "No. Every sale needs your gesture, every purchase, bid and cancel is confirmed first. At a merchant, nothing is bought unless you click +N or turn on buying on arrival, capped per visit."
+        },
+        {
+          "q": "Can Wanderer Auction buy a piece of gear for me?",
+          "a": "No. WoW Forever lets no addon buy at the auction house. In the Gear tab, Buy opens that very piece in the game's own window, and you buy it there."
         },
         {
           "q": "What if I type a wrong price by mistake?",
@@ -399,7 +429,8 @@
           "h2": "Does it count flight paths, boats and my hearthstone?",
           "paragraphs": [
             "Yes. To reach a step, the guided way takes the quickest road through your feet, the flight paths this character has found, the boats, zeppelins and tram of the original world, and leads you leg by leg: to the flight master, fly to, the boat to.",
-            "If you wish, your hearthstone counts too when its inn is known: still cooling down, its wait is counted, and it is only taken when it still comes first."
+            "If you wish, your hearthstone counts too when its inn is known: still cooling down, its wait is counted, and it is only taken when it still comes first.",
+            "In the Atlas, drag a step along the route to change its place, a gold mark showing where it will go. The step you follow stays followed."
           ]
         },
         {
@@ -581,6 +612,13 @@
           "h2": "Can my character sheet look better?",
           "paragraphs": [
             "Yes. Wanderer Outfits dresses the character sheet: your character in the middle, your pieces in two columns around it, and beside it your characteristics, your outfits and your titles. Every click works as on the game's sheet, and a link brings the game's own back."
+          ]
+        },
+        {
+          "id": "kit",
+          "h2": "Can I put an armor kit or a stone on a piece from the sheet?",
+          "paragraphs": [
+            "Yes. On the character sheet, while you aim an armor kit, a stone or a scroll, the pieces that take it stand out and the others are greyed. A click on a piece puts the item on it, as in the game's own sheet. While an item is aimed, a click or a drag never takes a piece off by mistake, in a fight too."
           ]
         },
         {

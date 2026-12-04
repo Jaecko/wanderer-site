@@ -57,6 +57,13 @@
           ]
         },
         {
+          "id": "kit",
+          "h2": "Welche Gegenstände nehmen mein Rüstungsset oder meinen Wetzstein an?",
+          "paragraphs": [
+            "Zielst du mit einem Gegenstand, der nur für bestimmte Teile gedacht ist, einem Rüstungsset, einem Wetzstein, einer Verzauberungsrolle, treten die Gegenstände in deinen Taschen hervor, die ihn annehmen, und die anderen werden ausgegraut. Alles kommt zurück, wenn du abbrichst. Es entscheidet das Urteil des Spiels, ein Teil, das ihn ablehnen würde, wird nie hervorgehoben. Dafür braucht es ein aktuelles Wanderer."
+          ]
+        },
+        {
           "id": "bank",
           "h2": "Kann ich meine Bank von überall aus sehen?",
           "paragraphs": [
@@ -109,7 +116,8 @@
           "h2": "Wie wird der Verkaufspreis festgelegt?",
           "paragraphs": [
             "Wähle einen Gegenstand, und sein Preis wird sofort gesucht. Der optimierte Preis liegt knapp unter dem ersten glaubwürdigen Angebot, gemessen an den letzten vierzehn Tagen; Lockangebote, viel zu niedrig, um echt zu sein, bleiben außen vor, und eine Zeile erklärt, warum dieser Preis. Schnell verkaufen oder der Marktpreis sind nur eine Wahl entfernt.",
-            "Gib einen Preis ein, wie du magst: 1.5, 1g50s oder 75s. Ein Preis unter der Hälfte des üblichen Werts eines Gegenstands oder über dem Dreifachen erscheint rot und wird vor dem Einstellen erfragt, und „Als deinen Preis merken“ macht deinen zum niedrigsten, der für diesen Gegenstand je angeboten wird. Was du in Wanderer Bags beiseitegelegt hast, kommt zuerst, gleiche Gegenstände werden zusammen eingestellt, und Alles verkaufen reiht alles auf, was hier mehr bringt als beim Händler: Die Leertaste stellt den nächsten ein."
+            "Gib einen Preis ein, wie du magst: 1.5, 1g50s oder 75s. Ein Preis unter der Hälfte des üblichen Werts eines Gegenstands oder über dem Dreifachen erscheint rot und wird vor dem Einstellen erfragt, und „Als deinen Preis merken“ macht deinen zum niedrigsten, der für diesen Gegenstand je angeboten wird. Was du in Wanderer Bags beiseitegelegt hast, kommt zuerst, gleiche Gegenstände werden zusammen eingestellt, und Alles verkaufen reiht alles auf, was hier mehr bringt als beim Händler: Die Leertaste stellt den nächsten ein.",
+            "Beim Verkaufen steht auch, wie viele andere zum niedrigsten Preis verkaufen. Liegen genug Preise über einem niedrigsten, den nur ein oder zwei Verkäufer halten, oft ein Köder, damit du billiger verkaufst, überspringt der empfohlene Preis ihn und nimmt den nächsten."
           ]
         },
         {
@@ -125,6 +133,24 @@
           "h2": "Wie suche und kaufe ich?",
           "paragraphs": [
             "Suche nach Name in den Kategorien des Spiels, mit Seltenheit, Stufen, nur benutzbaren Gegenständen und deinen Favoriten; deine letzten Suchen warten unter dem Suchfeld. Ein Preis erscheint in Grün, wenn er deutlich unter seinem üblichen Preis liegt, in Rot, wenn deutlich darüber. Waren kaufst du nach Menge, die Gesamtkosten werden zuerst genannt, Gegenstände per Sofortkauf oder Gebot, und jeder Kauf und jedes Gebot wird bestätigt."
+          ]
+        },
+        {
+          "id": "deals",
+          "h2": "Kann es finden, was unter dem Preis eines Händlers verkauft wird?",
+          "paragraphs": [
+            "Ja, mit dem Reiter Schnäppchen. Füge einen Gegenstand hinzu, indem du ihn aus deinen Taschen auf sein Feld ziehst, mit Umschalt+Klick oder mit Zu den Schnäppchen hinzufügen unter Verkaufen und Kaufen. Alle suchen zeigt zu jedem, wie viele unter dem Händlerpreis verkauft werden, was sie kosten, was der Händler zurückgibt und deinen Gewinn.",
+            "Der Kauf ist abgesichert. Angeboten wird nur, was unter dem Händlerpreis liegt, nie deine eigenen Auktionen. Alle kaufen prüft zuerst den Endpreis des Spiels und kauft nichts, wenn er sich bewegt hat, auch nur um ein Kupfer; dann fragt es dich, mit den Kosten, was der Händler gibt und was du gewinnst. Bei einem Händler verkauft ein Knopf über seinem Fenster zurück, was du so gekauft hast, und nichts anderes aus deinen Taschen.",
+            "Eine kurze Anleitung zum Einstieg erklärt die zwei Wege, am Auktionshaus Gold zu machen: an einen Händler zurückverkaufen, was sicher ist, und einen Gegenstand teurer neu einstellen, was eine Wette ist, jeweils mit ihren Risiken."
+          ]
+        },
+        {
+          "id": "gear",
+          "h2": "Kann es das beste Ausrüstungsteil zum Kaufen für meinen Charakter finden?",
+          "paragraphs": [
+            "Ja, mit dem Reiter Ausrüstung. Er liest das ganze Auktionshaus auf einmal, was das Spiel alle 15 Minuten erlaubt, und zeigt das Blatt deines Charakters mit dem Teil, das sich für jeden Platz zu kaufen lohnt: das beste Preis-Leistungs-Verhältnis oder der größte Gewinn, deine Wahl, für das, was du spielst (dieselbe Wahl wie bei den Tooltips von Wanderer). Ein Platz zeigt den Gewinn auf seinem Symbol und den Preis darunter oder sagt, warum er keinen hat.",
+            "Klicke auf einen Platz, um das Teil zu sehen, was es ersetzt, was es kostet, wenn ein Händler das alte zurücknimmt, und die anderen Möglichkeiten. Der Zeiger über einem Teil zieht deinem Charakter dieses an. Du kannst dich auf das beschränken, was dein Gold bezahlen kann, oder eine Preisgrenze setzen. Ein Teil mit Variante (des Bären, des Adlers ...) wird mit ihr benannt und hat seinen eigenen Preis. Die Ergebnisse bleiben nach dem Schließen des Fensters oder einem Neuladen erhalten.",
+            "WoW Forever erlaubt keinem Addon, am Auktionshaus zu kaufen. Deshalb öffnet Kaufen genau dieses Teil im Fenster des Spiels, wo du es selbst kaufst."
           ]
         },
         {
@@ -158,6 +184,10 @@
         {
           "q": "Kauft oder verkauft Wanderer Auction etwas von selbst?",
           "a": "Nein. Jeder Verkauf braucht deine Geste, jeder Kauf, jedes Gebot und jeder Abbruch wird vorher bestätigt. Beim Händler wird nichts gekauft, außer du klickst auf +N oder schaltest den Kauf beim Eintreffen ein, mit einer Grenze pro Besuch."
+        },
+        {
+          "q": "Kann Wanderer Auction ein Ausrüstungsteil für mich kaufen?",
+          "a": "Nein. WoW Forever erlaubt keinem Addon, am Auktionshaus zu kaufen. Im Reiter Ausrüstung öffnet Kaufen genau dieses Teil im Fenster des Spiels, und du kaufst es dort."
         },
         {
           "q": "Was, wenn ich aus Versehen einen falschen Preis eingebe?",
@@ -399,7 +429,8 @@
           "h2": "Berücksichtigt es Flugrouten, Schiffe und meinen Ruhestein?",
           "paragraphs": [
             "Ja. Um einen Schritt zu erreichen, nimmt der geführte Weg die schnellste Strecke über deine Füße, die Flugrouten, die dieser Charakter entdeckt hat, die Schiffe, Zeppeline und die Tiefenbahn der ursprünglichen Welt, und führt dich Etappe für Etappe: zum Flugmeister, fliege nach, das Schiff nach.",
-            "Auf Wunsch zählt auch dein Ruhestein, wenn sein Gasthaus bekannt ist: Kühlt er noch ab, wird die Wartezeit eingerechnet, und er wird nur genommen, wenn er trotzdem am schnellsten ist."
+            "Auf Wunsch zählt auch dein Ruhestein, wenn sein Gasthaus bekannt ist: Kühlt er noch ab, wird die Wartezeit eingerechnet, und er wird nur genommen, wenn er trotzdem am schnellsten ist.",
+            "Ziehe im Atlas einen Schritt entlang der Route, um seinen Platz zu ändern, eine goldene Markierung zeigt, wohin er kommt. Der Schritt, dem du folgst, bleibt der gefolgte."
           ]
         },
         {
@@ -581,6 +612,13 @@
           "h2": "Kann mein Charakterfenster schöner aussehen?",
           "paragraphs": [
             "Ja. Wanderer Outfits gestaltet das Charakterfenster: dein Charakter in der Mitte, deine Teile in zwei Spalten darum, daneben deine Werte, deine Outfits und deine Titel. Jeder Klick wirkt wie im Fenster des Spiels, und ein Link holt das Fenster des Spiels zurück."
+          ]
+        },
+        {
+          "id": "kit",
+          "h2": "Kann ich vom Charakterblatt aus ein Rüstungsset oder einen Stein auf ein Teil setzen?",
+          "paragraphs": [
+            "Ja. Zielst du auf dem Charakterblatt mit einem Rüstungsset, einem Stein oder einer Rolle, treten die Teile hervor, die ihn annehmen, und die anderen werden ausgegraut. Ein Klick auf ein Teil bringt den Gegenstand darauf an, wie auf dem Blatt des Spiels. Solange ein Gegenstand gezielt wird, nimmt ein Klick oder Ziehen nie versehentlich ein Teil ab, auch im Kampf nicht."
           ]
         },
         {

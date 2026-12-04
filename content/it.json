@@ -80,7 +80,8 @@
       "h2": "I miei riquadri e le barre della salute possono essere più puliti in WoW Forever?",
       "paragraphs": [
         "Il tuo riquadro, il bersaglio, il gruppo, i boss e le loro barre di lancio prendono l'aspetto di Wanderer: un ritratto quadrato con il tuo livello e il riposo, salute e risorsa accanto esattamente alla sua altezza, la barra di lancio sotto. Il codice del gioco, i suoi valori e le dimensioni della Modalità modifica restano intatti, e altri tre aspetti sono a una scelta di distanza.",
-        "Se vuoi, una banda morbida mostra quanto infliggeranno ancora i tuoi danni periodici, con un teschio che si riempie quando coprono ciò che resta, e una banda verde scuro quanto cureranno ancora le tue cure periodiche. In combattimento, la barra della vita di un mostro dice chi sta attaccando: verde quando è su di te, giallo quando lo stai perdendo o stai per prenderlo, rosso quando è su un altro. Un mostro o un alleato segnato con un simbolo d'incursione mostra sempre la sua barra della vita sopra la testa."
+        "Se vuoi, una banda morbida mostra quanto infliggeranno ancora i tuoi danni periodici, con un teschio che si riempie quando coprono ciò che resta, e una banda verde scuro quanto cureranno ancora le tue cure periodiche. In combattimento, la barra della vita di un mostro dice chi sta attaccando: verde quando è su di te, giallo quando lo stai perdendo o stai per prenderlo, rosso quando è su un altro. Un mostro o un alleato segnato con un simbolo d'incursione mostra sempre la sua barra della vita sopra la testa.",
+        "Un mostro che non combatte nessuno dei tuoi, perché preso da un altro giocatore, resta grigio: i colori della minaccia valgono solo per i tuoi combattimenti e quelli del tuo gruppo."
       ],
       "image": {
         "file": "frames",
@@ -88,11 +89,20 @@
       }
     },
     {
+      "id": "assistant",
+      "h2": "Gli incantesimi e i potenziamenti della mia classe possono comparire sotto il mio riquadro?",
+      "paragraphs": [
+        "Sì. Una fila di icone sotto il tuo riquadro mostra gli incantesimi propri della tua classe con il conto alla rovescia e le cariche, come sulle tue barre delle azioni: veleni e potenziamenti del ladro, totem, sigilli e aure, armature, munizioni, frammenti d'anima, pietre della salute, gemme di mana e acqua, Fuoco interiore, grida e posture.",
+        "In combattimento mostra ciò che conta in quel momento. A riposo mostra solo ciò che manca, sta finendo o si esaurisce, con un bordo arancione e un'icona attenuata. Non ti dice mai quale incantesimo lanciare e non fa mai rumore. Una scintilla sulla tua barra della risorsa segue il tick di energia di 2 secondi, o la regola dei 5 secondi del tuo mana. Un druido in forma di orso o di gatto tiene il mana in vista su una terza barra, e l'umore del compagno di un cacciatore sta accanto al suo riquadro, arancione quando vuole mangiare. Tutto si trova sotto Riquadri delle unità, Assistente di classe, attivo per impostazione predefinita, e la fila resta dove sta il tuo riquadro se è installato un altro addon di riquadri (ElvUI...)."
+      ]
+    },
+    {
       "id": "items",
       "h2": "Posso vedere a colpo d'occhio se un oggetto è migliore per la mia specializzazione?",
       "paragraphs": [
         "Su un oggetto che potresti indossare, una riga dice come si confronta con ciò che indossi, per come giochi: l'orso e il felino separati per un druido ferino. I pesi sono calcolati dal tuo equipaggiamento e dai tuoi talenti, o regolati a mano, e le scale di Pawn si importano ed esportano come le danno Raidbots e le guide di classe.",
-        "Ogni descrizione dice quanto darebbe un mercante, e un materiale dice quali professioni lo usano, le tue in oro."
+        "Ogni descrizione dice quanto darebbe un mercante, e un materiale dice quali professioni lo usano, le tue in oro.",
+        "Un druido selvatico può anche scegliere il gioco ibrido: un solo equipaggiamento per le due forme, il gatto da solo e l'orso in una folla o in un dungeon. I confronti pesano allora la metà di ciascuno. È una scelta sotto Cosa giochi, e chi non la sceglie non vede mai una terza riga."
       ],
       "image": {
         "file": "items",

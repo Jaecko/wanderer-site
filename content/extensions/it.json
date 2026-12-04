@@ -57,6 +57,13 @@
           ]
         },
         {
+          "id": "kit",
+          "h2": "Quali oggetti accettano il mio kit per armatura o la mia pietra per affilare?",
+          "paragraphs": [
+            "Mentre miri con un oggetto pensato solo per alcuni pezzi, un kit per armatura, una pietra per affilare, una pergamena di incantamento, gli oggetti delle tue borse che lo accettano risaltano e gli altri si attenuano. Tutto torna quando annulli. Decide il giudizio del gioco stesso: un pezzo che lo rifiuterebbe non si illumina mai. Serve un Wanderer aggiornato."
+          ]
+        },
+        {
           "id": "bank",
           "h2": "Posso vedere la mia banca da qualsiasi luogo?",
           "paragraphs": [
@@ -109,7 +116,8 @@
           "h2": "Come sceglie il prezzo di vendita?",
           "paragraphs": [
             "Scegli un oggetto e il suo prezzo viene cercato subito. Il prezzo ottimizzato sta appena sotto la prima offerta credibile, misurato sugli ultimi quattordici giorni; le offerte esca, troppo basse per essere vere, sono escluse, e una riga spiega il perché di quel prezzo. Vendita rapida o prezzo di mercato sono a una scelta di distanza.",
-            "Scrivi un prezzo come preferisci: 1.5, 1g50s o 75s. Un prezzo sotto la metà del valore abituale di un oggetto, o sopra il triplo, appare in rosso e viene chiesto prima di metterlo all'asta, e «Tieni come tuo prezzo» lo rende il minimo mai proposto per quell'oggetto. Ciò che metti da parte in Wanderer Bags viene per primo, gli oggetti identici vengono messi all'asta insieme, e Vendi tutto mette in fila tutto ciò che qui rende più che da un mercante: Spazio mette all'asta il successivo."
+            "Scrivi un prezzo come preferisci: 1.5, 1g50s o 75s. Un prezzo sotto la metà del valore abituale di un oggetto, o sopra il triplo, appare in rosso e viene chiesto prima di metterlo all'asta, e «Tieni come tuo prezzo» lo rende il minimo mai proposto per quell'oggetto. Ciò che metti da parte in Wanderer Bags viene per primo, gli oggetti identici vengono messi all'asta insieme, e Vendi tutto mette in fila tutto ciò che qui rende più che da un mercante: Spazio mette all'asta il successivo.",
+            "La vendita dice anche quanti altri vendono al prezzo più basso. Quando abbastanza prezzi stanno sopra un prezzo più basso tenuto da uno o due venditori soli, spesso un'esca per farti vendere a meno, il prezzo consigliato lo salta e prende il successivo."
           ]
         },
         {
@@ -125,6 +133,24 @@
           "h2": "Come cercare e comprare alla casa d'aste?",
           "paragraphs": [
             "Cerca per nome nelle categorie del gioco, con rarità, livelli, solo oggetti utilizzabili e i tuoi preferiti; le tue ultime ricerche ti aspettano sotto il campo di ricerca. Un prezzo appare in verde quando è ben sotto il suo prezzo abituale, in rosso quando è ben sopra. Le merci si comprano a quantità con il totale indicato prima, gli oggetti a prezzo di acquisto o con un'offerta, e ogni acquisto e ogni offerta vengono confermati."
+          ]
+        },
+        {
+          "id": "deals",
+          "h2": "Può trovare ciò che si vende sotto il prezzo di un mercante?",
+          "paragraphs": [
+            "Sì, con la scheda Occasioni. Aggiungi un oggetto trascinandolo dalle borse sulla sua casella, con Maiusc+clic, o con Aggiungi alle occasioni in Vendi e Compra. Cerca tutto mostra, per ciascuno, quanti si vendono sotto il prezzo del mercante, quanto costano, quanto restituisce il mercante e il tuo guadagno.",
+            "L'acquisto è sorvegliato. Si propone solo ciò che sta sotto il prezzo del mercante, mai le tue aste. Compra tutto controlla prima il prezzo finale del gioco e non compra nulla se si è mosso, anche di un rame; poi ti chiede, con il costo, quanto dà il mercante e il guadagno. Presso un mercante, un pulsante sopra la sua finestra rivende ciò che hai comprato così, e nient'altro delle tue borse.",
+            "Una breve guida, Per iniziare, racconta i due modi di fare oro alla casa d'aste, rivendere a un mercante, che è sicuro, e rimettere un oggetto in vendita più caro, che è una scommessa, con i rischi di ciascuno."
+          ]
+        },
+        {
+          "id": "gear",
+          "h2": "Può trovare il miglior pezzo di equipaggiamento da comprare per il mio personaggio?",
+          "paragraphs": [
+            "Sì, con la scheda Equipaggiamento. Legge tutta la casa d'aste in una volta, cosa che il gioco permette ogni 15 minuti, e mostra la scheda del tuo personaggio con, per ogni posto, il pezzo che vale la pena comprare: il miglior rapporto qualità prezzo o il guadagno maggiore, scegli tu, per ciò che giochi (la stessa scelta dei suggerimenti di Wanderer). Un posto mostra il guadagno sulla sua icona e il prezzo sotto, o dice perché non ne ha.",
+            "Fai clic su un posto per vedere il pezzo, ciò che sostituisce, quanto costa una volta che un mercante riprende il vecchio, e le altre scelte. Il puntatore su un pezzo lo fa indossare al tuo personaggio. Puoi limitarti a ciò che paghi con l'oro che porti, o fissare un prezzo massimo. Un pezzo con variante (dell'Orso, dell'Aquila...) è nominato con essa e ha il suo prezzo. I risultati restano dopo la chiusura della finestra o un ricaricamento.",
+            "WoW Forever non lascia comprare a nessun addon alla casa d'aste, quindi Compra apre proprio quel pezzo nella finestra del gioco, dove lo compri tu."
           ]
         },
         {
@@ -158,6 +184,10 @@
         {
           "q": "Wanderer Auction compra o vende qualcosa da solo?",
           "a": "No. Ogni vendita richiede un tuo gesto, ogni acquisto, offerta e annullamento viene confermato prima. Da un mercante, nulla viene comprato se non clicchi +N o non attivi l'acquisto all'arrivo, con un limite per visita."
+        },
+        {
+          "q": "Wanderer Auction può comprare per me un pezzo di equipaggiamento?",
+          "a": "No. WoW Forever non lascia comprare a nessun addon alla casa d'aste. Nella scheda Equipaggiamento, Compra apre proprio quel pezzo nella finestra del gioco, e lo compri lì."
         },
         {
           "q": "E se scrivo un prezzo sbagliato per errore?",
@@ -399,7 +429,8 @@
           "h2": "Tiene conto delle rotte di volo, delle navi e della Pietra del Ritorno?",
           "paragraphs": [
             "Sì. Per raggiungere una tappa, la strada guidata prende la via più rapida tra i tuoi passi, le rotte di volo che questo personaggio ha scoperto, le navi, gli zeppelin e la tranvia del mondo originale, e ti guida tratto per tratto: dal maestro di volo, vola fino a, la nave per.",
-            "Se vuoi, conta anche la tua Pietra del Ritorno quando la sua locanda è nota: se è ancora in ricarica, l'attesa viene contata, e la si usa solo se arriva comunque prima."
+            "Se vuoi, conta anche la tua Pietra del Ritorno quando la sua locanda è nota: se è ancora in ricarica, l'attesa viene contata, e la si usa solo se arriva comunque prima.",
+            "Nell'Atlante, trascina una tappa lungo il percorso per cambiarne il posto, un segno dorato mostra dove andrà. La tappa che segui resta quella seguita."
           ]
         },
         {
@@ -581,6 +612,13 @@
           "h2": "La mia scheda del personaggio può essere più bella?",
           "paragraphs": [
             "Sì. Wanderer Outfits veste la scheda del personaggio: il tuo personaggio al centro, i tuoi pezzi su due colonne attorno, e accanto le tue caratteristiche, i tuoi completi e i tuoi titoli. Ogni clic funziona come sulla scheda del gioco, e un collegamento riporta quella del gioco."
+          ]
+        },
+        {
+          "id": "kit",
+          "h2": "Posso mettere un kit per armatura o una pietra su un pezzo dalla scheda?",
+          "paragraphs": [
+            "Sì. Sulla scheda del personaggio, mentre miri con un kit per armatura, una pietra o una pergamena, i pezzi che lo accettano risaltano e gli altri si attenuano. Un clic su un pezzo vi applica l'oggetto, come sulla scheda del gioco. Finché un oggetto è mirato, un clic o un trascinamento non toglie mai un pezzo per errore, nemmeno in combattimento."
           ]
         },
         {

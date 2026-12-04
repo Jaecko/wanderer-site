@@ -80,7 +80,8 @@
       "h2": "Meus quadros de unidade e barras de vida podem ficar limpos no WoW Forever?",
       "paragraphs": [
         "Seu quadro, seu alvo, seu grupo, os chefes e as barras de lançamento deles ganham o visual do Wanderer: um retrato quadrado com seu nível e seu descanso, vida e poder ao lado, exatamente na mesma altura, a barra de lançamento embaixo. O código do jogo, seus valores e os tamanhos do Modo de Edição ficam intactos, e três outros visuais estão a uma escolha de distância.",
-        "Se quiser, uma faixa suave mostra o que seu dano ao longo do tempo ainda vai causar, com uma caveira que se enche quando ele cobre o que resta, e uma faixa verde escura o que suas curas ao longo do tempo ainda vão curar. Em combate, a barra de vida de um monstro diz quem ele ataca: verde quando está em você, amarelo quando você está perdendo ou vai tomá-lo, vermelho quando está em outro. Um monstro ou aliado marcado com um símbolo de raide sempre mostra a barra de vida sobre a cabeça."
+        "Se quiser, uma faixa suave mostra o que seu dano ao longo do tempo ainda vai causar, com uma caveira que se enche quando ele cobre o que resta, e uma faixa verde escura o que suas curas ao longo do tempo ainda vão curar. Em combate, a barra de vida de um monstro diz quem ele ataca: verde quando está em você, amarelo quando você está perdendo ou vai tomá-lo, vermelho quando está em outro. Um monstro ou aliado marcado com um símbolo de raide sempre mostra a barra de vida sobre a cabeça.",
+        "Um monstro que não luta contra ninguém do seu lado, porque outro jogador o pegou, fica cinza: as cores de ameaça valem só para os seus combates e os do seu grupo."
       ],
       "image": {
         "file": "frames",
@@ -88,11 +89,20 @@
       }
     },
     {
+      "id": "assistant",
+      "h2": "As magias e os bônus da minha classe podem aparecer sob o meu quadro?",
+      "paragraphs": [
+        "Sim. Uma fileira de ícones sob o seu quadro mostra as magias próprias da sua classe, com a contagem regressiva e as cargas, como nas suas barras de ação: venenos e reforços do ladino, totens, selos e auras, armaduras, munição, fragmentos de alma, pedras de vida, gemas de mana e água, Fogo Interior, gritos e posturas.",
+        "No combate, mostra o que importa naquele momento. Em repouso, mostra só o que falta, está acabando ou está no fim, com uma borda laranja e um ícone esmaecido. Nunca diz qual magia lançar e nunca faz som. Uma faísca na sua barra de recurso acompanha o pulso de energia de 2 segundos, ou a regra dos 5 segundos do seu mana. Um druida em forma de urso ou de gato mantém o mana à vista numa terceira barra, e o humor do bicho de um caçador fica ao lado do seu quadro, laranja quando quer comer. Tudo fica em Quadros de unidade, Assistente de classe, ligado por padrão, e a fileira permanece onde está o seu quadro se outro addon de quadros (ElvUI...) estiver instalado."
+      ]
+    },
+    {
       "id": "items",
       "h2": "Posso ver num relance se um item é melhor para a minha especialização?",
       "paragraphs": [
         "Sobre um item que você poderia usar, uma linha diz como ele se compara com o que você usa, para o seu jeito de jogar: o urso e o felino à parte num druida feral. Os pesos são calculados a partir do seu próprio equipamento e dos seus talentos, ou definidos à mão, e as escalas do Pawn entram e saem como o Raidbots e os guias de classe as fornecem.",
-        "Cada dica diz quanto um mercador pagaria, e um reagente diz quais profissões o usam, as suas em dourado."
+        "Cada dica diz quanto um mercador pagaria, e um reagente diz quais profissões o usam, as suas em dourado.",
+        "Um druida selvagem também pode escolher o jogo híbrido: um só equipamento para as duas formas, o gato sozinho e o urso em multidão ou em masmorra. As comparações pesam então metade de cada um. É uma escolha em O que você joga, e quem não a escolhe nunca vê uma terceira linha."
       ],
       "image": {
         "file": "items",

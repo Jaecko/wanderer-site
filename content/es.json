@@ -80,7 +80,8 @@
       "h2": "¿Pueden verse limpios mis marcos de unidad y barras de salud en WoW Forever?",
       "paragraphs": [
         "Tu marco, tu objetivo, tu grupo, tus jefes y sus barras de lanzamiento adoptan el aspecto de Wanderer: un retrato cuadrado con tu nivel y tu descanso, la salud y el poder a su lado exactamente a su altura, la barra de lanzamiento debajo. El código del juego, sus valores y los tamaños del Modo de edición no se tocan, y otros tres aspectos están a una elección.",
-        "Si quieres, una franja suave muestra el daño que tus efectos periódicos aún van a infligir, con una calavera que se llena a medida que cubre lo que queda, y una franja verde oscuro lo que tus sanaciones periódicas aún van a curar. En combate, la barra de vida de un monstruo dice a quién va: verde cuando está sobre ti, amarillo cuando lo pierdes o vas a tomarlo, rojo cuando está sobre otro. Un monstruo o un aliado marcado con un símbolo de banda siempre muestra su barra de vida sobre la cabeza."
+        "Si quieres, una franja suave muestra el daño que tus efectos periódicos aún van a infligir, con una calavera que se llena a medida que cubre lo que queda, y una franja verde oscuro lo que tus sanaciones periódicas aún van a curar. En combate, la barra de vida de un monstruo dice a quién va: verde cuando está sobre ti, amarillo cuando lo pierdes o vas a tomarlo, rojo cuando está sobre otro. Un monstruo o un aliado marcado con un símbolo de banda siempre muestra su barra de vida sobre la cabeza.",
+        "Un monstruo que no lucha contra nadie de los tuyos, porque lo tiene otro jugador, se queda gris: los colores de amenaza son solo para tus combates y los de tu grupo."
       ],
       "image": {
         "file": "frames",
@@ -88,11 +89,20 @@
       }
     },
     {
+      "id": "assistant",
+      "h2": "¿Pueden los hechizos y beneficios de mi clase aparecer bajo mi marco?",
+      "paragraphs": [
+        "Sí. Una fila de iconos bajo tu marco muestra los hechizos propios de tu clase con su cuenta atrás y sus cargas, como en tus barras de acción: venenos y mejoras del pícaro, tótems, sellos y auras, armaduras, munición, fragmentos de alma, piedras de salud, gemas de maná y agua, Fuego interior, gritos y posturas.",
+        "En combate muestra lo que importa en ese momento. En reposo muestra solo lo que falta, está a punto de acabar o se agota, con un borde naranja y un icono atenuado. Nunca te dice qué hechizo lanzar y nunca hace ruido. Una chispa en tu barra de recurso sigue el pulso de energía de 2 segundos, o la regla de los 5 segundos de tu maná. Un druida en forma de oso o de gato mantiene su maná a la vista en una tercera barra, y el ánimo de la mascota de un cazador se ve junto a su marco, en naranja cuando quiere comer. Todo está en Marcos de unidad, Asistente de clase, activado por defecto, y la fila se queda donde está tu marco si hay otro addon de marcos (ElvUI...) instalado."
+      ]
+    },
+    {
       "id": "items",
       "h2": "¿Puedo ver de un vistazo si un objeto es mejor para mi especialización?",
       "paragraphs": [
         "Sobre un objeto que podrías llevar, una línea dice cómo se compara con lo que llevas, según cómo juegas: el oso y el felino por separado en un druida feral. Los pesos se calculan a partir de tu propio equipo y tus talentos, o se ajustan a mano, y las escalas de Pawn se importan y exportan tal como las dan Raidbots y las guías de clase.",
-        "Cada descripción emergente dice lo que daría un mercader, y un componente dice qué profesiones lo usan, las tuyas en dorado."
+        "Cada descripción emergente dice lo que daría un mercader, y un componente dice qué profesiones lo usan, las tuyas en dorado.",
+        "Un druida feral también puede elegir el juego híbrido: un solo equipo para las dos formas, el gato solo y el oso en una multitud o una mazmorra. Las comparaciones pesan entonces la mitad de cada uno. Es una opción en Lo que juegas, y quien no la elige nunca ve una tercera línea."
       ],
       "image": {
         "file": "items",

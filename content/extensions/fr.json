@@ -150,7 +150,8 @@
           "paragraphs": [
             "Oui, avec l'onglet Équipement. Il lit tout l'hôtel des ventes d'un coup, ce que le jeu permet toutes les 15 minutes, et montre la fiche de votre personnage avec, pour chaque emplacement, la pièce qui vaut l'achat : le meilleur rapport qualité prix ou le plus gros gain, à vous de choisir, pour ce que vous jouez (le même choix que les infobulles de Wanderer). Un emplacement montre le gain sur son icône et le prix dessous, ou dit pourquoi il n'en a pas.",
             "Cliquez sur un emplacement pour voir la pièce, ce qu'elle remplace, ce qu'elle coûte une fois l'ancienne reprise par un marchand, et les autres choix. Le pointeur sur une pièce en habille votre personnage. Vous pouvez vous limiter à ce que votre or permet de payer, ou fixer un prix plafond. Une pièce à variante (de l'Ours, de l'Aigle...) est nommée avec elle et a son propre prix. Les résultats restent après la fermeture de la fenêtre ou un rechargement.",
-            "Pour l'acheter, le bouton vous donne la pièce en lien dans le chat : un Maj+clic dessus, et le jeu la cherche dans sa propre fenêtre de l'hôtel des ventes, où vous l'achetez vous-même."
+            "Pour l'acheter, le bouton vous donne la pièce en lien dans le chat : un Maj+clic dessus, et le jeu la cherche dans sa propre fenêtre de l'hôtel des ventes, où vous l'achetez vous-même.",
+            "Un personnage affiché en 3D, sur la fiche ou parmi l'équipement de l'hôtel des ventes, ne transparaît plus à travers une fenêtre placée devant lui : il s'efface tant que la fenêtre le recouvre et revient dès qu'elle le libère."
           ]
         },
         {

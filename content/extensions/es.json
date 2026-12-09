@@ -150,7 +150,8 @@
           "paragraphs": [
             "Sí, con la pestaña Equipo. Lee toda la casa de subastas de una vez, lo que el juego permite cada 15 minutos, y muestra la hoja de tu personaje con, para cada lugar, la pieza que vale la pena comprar: la mejor relación calidad precio o la mayor mejora, tú eliges, para lo que juegas (la misma elección que en las descripciones de Wanderer). Un lugar muestra la mejora en su icono y el precio debajo, o dice por qué no tiene.",
             "Haz clic en un lugar para ver la pieza, lo que sustituye, lo que cuesta una vez que un mercader recompra la antigua, y las otras opciones. El puntero sobre una pieza se la pone a tu personaje. Puedes limitarte a lo que pagas con el oro que llevas, o fijar un precio máximo. Una pieza con variante (del Oso, del Águila...) se nombra con ella y tiene su propio precio. Los resultados se quedan al cerrar la ventana o recargar.",
-            "Para comprarla, el botón te da la pieza como enlace en el chat: Mayús+clic en él y el juego la busca en su propia ventana de la casa de subastas, donde la compras tú mismo."
+            "Para comprarla, el botón te da la pieza como enlace en el chat: Mayús+clic en él y el juego la busca en su propia ventana de la casa de subastas, donde la compras tú mismo.",
+            "Un personaje mostrado en 3D, en la hoja o entre el equipo de la casa de subastas, ya no se transparenta a través de una ventana situada delante: se aparta mientras la ventana lo cubre y vuelve cuando lo deja libre."
           ]
         },
         {

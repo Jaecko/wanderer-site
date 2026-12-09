@@ -150,7 +150,8 @@
           "paragraphs": [
             "Ja, mit dem Reiter Ausrüstung. Er liest das ganze Auktionshaus auf einmal, was das Spiel alle 15 Minuten erlaubt, und zeigt das Blatt deines Charakters mit dem Teil, das sich für jeden Platz zu kaufen lohnt: das beste Preis-Leistungs-Verhältnis oder der größte Gewinn, deine Wahl, für das, was du spielst (dieselbe Wahl wie bei den Tooltips von Wanderer). Ein Platz zeigt den Gewinn auf seinem Symbol und den Preis darunter oder sagt, warum er keinen hat.",
             "Klicke auf einen Platz, um das Teil zu sehen, was es ersetzt, was es kostet, wenn ein Händler das alte zurücknimmt, und die anderen Möglichkeiten. Der Zeiger über einem Teil zieht deinem Charakter dieses an. Du kannst dich auf das beschränken, was dein Gold bezahlen kann, oder eine Preisgrenze setzen. Ein Teil mit Variante (des Bären, des Adlers ...) wird mit ihr benannt und hat seinen eigenen Preis. Die Ergebnisse bleiben nach dem Schließen des Fensters oder einem Neuladen erhalten.",
-            "Zum Kaufen gibt Ihnen der Knopf das Teil als Link im Chat: Umschalt+Klick darauf, und das Spiel sucht es in seinem eigenen Auktionshausfenster, wo Sie es selbst kaufen."
+            "Zum Kaufen gibt Ihnen der Knopf das Teil als Link im Chat: Umschalt+Klick darauf, und das Spiel sucht es in seinem eigenen Auktionshausfenster, wo Sie es selbst kaufen.",
+            "Ein Charakter in 3D, auf dem Bogen oder unter der Ausrüstung des Auktionshauses, scheint nicht mehr durch ein Fenster vor ihm hindurch: Er tritt zurück, solange das Fenster ihn verdeckt, und kommt wieder, sobald es ihn freigibt."
           ]
         },
         {

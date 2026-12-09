@@ -150,7 +150,8 @@
           "paragraphs": [
             "Sì, con la scheda Equipaggiamento. Legge tutta la casa d'aste in una volta, cosa che il gioco permette ogni 15 minuti, e mostra la scheda del tuo personaggio con, per ogni posto, il pezzo che vale la pena comprare: il miglior rapporto qualità prezzo o il guadagno maggiore, scegli tu, per ciò che giochi (la stessa scelta dei suggerimenti di Wanderer). Un posto mostra il guadagno sulla sua icona e il prezzo sotto, o dice perché non ne ha.",
             "Fai clic su un posto per vedere il pezzo, ciò che sostituisce, quanto costa una volta che un mercante riprende il vecchio, e le altre scelte. Il puntatore su un pezzo lo fa indossare al tuo personaggio. Puoi limitarti a ciò che paghi con l'oro che porti, o fissare un prezzo massimo. Un pezzo con variante (dell'Orso, dell'Aquila...) è nominato con essa e ha il suo prezzo. I risultati restano dopo la chiusura della finestra o un ricaricamento.",
-            "Per comprarlo, il pulsante ti dà il pezzo come link in chat: Maiusc+clic sul link e il gioco lo cerca nella propria finestra della casa d'aste, dove lo compri tu."
+            "Per comprarlo, il pulsante ti dà il pezzo come link in chat: Maiusc+clic sul link e il gioco lo cerca nella propria finestra della casa d'aste, dove lo compri tu.",
+            "Un personaggio mostrato in 3D, sulla scheda o tra l'equipaggiamento della casa d'aste, non traspare più attraverso una finestra davanti a lui: si ritira finché la finestra lo copre e torna quando lo libera."
           ]
         },
         {

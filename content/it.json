@@ -103,7 +103,7 @@
         "Su un oggetto che potresti indossare, una riga dice come si confronta con ciò che indossi, per come giochi: l'orso e il felino separati per un druido ferino. I pesi sono calcolati dal tuo equipaggiamento e dai tuoi talenti, o regolati a mano, e le scale di Pawn si importano ed esportano come le danno Raidbots e le guide di classe.",
         "Ogni descrizione dice quanto darebbe un mercante, e un materiale dice quali professioni lo usano, le tue in oro.",
         "Un druido selvatico può anche scegliere il gioco ibrido: un solo equipaggiamento per le due forme, il gatto da solo e l'orso in una folla o in un dungeon. I confronti pesano allora la metà di ciascuno. È una scelta sotto Cosa giochi, e chi non la sceglie non vede mai una terza riga.",
-        "Un solo verdetto ovunque: suggerimenti, bottino, tiri, mercanti, borse e ricompense delle missioni pongono la stessa domanda, quindi lo stesso pezzo riceve la stessa risposta e la stessa percentuale dovunque lo incontri. Un pezzo che il gioco non ha ancora descritto non dice nulla finché non è noto, e la schermata si corregge quando arriva. Una ricompensa che riempie un posto vuoto, o che aiuta dove nulla di ciò che indossi conta, lo dice a parole."
+        "Un solo verdetto ovunque: suggerimenti, bottino, tiri, mercanti, borse e ricompense delle missioni pongono la stessa domanda, quindi lo stesso pezzo riceve la stessa risposta e la stessa percentuale dovunque lo incontri. Un pezzo che il gioco non ha ancora descritto non dice nulla finché non è noto, e la schermata si corregge quando arriva."
       ],
       "image": {
         "file": "items",
@@ -116,7 +116,7 @@
       "paragraphs": [
         "Wanderer vende la tua cianfrusaglia e ripara dai mercanti, raccoglie il bottino all'istante con il bottino automatico del gioco e ti fa pescare con un doppio clic destro, mentre l'etichetta sopra il galleggiante racconta ogni pesce preso. Ciò che ricompri sempre (frecce, acqua, reagenti) ti viene riproposto con un clic, e gli istruttori hanno un pulsante Impara tutto.",
         "Quando arrivi in una città, un solo avviso riunisce ciò che ti aspetta lì: riparazioni, nuovi incantesimi, la tua lista della spesa, la posta. Tutto ciò che agisce per te si può disattivare, e tenere premuto Maiusc lascia sempre tutto nelle tue mani.",
-        "Sotto le schede di un mercante, una riga dice da dove vengono i tuoi riacquisti abituali: «Ricompri spesso». Wanderer li impara da solo da ciò che compri a pile e porti con te quando te ne vai. Non sono la tua lista della spesa, e il suggerimento spiega come fargliene dimenticare uno. Wanderer Auction li mostra nella sua lista della spesa."
+        "Sotto le schede di un mercante, una riga dice da dove vengono i tuoi riacquisti abituali: «Ricompri spesso». Wanderer li impara da solo da ciò che compri a pile e porti con te quando te ne vai. Non sono la tua lista della spesa, e il suggerimento spiega come fargliene dimenticare uno."
       ]
     },
     {
@@ -124,8 +124,7 @@
       "h2": "Le finestre del mercante, del bottino e dei tiri possono essere calme come il resto?",
       "paragraphs": [
         "Sì. I mercanti si aprono in una finestra di Wanderer: tutta la loro merce in un'unica lista, ognuna col suo prezzo, segnato ciò che non puoi usare o già conosci, e il riacquisto, le riparazioni e la tua cianfrusaglia nello stesso posto. Il bottino si apre in una finestra calma che dice quanto vale ogni cosa, e i tiri di gruppo si riuniscono in una finestra con Necessità, Avidità e Passo. Ognuna conserva un collegamento alla finestra del gioco, e un'impostazione la riporta per sempre.",
-        "Le finestre di Wanderer hanno due stili: il suo, calmo e scuro, o il design del gioco, con le sue cornici, barre del titolo, pulsanti e caselle, a una scelta nelle opzioni. Le altre finestre del gioco mantengono il loro aspetto, e i colori di Wanderer su di esse restano a un'opzione di distanza. Il segnalino di navigazione del gioco mostra la strada verso la missione seguita, e ciò che raccogli sale sul lato dello schermo, denaro compreso, anche quello di una lettera.",
-        "Un personaggio mostrato in 3D, sulla scheda o tra l'equipaggiamento della casa d'aste, non traspare più attraverso una finestra davanti a lui: si ritira finché la finestra lo copre e torna quando lo libera."
+        "Le finestre di Wanderer hanno due stili: il suo, calmo e scuro, o il design del gioco, con le sue cornici, barre del titolo, pulsanti e caselle, a una scelta nelle opzioni. Le altre finestre del gioco mantengono il loro aspetto, e i colori di Wanderer su di esse restano a un'opzione di distanza. Il segnalino di navigazione del gioco mostra la strada verso la missione seguita, e ciò che raccogli sale sul lato dello schermo, denaro compreso, anche quello di una lettera."
       ]
     },
     {
@@ -133,8 +132,7 @@
       "h2": "L'interfaccia può farsi da parte mentre viaggio o sono assente?",
       "paragraphs": [
         "In volo l'interfaccia sfuma, la telecamera si allontana e una scheda annuncia la tua destinazione. Lontano dalla tastiera, la telecamera ti gira lentamente intorno, ti fa sedere accanto al fuoco o si alza sul paesaggio. La modalità foto nasconde tutto con un solo tasto. Se i movimenti della visuale ti danno fastidio, Movimenti calmi lascia la visuale dove l'hai messa e niente scivola sullo schermo.",
-        "La minimappa e il tracciamento delle missioni possono prendere l'aspetto discreto di Wanderer, una barra sottile riunisce il suo menu e le icone dei tuoi addon, e ogni finestra del gioco si apre dove l'hai lasciata, l'ultima cliccata davanti. Quests, la mappa e i tuoi messaggi restano su quella barra; ogni altra finestra aspetta in Altro, una scheda con l'icona e il conteggio di ciascuna, dove una stella la fissa alla barra, per ogni profilo.",
-        "Il pulsante di Wanderer sulla minimappa si unisce ai cassetti di icone degli altri addon (ElvUI, MinimapButtonButton e simili), che lo gestiscono come qualsiasi altro: stesso aspetto, stessi clic, posizione conservata. Solo i veri pulsanti di addon entrano nella barra di Wanderer. I segni che GatherMate2, HandyNotes o Questie disegnano sulla minimappa restano dove sono."
+        "La minimappa e il tracciamento delle missioni possono prendere l'aspetto discreto di Wanderer, una barra sottile riunisce il suo menu e le icone dei tuoi addon, e ogni finestra del gioco si apre dove l'hai lasciata, l'ultima cliccata davanti. Quests, la mappa e i tuoi messaggi restano su quella barra; ogni altra finestra aspetta in Altro, una scheda con l'icona e il conteggio di ciascuna, dove una stella la fissa alla barra, per ogni profilo."
       ],
       "image": {
         "file": "travel",
@@ -183,7 +181,7 @@
       "paragraphs": [
         "Sì. Wanderer non tocca la modalità controller del gioco: le finestre, le borse, la mappa e i menu del gioco funzionano come sempre. Anche ogni finestra di Wanderer si usa con il controller: la croce direzionale passa da un pulsante all'altro, con una cornice dorata sulla tua scelta, il tasto in basso clicca, quello a destra chiude, quello in alto fa il clic destro e lo stick destro scorre.",
         "I grilletti passano da una finestra aperta all'altra, comprese quelle del gioco, e chiudendone una torni dov'eri. I menu diventano schede, il tasto del touchpad apre la barra di Wanderer in cima allo schermo, da cui si apre tutta la famiglia, e in combattimento ogni tasto torna al gioco. Le tue barre delle azioni restano visibili e si attenuano solo durante le conversazioni. Le impostazioni che richiedono mouse o tastiera lo dicono, e le parole sullo schermo cambiano subito quando passi dal mouse al controller.",
-        "Tieni premuto il grilletto sinistro e premi Vista (Crea su un controller PlayStation) per entrare nella barra di Wanderer: ora funziona con ogni controller, non solo con il touchpad. I suggerimenti a schermo mostrano entrambi."
+        "Tieni premuto il grilletto sinistro e premi Vista (Crea su un controller PlayStation) per entrare nella barra di Wanderer: ora funziona con ogni controller, non solo con il touchpad."
       ]
     }
   ],
@@ -231,8 +229,8 @@
         "a": "Sì, del tutto, e nulla esce dal tuo gioco: nessuna comunicazione con altri giocatori o siti web."
       },
       {
-        "q": "Funziona con GatherMate2, HandyNotes e i miei addon per i pulsanti della minimappa?",
-        "a": "Sì. I cassetti di icone degli altri addon gestiscono il pulsante di Wanderer come qualsiasi altro, e i segni che GatherMate2, HandyNotes o Questie disegnano sulla minimappa restano lì. Con Wanderer Maps, i punti di raccolta di GatherMate2 e le note di HandyNotes compaiono anche nell'Atlante."
+        "q": "Funziona con GatherMate2, HandyNotes e Questie?",
+        "a": "Sì. I cassetti di icone degli altri addon gestiscono il pulsante di Wanderer come qualsiasi altro, e i segni che GatherMate2, HandyNotes o Questie disegnano sulla minimappa restano lì."
       }
     ]
   },

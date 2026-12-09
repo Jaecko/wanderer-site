@@ -103,7 +103,7 @@
         "Über einem Gegenstand, den du tragen könntest, sagt eine Zeile, wie er sich mit dem vergleicht, was du trägst, für deine Spielweise: Bär und Katze getrennt bei einem wilden Druiden. Die Gewichte werden aus deiner eigenen Ausrüstung und deinen Talenten ermittelt oder von Hand eingestellt, und die Skalen von Pawn lassen sich importieren und exportieren, wie Raidbots und die Klassenleitfäden sie liefern.",
         "Jeder Tooltip nennt, was ein Händler zahlen würde, und ein Reagenz sagt, welche Berufe es verwenden, deine in Gold.",
         "Ein wilder Druide kann auch das Hybridspiel wählen: eine Ausrüstung für beide Gestalten, die Katze allein und der Bär in einer Menge oder einem Dungeon. Die Vergleiche gewichten dann je zur Hälfte. Es ist eine Wahl unter Was du spielst, und wer sie nicht trifft, sieht nie eine dritte Zeile.",
-        "Ein Urteil überall: Tooltips, Beute, Würfe, Händler, Taschen und Questbelohnungen stellen dieselbe Frage, also bekommt dasselbe Stück dieselbe Antwort und dieselbe Prozentzahl, wo immer du ihm begegnest. Ein Stück, das das Spiel noch nicht beschrieben hat, sagt nichts, bis es bekannt ist, und die Anzeige korrigiert sich, sobald es ankommt. Eine Belohnung, die einen leeren Platz füllt oder dort hilft, wo nichts von dem zählt, was du trägst, sagt es in Worten."
+        "Ein Urteil überall: Tooltips, Beute, Würfe, Händler, Taschen und Questbelohnungen stellen dieselbe Frage, also bekommt dasselbe Stück dieselbe Antwort und dieselbe Prozentzahl, wo immer du ihm begegnest. Ein Stück, das das Spiel noch nicht beschrieben hat, sagt nichts, bis es bekannt ist, und die Anzeige korrigiert sich, sobald es ankommt."
       ],
       "image": {
         "file": "items",
@@ -116,7 +116,7 @@
       "paragraphs": [
         "Wanderer verkauft bei Händlern deinen Plunder und repariert, plündert sofort mit dem automatischen Plündern des Spiels und lässt dich mit einem Doppel-Rechtsklick angeln, während das Schildchen über dem Schwimmer jeden Fang erzählt. Was du immer wieder kaufst (Pfeile, Wasser, Reagenzien), wird mit einem Klick erneut angeboten, und Lehrer bekommen einen Knopf Alles lernen.",
         "Kommst du in eine Stadt, fasst ein Hinweis zusammen, was dort auf dich wartet: Reparaturen, neue Zauber, deine Einkaufsliste, deine Post. Alles, was für dich handelt, lässt sich ausschalten, und mit gehaltener Umschalttaste bleibt immer alles von Hand.",
-        "Unter den Reitern eines Händlers sagt eine Zeile, woher deine üblichen Nachkäufe kommen: „Du kaufst oft nach“. Wanderer lernt sie von selbst aus dem, was du stapelweise kaufst und beim Weggehen bei dir trägst. Sie sind nicht deine Einkaufsliste, und der Tooltip erklärt, wie du einen vergessen lässt. Wanderer Auction zeigt sie in seiner Einkaufsliste."
+        "Unter den Reitern eines Händlers sagt eine Zeile, woher deine üblichen Nachkäufe kommen: „Du kaufst oft nach“. Wanderer lernt sie von selbst aus dem, was du stapelweise kaufst und beim Weggehen bei dir trägst. Sie sind nicht deine Einkaufsliste, und der Tooltip erklärt, wie du einen vergessen lässt."
       ]
     },
     {
@@ -124,8 +124,7 @@
       "h2": "Können die Fenster für Händler, Beute und Würfe so ruhig aussehen wie der Rest?",
       "paragraphs": [
         "Ja. Händler öffnen sich in einem Wanderer-Fenster: alle Waren in einer Liste, jede mit ihrem Preis, markiert, was du nicht nutzen kannst oder schon kennst, dazu Rückkauf, Reparaturen und dein Plunder an einem Ort. Beute öffnet sich in einem ruhigen Fenster, das sagt, was jedes Ding wert ist, und Gruppenwürfe sammeln sich in einem Fenster mit Bedarf, Gier und Passen. Jedes behält einen Link zum Fenster des Spiels, und eine Einstellung bringt es dauerhaft zurück.",
-        "Wanderers eigene Fenster gibt es in zwei Stilen: seinem eigenen, ruhig und dunkel, oder dem Design des Spiels, mit seinen Rahmen, Titelleisten, Schaltflächen und Kästchen, eine Wahl in den Einstellungen. Die anderen Fenster des Spiels behalten ihr Aussehen, Wanderers Farben auf ihnen bleiben eine Option entfernt. Der Navigationsmarker des Spiels zeigt den Weg zur verfolgten Quest, und was du aufhebst, steigt am Rand des Bildschirms auf, Geld inbegriffen, sogar aus einem Brief.",
-        "Ein Charakter in 3D, auf dem Bogen oder unter der Ausrüstung des Auktionshauses, scheint nicht mehr durch ein Fenster vor ihm hindurch: Er tritt zurück, solange das Fenster ihn verdeckt, und kommt wieder, sobald es ihn freigibt."
+        "Wanderers eigene Fenster gibt es in zwei Stilen: seinem eigenen, ruhig und dunkel, oder dem Design des Spiels, mit seinen Rahmen, Titelleisten, Schaltflächen und Kästchen, eine Wahl in den Einstellungen. Die anderen Fenster des Spiels behalten ihr Aussehen, Wanderers Farben auf ihnen bleiben eine Option entfernt. Der Navigationsmarker des Spiels zeigt den Weg zur verfolgten Quest, und was du aufhebst, steigt am Rand des Bildschirms auf, Geld inbegriffen, sogar aus einem Brief."
       ]
     },
     {
@@ -133,8 +132,7 @@
       "h2": "Kann die Oberfläche zurücktreten, wenn ich reise oder nicht da bin?",
       "paragraphs": [
         "Im Flug verblasst die Oberfläche, die Kamera tritt zurück, und eine Karte nennt dein Ziel. Bist du nicht an der Tastatur, kreist die Kamera langsam um dich, setzt dich ans Feuer oder zieht sich über die Landschaft zurück. Der Fotomodus blendet mit einer Taste alles aus. Stören dich Kamerabewegungen, lässt Ruhige Bewegungen die Kamera, wo du sie hingestellt hast, und nichts gleitet über den Bildschirm.",
-        "Die Minikarte und die Questverfolgung können den ruhigen Stil von Wanderer annehmen, eine schmale Leiste vereint sein Menü und die Symbole deiner Addons, und jedes Fenster des Spiels öffnet sich dort, wo du es gelassen hast, das zuletzt angeklickte vorn. Quests, die Karte und deine Nachrichten bleiben auf dieser Leiste; jedes andere Fenster wartet unter Mehr, einer Karte mit dem Symbol und der Zahl jedes Fensters, wo ein Stern es an die Leiste heftet, für jedes Profil.",
-        "Der Minikarten-Knopf von Wanderer reiht sich in die Symbolschubladen anderer Addons ein (ElvUI, MinimapButtonButton und Ähnliche), die ihn wie jeden anderen verwalten: gleiches Aussehen, gleiche Klicks, sein Platz bleibt erhalten. Nur echte Addon-Knöpfe kommen in die Leiste von Wanderer. Die Markierungen, die GatherMate2, HandyNotes oder Questie auf die Minikarte zeichnen, bleiben dort, wo sie sind."
+        "Die Minikarte und die Questverfolgung können den ruhigen Stil von Wanderer annehmen, eine schmale Leiste vereint sein Menü und die Symbole deiner Addons, und jedes Fenster des Spiels öffnet sich dort, wo du es gelassen hast, das zuletzt angeklickte vorn. Quests, die Karte und deine Nachrichten bleiben auf dieser Leiste; jedes andere Fenster wartet unter Mehr, einer Karte mit dem Symbol und der Zahl jedes Fensters, wo ein Stern es an die Leiste heftet, für jedes Profil."
       ],
       "image": {
         "file": "travel",
@@ -183,7 +181,7 @@
       "paragraphs": [
         "Ja. Wanderer lässt den Controller-Modus des Spiels unberührt: Fenster, Taschen, Karte und Menüs des Spiels funktionieren wie immer. Auch jedes Fenster von Wanderer lässt sich mit dem Controller bedienen: Das Steuerkreuz springt von Schaltfläche zu Schaltfläche, ein goldener Rahmen zeigt deine Wahl, die untere Taste klickt, die rechte schließt, die obere ist der Rechtsklick, und der rechte Stick scrollt.",
         "Die Trigger wechseln zwischen den offenen Fenstern, die des Spiels eingeschlossen, und schließt du eines, bist du wieder dort, wo du warst. Menüs werden zu Karten, die Touchpad-Taste öffnet die Leiste von Wanderer oben am Bildschirm, von der aus sich die ganze Familie öffnet, und im Kampf gehört jede Taste wieder dem Spiel. Deine Aktionsleisten bleiben sichtbar und blenden sich nur während Gesprächen aus. Einstellungen, die Maus oder Tastatur brauchen, sagen es, und die Wörter auf dem Bildschirm folgen sofort, wenn du zwischen Maus und Controller wechselst.",
-        "Halte den linken Trigger und drücke Ansicht (Erstellen beim PlayStation-Controller), um die Leiste von Wanderer zu betreten: Das geht jetzt mit jedem Controller, nicht nur mit dem Touchpad. Die Hinweise auf dem Bildschirm zeigen beides."
+        "Halte den linken Trigger und drücke Ansicht (Erstellen beim PlayStation-Controller), um die Leiste von Wanderer zu betreten: Das geht jetzt mit jedem Controller, nicht nur mit dem Touchpad."
       ]
     }
   ],
@@ -231,8 +229,8 @@
         "a": "Ja, vollständig, und nichts verlässt dein Spiel: keine Verbindung zu anderen Spielern oder Websites."
       },
       {
-        "q": "Funktioniert es mit GatherMate2, HandyNotes und meinen Addons für Minikarten-Knöpfe?",
-        "a": "Ja. Die Symbolschubladen anderer Addons verwalten den Knopf von Wanderer wie jeden anderen, und die Markierungen, die GatherMate2, HandyNotes oder Questie auf die Minikarte zeichnen, bleiben dort. Mit Wanderer Maps erscheinen die Sammelpunkte von GatherMate2 und die Notizen von HandyNotes auch im Atlas."
+        "q": "Funktioniert es mit GatherMate2, HandyNotes und Questie?",
+        "a": "Ja. Die Symbolschubladen anderer Addons verwalten den Knopf von Wanderer wie jeden anderen, und die Markierungen, die GatherMate2, HandyNotes oder Questie auf die Minikarte zeichnen, bleiben dort."
       }
     ]
   },

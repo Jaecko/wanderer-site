@@ -150,7 +150,8 @@
           "paragraphs": [
             "Sim, com a aba Equipamento. Ele lê a casa de leilões inteira de uma vez, o que o jogo permite a cada 15 minutos, e mostra a ficha do seu personagem com, para cada lugar, a peça que vale a compra: o melhor custo-benefício ou o maior ganho, você escolhe, para o que você joga (a mesma escolha das dicas do Wanderer). Um lugar mostra o ganho no seu ícone e o preço embaixo, ou diz por que não tem.",
             "Clique num lugar para ver a peça, o que ela substitui, quanto custa depois que um mercador recompra a antiga, e as outras opções. O ponteiro sobre uma peça veste seu personagem com ela. Você pode ficar no que o ouro que carrega paga, ou fixar um preço máximo. Uma peça com variante (do Urso, da Águia...) é nomeada com ela e tem o seu próprio preço. Os resultados ficam depois de fechar a janela ou recarregar.",
-            "Para comprar, o botão dá a peça como link no chat: Shift+clique nele e o jogo a procura na própria janela da casa de leilões, onde você mesmo a compra."
+            "Para comprar, o botão dá a peça como link no chat: Shift+clique nele e o jogo a procura na própria janela da casa de leilões, onde você mesmo a compra.",
+            "Um personagem mostrado em 3D, na ficha ou entre o equipamento da casa de leilões, não aparece mais através de uma janela à frente dele: ele se afasta enquanto a janela o cobre e volta quando ela o libera."
           ]
         },
         {

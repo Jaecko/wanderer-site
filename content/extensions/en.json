@@ -150,7 +150,8 @@
           "paragraphs": [
             "Yes, with the Gear tab. It reads the whole auction house at once, which the game allows every 15 minutes, and shows your character's sheet with, for each place, the piece worth buying: the best value or the biggest gain, your choice, for what you play (the same choice as Wanderer's tooltips). A place shows the gain on its icon and the price below, or says why it has none.",
             "Click a place to see the piece, what it replaces, what it costs once a merchant takes back the old one, and the other choices. The pointer over a piece dresses your character in it. You can keep to what you can pay with the gold you carry, or set a price ceiling. A piece with a variant (of the Bear, of the Eagle...) is named with it and has its own price. The results stay after you close the window or reload.",
-            "To buy it, the button gives you the piece as a link in the chat: Shift+click it and the game looks it up in its own auction house window, where you buy it yourself."
+            "To buy it, the button gives you the piece as a link in the chat: Shift+click it and the game looks it up in its own auction house window, where you buy it yourself.",
+            "A character shown in 3D, on the sheet or among the auction house's gear, no longer shows through a window in front of it: it steps away while the window covers it and comes back when it is uncovered."
           ]
         },
         {

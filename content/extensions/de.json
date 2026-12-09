@@ -132,7 +132,8 @@
           "id": "buy",
           "h2": "Wie suche und kaufe ich?",
           "paragraphs": [
-            "Suche nach Name in den Kategorien des Spiels, mit Seltenheit, Stufen, nur benutzbaren Gegenständen und deinen Favoriten; deine letzten Suchen warten unter dem Suchfeld. Ein Preis erscheint in Grün, wenn er deutlich unter seinem üblichen Preis liegt, in Rot, wenn deutlich darüber. Waren kaufst du nach Menge, die Gesamtkosten werden zuerst genannt, Gegenstände per Sofortkauf oder Gebot, und jeder Kauf und jedes Gebot wird bestätigt."
+            "Suche nach Name in den Kategorien des Spiels, mit Seltenheit, Stufen, nur benutzbaren Gegenständen und deinen Favoriten; deine letzten Suchen warten unter dem Suchfeld. Ein Preis erscheint in Grün, wenn er deutlich unter seinem üblichen Preis liegt, in Rot, wenn deutlich darüber. Waren kaufst du nach Menge, die Gesamtkosten werden zuerst genannt, Gegenstände per Sofortkauf oder Gebot, und jeder Kauf und jedes Gebot wird bestätigt.",
+            "Wanderer bereitet den Kauf vor und bittet dich, ihn zu bestätigen. Lehnt das Spiel einen Kauf durch ein Addon ab, wirst du einmal informiert, die Ablehnung wird gemerkt, und die Kaufknöpfe werden zu „Im Fenster des Spiels kaufen“: Der Gegenstand wird als Link in den Chat gelegt, und das Fenster des Spiels öffnet sich darauf, damit du ihn selbst kaufst. Nichts scheitert stillschweigend. /wauction buy sagt, wie gekauft wird, und /wauction buy retry versucht es erneut."
           ]
         },
         {
@@ -171,7 +172,8 @@
           "h2": "Kann ich eine Einkaufsliste führen?",
           "paragraphs": [
             "Ja, und sie öffnet sich überall. Füge einen Gegenstand aus deinen Taschen, deinen Quests, deinem Merkzettel oder dem Fenster eines Berufs hinzu, das die Reagenzien schickt, die dir fehlen, und sagt, was das Rezept kostet und was es einbringt. Eine Zeile kann einmalig sein oder mit einer Anzahl immer dabei: Pfeile, Essen, Reagenzien. Im Auktionshaus wird die ganze Liste auf einmal gesucht, das Günstigste zuerst.",
-            "Bei einem Händler, der ihn verkauft, kauft ein Link +N genau das Fehlende. Auf Wunsch wird es beim Eintreffen gekauft, nur für Gold und unter einer Grenze pro Besuch, und der Bankier kann zuerst herausgeben, was deine Bank enthält. Halte Umschalt, um beides zu überspringen."
+            "Bei einem Händler, der ihn verkauft, kauft ein Link +N genau das Fehlende. Auf Wunsch wird es beim Eintreffen gekauft, nur für Gold und unter einer Grenze pro Besuch, und der Bankier kann zuerst herausgeben, was deine Bank enthält. Halte Umschalt, um beides zu überspringen.",
+            "Ein Abschnitt der Liste, Übliche Nachkäufe, zeigt, was Wanderer als etwas gelernt hat, das du bei Händlern immer wieder kaufst, mit der üblichen Anzahl und dem, was du trägst. Klicke einen an, um ihn zu vergessen oder in deine Einkaufsliste zu legen, immer bei dir, bei Ankunft gekauft, wenn du das gewählt hast. Nichts darüber hinaus wird von selbst gekauft, und ohne gelernte Vorräte erscheint der Abschnitt nicht."
           ]
         }
       ],
@@ -203,6 +205,10 @@
         {
           "q": "Teilen sich meine Charaktere die Einkaufsliste?",
           "a": "Die Liste gehört jedem Charakter selbst. Die Preise, die du gesehen hast, teilen sich alle."
+        },
+        {
+          "q": "Was, wenn das Spiel einen Kauf ablehnt?",
+          "a": "Wanderer sagt es dir einmal und merkt es sich. Die Kaufknöpfe werden dann zu „Im Fenster des Spiels kaufen“: der Gegenstand als Link im Chat und das Fenster des Spiels, um ihn selbst zu kaufen. Nichts scheitert stillschweigend. /wauction buy retry versucht es erneut von Wanderer aus."
         }
       ]
     },
@@ -313,7 +319,8 @@
           "h2": "Kann es die annehmbaren Quests auf der Weltkarte zeigen?",
           "paragraphs": [
             "Ja. Das „!“ des Spiels erscheint bei jedem Questgeber mit einer Quest, die du jetzt annehmen könntest, von drei Stufen unter deiner bis drei darüber, und auf Wunsch auch die älteren, ausgegraut. Jeder Questgeber, jedes Ziel und jede Abgabe ist einen Klick entfernt: verfolgt vom Pfeil von Wanderer Maps oder mit der Nadel des Spiels.",
-            "Jeder Dungeon und Schlachtzug hat einen Knopf, der seinen Eingang auf deiner Karte markiert, direkt an der Tür, auch wo das Spiel keinen nennt. In der Nähe eines Dungeons kann ein dezenter Hinweis sagen, wie viele seiner Quests du vorher noch annehmen könntest."
+            "Jeder Dungeon und Schlachtzug hat einen Knopf, der seinen Eingang auf deiner Karte markiert, direkt an der Tür, auch wo das Spiel keinen nennt. In der Nähe eines Dungeons kann ein dezenter Hinweis sagen, wie viele seiner Quests du vorher noch annehmen könntest.",
+            "Im Atlas decken die Gebiete einer Quest mehr von dem ab, was sie verlangt: Dinge, die man vom Boden aufsammelt (Kisten, Pflanzen, Truhen), haben ihre Gebiete, die kleineren Lager einer Kreatur fehlen nicht mehr, und Kreaturen, die in WoW Forever an neuen Orten stehen, erscheinen dort ebenfalls. Die Questgeber und Kreaturen von Dun Morogh, die es nur in Forever gibt, haben ihren Platz auf der Karte. Eine Quest, deren Ziele überall liegen, nimmt nicht mehr die ganze Karte ein: Jede Quest behält ihren Anteil, und eine mit mehr Orten als gezeigt bekommt zusätzlich die Gebiete des Spiels. Etwa fünfzehn Quests von Forever ohne Zone erscheinen jetzt in der Zone, in der man sie erhält."
           ]
         },
         {
@@ -389,8 +396,9 @@
           "h2": "Kann die Karte zeigen, wo meine Questziele sind?",
           "paragraphs": [
             "Ja, wenn Wanderer Quests installiert ist. Im Atlas ist jedes Ziel eine blaue Zone um die Stelle, an der die Kreaturen und Objekte stehen, nach den Daten von pfQuest, mit eigener Umrisslinie, damit sich überlappende Quests auseinanderzuhalten sind. Was erledigt ist, verschwindet, und eine fertige Quest zeigt, wer sie entgegennimmt. Jede verlangte Kreatur und jedes Objekt hat seine eigene Zone, dort, wo es wirklich steht: vier Kreaturen an vier Orten ergeben vier Zonen, und die Zone unter der Maus nennt, was dort ist.",
-            "Ein Klick auf eine Zone setzt die Quest an den Anfang deiner Liste in Wanderer Quests, und ihre Ziele stehen in der Seitenleiste. Die Positionen stammen aus öffentlichen Daten, Forever kann also manche Kreaturen versetzt haben. Eine Quest, die die Daten nicht kennen, behält die eine Markierung, die ihr das Spiel gibt.",
-            "Eine im Atlas gewählte Quest öffnet ihr Blatt von Wanderer Quests daneben, alles, was sie sagt, verlangt und gibt, und das Seitenfeld behält seine Liste, die Quest in Gold hervorgehoben. Die Quest, der du folgst, bleibt auf ihrer Karte gewählt, solange nichts anderes gewählt ist, ein Kästchen neben jeder Quest verfolgt sie in deinen Zielen oder lässt sie los, und ein Rechtsklick bietet an, hinzugehen, sie zu teilen oder abzubrechen, nach Rückfrage."
+            "Ein Klick auf eine Zone setzt die Quest an den Anfang deiner Liste in Wanderer Quests, und ihre Ziele stehen in der Seitenleiste. Der Atlas zeigt für jede unerledigte Quest der Karte das eigene Questgebiet des Spiels, und die, der du folgst oder die du wählst, hebt sich in einer zweiten, kräftigeren Ebene ab. Die aus den Questdaten berechneten Zonen springen nur für Quests ein, die das Spiel nicht auf dieser Karte verortet, nie beides zugleich. Fahre über ein Gebiet oder klicke darauf, und das Spiel sagt, welche Quest es ist. Die Positionen stammen aus öffentlichen Daten, Forever kann also manche Kreaturen versetzt haben.",
+            "Eine im Atlas gewählte Quest öffnet ihr Blatt von Wanderer Quests daneben, alles, was sie sagt, verlangt und gibt, und das Seitenfeld behält seine Liste, die Quest in Gold hervorgehoben. Die Quest, der du folgst, bleibt auf ihrer Karte gewählt, solange nichts anderes gewählt ist, ein Kästchen neben jeder Quest verfolgt sie in deinen Zielen oder lässt sie los, und ein Rechtsklick bietet an, hinzugehen, sie zu teilen oder abzubrechen, nach Rückfrage.",
+            "Die Liste Auf dieser Karte in der Seitenleiste liest sich wie das Journal: dieselben Zeilen, die Stufe nach Schwierigkeit gefärbt, erledigte Ziele von gesamt, Fehlgeschlagen in Rot, ein Kästchen zum Verfolgen und ein Symbol bei der Quest zum Abgeben, in einer echten scrollbaren Liste. Ein Klick wählt die Quest und rahmt sie ein, ein Rechtsklick öffnet ihren Bogen, Umschalt+Klick setzt sie als Link. Eine Suche über Journal und Liste findet deine Quests nach Titel, Ziel oder Zone, ohne auf Groß- und Kleinschreibung oder Akzente zu achten, und Esc löscht sie."
           ]
         },
         {
@@ -399,6 +407,24 @@
           "paragraphs": [
             "Ja, mit Wanderer Bestiary. Unter deinen Quests listet Auf dieser Karte die Kreaturen, die sie dort verlangen, jede mit ihrem Porträt, und ein Klick öffnet ihre Karte neben dem Atlas.",
             "Von der Karte einer Kreatur aus zeichnet Im Atlas ihren Lebensraum als sanft rote Zonen mit klarem Rand. Der Rest der Karte tritt so lange zurück, das Kreuz des Seitenfelds gibt dir die Karte zurück, wie du sie hattest, und ein Klick in eine Zone öffnet die Karte erneut. Ein Boss oder ein Seltener, dem du nie begegnet bist, behält sein Geheimnis."
+          ]
+        },
+        {
+          "id": "gathering",
+          "h2": "Kann die Karte zeigen, wo ich Kräuter und Erz sammle?",
+          "paragraphs": [
+            "Ja, mit Wanderer Professions. Der Atlas und die Minikarte zeigen die Kräuter und Erzadern deiner Berufe: Kräuter für Kräuterkundige, Adern für Bergleute, beides für beides und nichts ohne einen der Berufe. Fahre über einen Ort für seinen Namen und die verlangte Fertigkeit; Orte, die dein Rang noch nicht sammeln kann, sind ausgegraut. Ein Schalter, Sammelorte anzeigen, schaltet sie für jeden Charakter aus. Umschalt+Klick auf einen Ort für seinen Kartenlink, Strg+Klick macht ihn zu einem Schritt.",
+            "Die Minikarte lügt dabei nicht. Jeder Ort hat einen Zustand: möglich, ein kleiner blasser Punkt; bestätigt, wenn du oder einer deiner Charaktere dort gesammelt hat, mit dem echten Symbol; gesammelt, eine Weile ausgeblendet; leer gesehen, wenn du direkt davor standest und das Spiel nichts anbot, einige Minuten blasser. Sie liest nur, was das Spiel zeigt, und ändert nie eine Spieleinstellung.",
+            "Sammeln lehrt die Karte. Ein gesammeltes Kraut oder eine Ader bestätigt den nächsten bekannten Ort oder fügt einen neuen hinzu, so findet man Orte, die nur Forever hat, beim Spielen. Was gelernt wird, gehört zum Account, denn die Welt ist geteilt. Dein Pfeil bleibt frei: keine Markierung in einem Kreis um die Mitte der Minikarte, und ein Ort, der näher als 30 Meter liegt, blendet aus, damit der Aufspür-Punkt des Spiels sichtbar bleibt. Es werden nur die nächsten Orte gezeichnet, und die Minikarte sagt, wenn es mehr gibt.",
+            "Im Atlas färben sich Zonen mit vielen Sammelorten in ein sanftes Grün, bestätigte Orte sind deutlich zu sehen, gesammelte oder leere blass. Ein Knopf Sammeltour (oder /wmaps tour) legt von deinem Standort aus eine Runde durch die Orte der Zone, die bestätigten zuerst, als deine Route mit ihrem Pfeil. Er fragt nach, bevor er eine Route ersetzt, der du folgst, und derselbe Knopf beendet sie. Die Größe des freien Kreises, die Ausblendedistanz, die Zahl der Orte und die Zeit der Ausblendung nach dem Sammeln stehen in den Einstellungen."
+          ]
+        },
+        {
+          "id": "other-addons",
+          "h2": "Funktioniert es mit GatherMate2, HandyNotes und Questie?",
+          "paragraphs": [
+            "Ja. Ihre Markierungen bleiben auf der Minikarte, wo diese Addons sie zeichnen. Der Atlas zeigt außerdem die Sammelpunkte von GatherMate2 und die Notizen von HandyNotes samt allen Erweiterungen, mit ihren eigenen Symbolen, Namen und Tooltips, so wie du es in jedem gewählt hast. Ein Knopf der Legende und eine Option schalten sie aus, und wenn eine Karte zu viele enthält, sagt das Fenster, dass nur die ersten gezeigt werden.",
+            "Deine eigene Route und deine Notizen auf der Minikarte werden so platziert, wie es die meisten Kartenaddons tun: eckige Minikarten, Zoom, Drehung, Innenräume und Ränder verhalten sich, wie du es erwartest."
           ]
         },
         {
@@ -664,7 +690,8 @@
           "h2": "Wie sehe ich alle meine Rezepte mit Symbolen in WoW Forever?",
           "paragraphs": [
             "Die Taste, die du schon für deine Berufe benutzt, öffnet die Werkbank. Deine herstellenden Berufe stehen auf einer Leiste, einen Klick voneinander entfernt. Rezepte erscheinen als Liste oder als Wand aus Symbolen: hell, wenn du sie herstellen kannst, grau, wenn nicht, die mögliche Anzahl in der Ecke. Du kannst nach Rezept oder Reagenz suchen. Mit dem Controller öffnet auch der Eintrag Berufe im Radialmenü die Werkbank. Auch eine Verzauberung wird an der Werkbank gewirkt: ihr Gegenstand wird aus Feldern wie in deinen Taschen gewählt, was du trägst, zuerst.",
-            "Das gewählte Rezept wird groß gezeigt: das Teil an deinem Charakter, wenn das möglich ist, wie es gebunden wird und welche Rüstung es ist, und seine Fertigkeitsfarben auf einem Balken, auf dem deine Fertigkeit markiert ist."
+            "Das gewählte Rezept wird groß gezeigt: das Teil an deinem Charakter, wenn das möglich ist, wie es gebunden wird und welche Rüstung es ist, und seine Fertigkeitsfarben auf einem Balken, auf dem deine Fertigkeit markiert ist.",
+            "Deine Sammelberufe, Kräuterkunde, Kürschnerei und Angeln, stehen ebenfalls auf der Leiste, nach den anderen, mit ihrer Fertigkeit: Du musst das Fenster des Spiels nicht öffnen, um sie zu sehen."
           ]
         },
         {
@@ -712,6 +739,15 @@
           "paragraphs": [
             "Lagerobjekte sind nach Stufe geordnet: die du kennst, die du jetzt herstellen kannst und der Bauplan, den jedes verlangt. Ein Auftrag in deinen Taschen sagt, was er verlangt, ob du ihn erfüllen kannst und, wenn bekannt, wo du ihn abgibst.",
             "Bevor du dich spezialisierst, sagt jeder Weg, was er öffnet, mit einer klaren Warnung: Diese Wahl schließt die anderen aus."
+          ]
+        },
+        {
+          "id": "gathering",
+          "h2": "Kann es mir beim Sammeln von Kräutern und Erz helfen?",
+          "paragraphs": [
+            "Ja, mit Wanderer Maps. Professions weiß, wo Kräuter wachsen und Adern verlaufen, rund 20.000 Orte der klassischen Welt, nur für die Berufe, die du hast, und den Rang, den du hast, und Maps zeigt sie in deinem Atlas und auf deiner Minikarte. Eine Option zeigt auch die, die etwas über deiner Fertigkeit liegen, ausgegraut. Es kennt auch, was jedes Kraut und jede Ader ergibt, sodass Maps erkennt, was du gerade gesammelt hast, und einen gelernten Ort benennt. Kräuter und Adern tragen die Namen in der Sprache deines Spiels.",
+            "Eine dezente Erinnerung, standardmäßig an, sagt dir, wenn das Kräuter oder Erz aufspüren, das du an hattest, nach einem Tod, einer Reise oder einem Login weg ist. Sie erscheint nie im Kampf oder in einer Instanz, und ein Klick schaltet das Aufspüren wieder ein.",
+            "Wenn du beide Berufe hast, wechselt eine optionale Abwechslung, standardmäßig aus, alle 8, 12, 20 oder 30 Sekunden zwischen Kräutern und Adern. Sie wartet im Kampf, beim Zaubern, bei offener Beute, in der Stadt, im Stehen, im Flug, getarnt oder beim Zielen. Ein Aufspüren, das du selbst gewählt hast, lässt sie eine Minute in Ruhe, und Umschalt pausiert sie."
           ]
         },
         {

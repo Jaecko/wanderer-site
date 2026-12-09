@@ -132,7 +132,8 @@
           "id": "buy",
           "h2": "Como buscar e comprar?",
           "paragraphs": [
-            "Busque por nome dentro das categorias do jogo, com raridade, níveis, só itens utilizáveis e seus favoritos; suas últimas buscas esperam embaixo do campo de busca. Um preço aparece em verde quando está bem abaixo do habitual, em vermelho quando está bem acima. Mercadorias são compradas por quantidade, com o total informado antes, itens por arremate ou por lance, e cada compra e cada lance é confirmado."
+            "Busque por nome dentro das categorias do jogo, com raridade, níveis, só itens utilizáveis e seus favoritos; suas últimas buscas esperam embaixo do campo de busca. Um preço aparece em verde quando está bem abaixo do habitual, em vermelho quando está bem acima. Mercadorias são compradas por quantidade, com o total informado antes, itens por arremate ou por lance, e cada compra e cada lance é confirmado.",
+            "O Wanderer prepara a compra e pede que você a confirme. Se o jogo recusa uma compra feita por um addon, você é avisado uma vez, a recusa é lembrada e os botões de compra viram \"Comprar na janela do jogo\": o item é dado como link no chat e a janela do jogo se abre nele, para você mesmo comprar. Nada falha em silêncio. /wauction buy diz como as compras são feitas, e /wauction buy retry tenta de novo."
           ]
         },
         {
@@ -171,7 +172,8 @@
           "h2": "Posso manter uma lista de compras?",
           "paragraphs": [
             "Sim, e ela abre em qualquer lugar. Adicione um item a partir das suas bolsas, das suas missões, dos seus lembretes ou da janela de uma profissão, que envia os reagentes que faltam e diz quanto a receita custa diante do que ela rende. Uma linha pode valer uma vez só, ou ficar sempre com você com uma quantidade: flechas, comida, reagentes. Na casa de leilões, a lista inteira é buscada de uma vez, o mais barato primeiro.",
-            "Num mercador que o vende, um link +N compra exatamente o que falta. Se quiser, a compra acontece ao chegar, só com ouro e dentro de um limite por visita, e o banqueiro pode entregar primeiro o que o seu banco tem. Segure Shift para pular os dois."
+            "Num mercador que o vende, um link +N compra exatamente o que falta. Se quiser, a compra acontece ao chegar, só com ouro e dentro de um limite por visita, e o banqueiro pode entregar primeiro o que o seu banco tem. Segure Shift para pular os dois.",
+            "Uma seção da lista, Recompras habituais, mostra o que o Wanderer aprendeu que você compra de novo e de novo nos mercadores, com a quantidade habitual e o que você leva. Clique em uma para esquecê-la ou acrescentá-la à sua lista de compras, sempre com você, comprada na chegada se você escolheu assim. Nada mais é comprado sozinho, e sem provisões aprendidas a seção não aparece."
           ]
         }
       ],
@@ -203,6 +205,10 @@
         {
           "q": "Minha lista de compras é compartilhada entre personagens?",
           "a": "A lista é de cada personagem. Os preços que você viu são compartilhados por todos eles."
+        },
+        {
+          "q": "E se o jogo recusar uma compra?",
+          "a": "O Wanderer avisa uma vez e se lembra. Os botões de compra viram então \"Comprar na janela do jogo\": o item como link no chat e a janela do jogo para você mesmo comprar. Nada falha em silêncio. /wauction buy retry tenta de novo a partir do Wanderer."
         }
       ]
     },
@@ -313,7 +319,8 @@
           "h2": "Ele mostra no mapa-múndi as missões que posso pegar?",
           "paragraphs": [
             "Sim. O próprio \"!\" do jogo aparece em cada personagem com uma missão que você poderia pegar agora, de três níveis abaixo do seu até três acima, e as mais antigas também, em cinza, se quiser. Quem dá, cada objetivo e quem recebe estão a um clique: seguidos pela seta do Wanderer Maps, ou pelo marcador do próprio jogo.",
-            "Cada masmorra e raide tem um botão que marca a entrada no seu mapa, na própria porta, mesmo onde o jogo não a mostra. Perto de uma masmorra, um aviso discreto pode dizer quantas missões dela você ainda poderia pegar antes."
+            "Cada masmorra e raide tem um botão que marca a entrada no seu mapa, na própria porta, mesmo onde o jogo não a mostra. Perto de uma masmorra, um aviso discreto pode dizer quantas missões dela você ainda poderia pegar antes.",
+            "No Atlas, as áreas de uma missão cobrem mais do que ela pede: coisas para coletar no chão (caixas, plantas, baús) têm suas áreas, os acampamentos menores de uma criatura não ficam mais de fora, e criaturas encontradas em lugares novos no WoW Forever aparecem também. Os doadores de missão e as criaturas de Dun Morogh que só existem no Forever têm seu lugar no mapa. Uma missão cujas coisas a encontrar estão por toda parte não ocupa mais o mapa inteiro: cada missão fica com a sua parte, e a que tem mais lugares do que os mostrados recebe também as áreas do jogo. Umas quinze missões do Forever arquivadas sem zona agora aparecem na zona onde são dadas."
           ]
         },
         {
@@ -389,8 +396,9 @@
           "h2": "O mapa pode mostrar onde estão meus objetivos de missões?",
           "paragraphs": [
             "Sim, com o Wanderer Quests instalado. No Atlas, cada objetivo é uma zona azul ao redor de onde ficam as criaturas e os objetos, segundo os dados do pfQuest, com contorno próprio para que missões sobrepostas continuem separadas. O que está feito some, e uma missão terminada mostra quem a recebe. Cada criatura ou objeto pedido tem sua própria zona, onde realmente está: quatro criaturas em quatro lugares fazem quatro zonas, e a zona sob o mouse diz o que há ali.",
-            "Um clique em uma zona coloca a missão à frente da sua lista do Wanderer Quests, e seus objetivos são lidos no painel lateral. As posições vêm de dados públicos, então o Forever pode ter movido algumas criaturas. Uma missão que os dados não conhecem mantém a única marca que o jogo lhe dá.",
-            "Uma missão escolhida no Atlas abre a ficha do Wanderer Quests ao lado, tudo o que ela diz, pede e dá, e o painel mantém a lista com a missão iluminada em ouro. A missão que você segue fica escolhida no mapa dela enquanto nada mais estiver, uma caixa ao lado de cada missão a acompanha nos seus objetivos ou a solta, e um clique direito oferece ir até lá, compartilhá-la ou abandoná-la, com confirmação."
+            "Um clique em uma zona coloca a missão à frente da sua lista do Wanderer Quests, e seus objetivos são lidos no painel lateral. O Atlas mostra a área de missão do próprio jogo para cada missão não concluída do mapa, e a que você segue ou escolhe se destaca em uma segunda camada, mais forte. As zonas calculadas a partir dos dados de missões só substituem as missões que o jogo não coloca neste mapa, nunca as duas ao mesmo tempo. Passe o mouse ou clique em uma área e o jogo diz de qual missão se trata. As posições vêm de dados públicos, então o Forever pode ter movido algumas criaturas.",
+            "Uma missão escolhida no Atlas abre a ficha do Wanderer Quests ao lado, tudo o que ela diz, pede e dá, e o painel mantém a lista com a missão iluminada em ouro. A missão que você segue fica escolhida no mapa dela enquanto nada mais estiver, uma caixa ao lado de cada missão a acompanha nos seus objetivos ou a solta, e um clique direito oferece ir até lá, compartilhá-la ou abandoná-la, com confirmação.",
+            "A lista Neste mapa do painel lateral se lê como o diário: as mesmas linhas, o nível colorido pela dificuldade, objetivos feitos sobre o total, Falhou em vermelho, uma caixa para seguir a missão e um ícone na que deve ser entregue, em uma lista rolável de verdade. Um clique escolhe a missão e a enquadra, um clique direito abre a ficha dela, Shift+clique a coloca como link. Uma busca acima do diário e desta lista encontra suas missões por título, objetivo ou zona, sem diferenciar maiúsculas nem acentos, e Esc a limpa."
           ]
         },
         {
@@ -399,6 +407,24 @@
           "paragraphs": [
             "Sim, com o Wanderer Bestiary. Abaixo das suas missões, Neste mapa lista as criaturas que elas pedem ali, cada uma com o seu retrato, e um clique abre o cartão dela ao lado do Atlas.",
             "No cartão de uma criatura, No atlas desenha onde ela vive em zonas de um vermelho suave com borda nítida. O resto do mapa se afasta enquanto isso, a cruz do painel devolve o mapa como você o tinha, e um clique em uma zona reabre o cartão. Um chefe ou um raro que você nunca encontrou guarda o seu segredo."
+          ]
+        },
+        {
+          "id": "gathering",
+          "h2": "O mapa pode mostrar onde coletar ervas e minério?",
+          "paragraphs": [
+            "Sim, com o Wanderer Professions. O Atlas e o minimapa mostram as ervas e os veios das suas profissões: ervas para um herborista, veios para um mineiro, os dois para quem tem os dois, e nada sem nenhuma das duas. Passe o mouse sobre um lugar para ver o nome e a habilidade exigida; os que o seu nível ainda não consegue coletar aparecem em cinza. Um único interruptor, Mostrar locais de coleta, os desliga para cada personagem. Shift+clique em um lugar dá o link de mapa dele, Ctrl+clique o transforma em uma etapa.",
+            "O minimapa não mente sobre eles. Cada lugar tem um estado: possível, um pequeno ponto claro; confirmado, quando você ou um dos seus personagens coletou ali, com o ícone de verdade; coletado, escondido por um tempo; visto vazio, quando você estava bem na frente e o jogo não ofereceu nada, mais claro por alguns minutos. Ele só lê o que o jogo mostra e nunca muda uma configuração do jogo.",
+            "Coletar ensina o mapa. Uma erva ou um veio coletado confirma o lugar conhecido mais próximo ou acrescenta um novo, então os lugares que só o Forever tem são descobertos jogando. O que se aprende pertence à conta, porque o mundo é compartilhado. Sua seta fica livre: nenhuma marca em um círculo ao redor do centro do minimapa, e um lugar a menos de 30 metros some para deixar aparecer o ponto de rastreamento do jogo. Só os lugares mais próximos são desenhados, e o minimapa avisa quando há mais.",
+            "No Atlas, as zonas ricas em locais de coleta ganham um verde suave, os lugares confirmados aparecem com clareza e os coletados ou vazios ficam pálidos. Um botão Rota de coleta (ou /wmaps tour) traça um circuito pelos lugares da zona a partir de onde você está, os confirmados primeiro, como a sua rota com sua seta. Ele pergunta antes de substituir uma rota que você segue, e o mesmo botão a encerra. O tamanho do círculo livre, a distância de desvanecimento, o número de lugares e o tempo escondido após coletar ficam nas configurações."
+          ]
+        },
+        {
+          "id": "other-addons",
+          "h2": "Funciona com GatherMate2, HandyNotes e Questie?",
+          "paragraphs": [
+            "Sim. As marcas deles ficam no minimapa, onde esses addons as desenham. O Atlas também mostra os pontos de coleta do GatherMate2 e as notas do HandyNotes, com todos os seus plugins, com seus próprios ícones, nomes e dicas, conforme o que você escolheu em cada um. Um botão da legenda e uma opção os desligam, e quando um mapa tem demais, o painel avisa que só os primeiros são mostrados.",
+            "A sua rota e as suas notas no minimapa são posicionadas como a maioria dos addons de mapa faz, então minimapas quadrados, zoom, rotação, interiores e bordas se comportam como você espera."
           ]
         },
         {
@@ -664,7 +690,8 @@
           "h2": "Como ver todas as minhas receitas com ícones no WoW Forever?",
           "paragraphs": [
             "A tecla que você já usa para as profissões abre a bancada. Suas profissões que fabricam algo ficam em uma barra, a um clique uma da outra. As receitas aparecem em lista ou em um mural de ícones: vivas quando você pode fazer, cinza quando não, quantas no canto. Você pode buscar por receita ou por reagente. Com controle, a entrada Profissões da roda radial também abre a bancada. Um encantamento também é aplicado pela bancada: o item é escolhido entre quadrados como nas suas bolsas, o que você veste primeiro.",
-            "A receita escolhida aparece em destaque: a peça vestida no seu personagem quando possível, como ela vincula e qual armadura é, e suas cores de perícia em uma só barra com sua perícia marcada."
+            "A receita escolhida aparece em destaque: a peça vestida no seu personagem quando possível, como ela vincula e qual armadura é, e suas cores de perícia em uma só barra com sua perícia marcada.",
+            "Suas profissões de coleta, herborismo, esfolamento e pesca, ficam também no trilho, depois das outras, com a habilidade delas: não é preciso abrir a janela do jogo para vê-la."
           ]
         },
         {
@@ -712,6 +739,15 @@
           "paragraphs": [
             "Os objetos de acampamento são ordenados por nível: os que você conhece, o que pode fazer agora e o Projeto que cada um pede. Uma Ordem nas suas bolsas diz o que pede, se você pode fazer e onde entregar quando isso é conhecido.",
             "Antes de se especializar, cada caminho diz o que abre, com um aviso claro: é uma escolha que fecha as outras."
+          ]
+        },
+        {
+          "id": "gathering",
+          "h2": "Ele pode me ajudar a coletar ervas e minério?",
+          "paragraphs": [
+            "Sim, com o Wanderer Maps. O Professions sabe onde crescem as ervas e correm os veios, cerca de 20.000 lugares do mundo clássico, só para as profissões que você tem e o nível que você tem, e o Maps os mostra no seu atlas e no seu minimapa. Uma opção mostra também os que estão um pouco acima da sua habilidade, em cinza. Ele conhece também o que cada erva ou veio dá, então o Maps reconhece o que você acabou de coletar e dá nome a um lugar que aprendeu. Ervas e veios levam o nome no idioma do seu jogo.",
+            "Um lembrete discreto, ligado por padrão, avisa quando o Encontrar ervas ou Encontrar minerais que você tinha ativo acabou após uma morte, uma viagem ou um login. Ele nunca aparece em combate nem em instância, e um clique liga o rastreamento de novo.",
+            "Se você tem as duas profissões, uma alternância opcional, desligada por padrão, troca entre ervas e veios a cada 8, 12, 20 ou 30 segundos. Ela espera em combate, durante uma conjuração, com o saque aberto, na cidade, parado, em voo, furtivo ou mirando. Deixa em paz por um minuto um rastreamento que você mesmo escolheu, e Shift a pausa."
           ]
         },
         {

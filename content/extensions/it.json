@@ -132,7 +132,8 @@
           "id": "buy",
           "h2": "Come cercare e comprare alla casa d'aste?",
           "paragraphs": [
-            "Cerca per nome nelle categorie del gioco, con rarità, livelli, solo oggetti utilizzabili e i tuoi preferiti; le tue ultime ricerche ti aspettano sotto il campo di ricerca. Un prezzo appare in verde quando è ben sotto il suo prezzo abituale, in rosso quando è ben sopra. Le merci si comprano a quantità con il totale indicato prima, gli oggetti a prezzo di acquisto o con un'offerta, e ogni acquisto e ogni offerta vengono confermati."
+            "Cerca per nome nelle categorie del gioco, con rarità, livelli, solo oggetti utilizzabili e i tuoi preferiti; le tue ultime ricerche ti aspettano sotto il campo di ricerca. Un prezzo appare in verde quando è ben sotto il suo prezzo abituale, in rosso quando è ben sopra. Le merci si comprano a quantità con il totale indicato prima, gli oggetti a prezzo di acquisto o con un'offerta, e ogni acquisto e ogni offerta vengono confermati.",
+            "Wanderer prepara l'acquisto e ti chiede di confermarlo. Se il gioco rifiuta un acquisto fatto da un addon, ne sei avvisato una volta, il rifiuto viene ricordato e i pulsanti di acquisto diventano «Compra nella finestra del gioco»: l'oggetto viene dato come collegamento in chat e la finestra del gioco si apre su di esso, per comprarlo tu. Niente fallisce in silenzio. /wauction buy dice come si fanno gli acquisti, e /wauction buy retry riprova."
           ]
         },
         {
@@ -171,7 +172,8 @@
           "h2": "Posso tenere una lista della spesa?",
           "paragraphs": [
             "Sì, e si apre ovunque. Aggiungi un oggetto dalle tue borse, dalle missioni, dai promemoria o dalla finestra di una professione, che invia i reagenti che ti mancano e dice quanto costa la ricetta rispetto a quanto rende. Una riga può valere una volta, o sempre con te con un numero: frecce, cibo, reagenti. Alla casa d'aste, tutta la lista viene cercata in una volta, il più economico prima.",
-            "Da un mercante che lo vende, un collegamento +N compra esattamente ciò che manca. Se vuoi, viene comprato all'arrivo, solo con oro e sotto un limite per visita, e il banchiere può darti prima ciò che la tua banca contiene. Tieni premuto Maiusc per evitare entrambe le cose."
+            "Da un mercante che lo vende, un collegamento +N compra esattamente ciò che manca. Se vuoi, viene comprato all'arrivo, solo con oro e sotto un limite per visita, e il banchiere può darti prima ciò che la tua banca contiene. Tieni premuto Maiusc per evitare entrambe le cose.",
+            "Una sezione della lista, Riacquisti abituali, mostra ciò che Wanderer ha imparato che ricompri di continuo dai mercanti, con la quantità abituale e ciò che porti con te. Clicca uno per dimenticarlo o aggiungerlo alla tua lista della spesa, sempre con te, comprato all'arrivo se lo hai scelto. Nient'altro viene comprato da solo, e senza scorte apprese la sezione non compare."
           ]
         }
       ],
@@ -203,6 +205,10 @@
         {
           "q": "La lista della spesa è condivisa tra i personaggi?",
           "a": "La lista appartiene a ogni personaggio. I prezzi che hai visto sono condivisi da tutti."
+        },
+        {
+          "q": "E se il gioco rifiuta un acquisto?",
+          "a": "Wanderer te lo dice una volta e se lo ricorda. I pulsanti di acquisto diventano allora «Compra nella finestra del gioco»: l'oggetto come collegamento in chat e la finestra del gioco per comprarlo tu. Niente fallisce in silenzio. /wauction buy retry riprova da Wanderer."
         }
       ]
     },
@@ -313,7 +319,8 @@
           "h2": "Può mostrare sulla mappa del mondo le missioni che posso prendere?",
           "paragraphs": [
             "Sì. Il «!» del gioco appare su ogni datore con una missione che potresti prendere ora, da tre livelli sotto il tuo a tre sopra, e se vuoi anche le più vecchie, in grigio. Ogni datore, obiettivo e destinatario è a un clic: seguito dalla freccia di Wanderer Maps, o dal segnaposto del gioco.",
-            "Ogni spedizione e incursione ha un pulsante che fissa il suo ingresso sulla mappa, proprio alla porta, anche dove il gioco non lo indica. Vicino a una spedizione, un avviso discreto può dirti quante delle sue missioni potresti ancora prendere prima."
+            "Ogni spedizione e incursione ha un pulsante che fissa il suo ingresso sulla mappa, proprio alla porta, anche dove il gioco non lo indica. Vicino a una spedizione, un avviso discreto può dirti quante delle sue missioni potresti ancora prendere prima.",
+            "Nell'Atlante, le aree di una missione coprono di più ciò che chiede: le cose da raccogliere a terra (casse, piante, forzieri) hanno le loro aree, gli accampamenti più piccoli di una creatura non restano più fuori, e le creature trovate in luoghi nuovi in WoW Forever compaiono anch'esse. I donatori di missioni e le creature di Dun Morogh che esistono solo in Forever hanno il loro posto sulla mappa. Una missione le cui cose da trovare sono ovunque non occupa più tutta la mappa: ogni missione tiene la sua parte, e quella con più luoghi di quelli mostrati riceve anche le aree del gioco. Una quindicina di missioni di Forever archiviate senza zona ora compaiono nella zona in cui vengono date."
           ]
         },
         {
@@ -389,8 +396,9 @@
           "h2": "La mappa può mostrare dove sono i miei obiettivi delle missioni?",
           "paragraphs": [
             "Sì, con Wanderer Quests installato. Nell'Atlante, ogni obiettivo è una zona blu attorno al punto in cui si trovano le creature e gli oggetti, secondo i dati di pfQuest, con un contorno proprio perché le missioni che si sovrappongono restino distinte. Ciò che è fatto scompare, e una missione finita mostra chi la riceve. Ogni creatura o oggetto richiesto ha la sua zona, dove si trova davvero: quattro creature in quattro luoghi fanno quattro zone, e la zona sotto il mouse nomina ciò che c'è.",
-            "Un clic su una zona mette la missione in cima alla tua lista di Wanderer Quests, e i suoi obiettivi si leggono nel pannello laterale. Le posizioni vengono da dati pubblici, quindi Forever può aver spostato alcune creature. Una missione che i dati non conoscono conserva l'unico segno che le dà il gioco.",
-            "Una missione scelta nell'Atlante apre la sua scheda di Wanderer Quests accanto, tutto ciò che dice, chiede e dà, e il pannello tiene il suo elenco con la missione illuminata d'oro. La missione che segui resta scelta sulla sua mappa finché nient'altro lo è, una casella accanto a ogni missione la segue nei tuoi obiettivi o la lascia, e un clic destro propone di andarci, condividerla o abbandonarla, dopo conferma."
+            "Un clic su una zona mette la missione in cima alla tua lista di Wanderer Quests, e i suoi obiettivi si leggono nel pannello laterale. L'Atlante mostra l'area di missione propria del gioco per ogni missione non conclusa della mappa, e quella che segui o scegli risalta in un secondo strato, più marcato. Le zone calcolate dai dati delle missioni sostituiscono solo le missioni che il gioco non colloca su questa mappa, mai entrambe insieme. Passa sopra un'area o cliccala e il gioco dice di quale missione si tratta. Le posizioni vengono da dati pubblici, quindi Forever può aver spostato alcune creature.",
+            "Una missione scelta nell'Atlante apre la sua scheda di Wanderer Quests accanto, tutto ciò che dice, chiede e dà, e il pannello tiene il suo elenco con la missione illuminata d'oro. La missione che segui resta scelta sulla sua mappa finché nient'altro lo è, una casella accanto a ogni missione la segue nei tuoi obiettivi o la lascia, e un clic destro propone di andarci, condividerla o abbandonarla, dopo conferma.",
+            "L'elenco Su questa mappa del pannello laterale si legge come il diario: le stesse righe, il livello colorato per difficoltà, obiettivi fatti su totale, Fallita in rosso, una casella per seguire la missione e un'icona su quella da consegnare, in un vero elenco scorrevole. Un clic sceglie la missione e la inquadra, un clic destro apre la sua scheda, Maiusc+clic la mette come collegamento. Una ricerca sopra il diario e questo elenco trova le tue missioni per titolo, obiettivo o zona, senza badare a maiuscole e accenti, ed Esc la cancella."
           ]
         },
         {
@@ -399,6 +407,24 @@
           "paragraphs": [
             "Sì, con Wanderer Bestiary. Sotto le tue missioni, Su questa mappa elenca le creature che vi chiedono, ciascuna con il suo ritratto, e un clic apre la sua scheda accanto all'Atlante.",
             "Dalla scheda di una creatura, Sull'atlante disegna dove vive in zone di un rosso tenue dal bordo netto. Il resto della mappa si fa da parte nel frattempo, la croce del pannello ti restituisce la mappa com'era e un clic in una zona riapre la scheda. Un boss o un raro mai incontrato custodisce il suo segreto."
+          ]
+        },
+        {
+          "id": "gathering",
+          "h2": "La mappa può mostrare dove raccogliere erbe e minerali?",
+          "paragraphs": [
+            "Sì, con Wanderer Professions. L'Atlante e la minimappa mostrano le erbe e i filoni dei tuoi mestieri: erbe per un erborista, filoni per un minatore, entrambi per chi ha entrambi, e niente senza nessuno dei due. Passa sopra un luogo per il suo nome e l'abilità richiesta; quelli che il tuo grado non può ancora raccogliere sono in grigio. Un solo interruttore, Mostra i luoghi di raccolta, li spegne per ogni personaggio. Maiusc+clic su un luogo per il suo collegamento di mappa, Ctrl+clic per farne una tappa.",
+            "La minimappa non mente su di essi. Ogni luogo ha uno stato: possibile, un piccolo punto pallido; confermato, quando tu o uno dei tuoi personaggi avete raccolto lì, con la vera icona; raccolto, nascosto per un po'; visto vuoto, quando eri proprio davanti e il gioco non offriva nulla, più pallido per qualche minuto. Legge solo ciò che il gioco mostra e non cambia mai un'impostazione del gioco.",
+            "Raccogliere insegna alla mappa. Un'erba o un filone raccolti confermano il luogo noto più vicino o ne aggiungono uno nuovo, così i luoghi che solo Forever possiede si scoprono giocando. Ciò che si impara appartiene all'account, perché il mondo è condiviso. La tua freccia resta libera: nessun segno in un cerchio attorno al centro della minimappa, e un luogo a meno di 30 metri svanisce per lasciar vedere il punto di tracciamento del gioco. Si disegnano solo i luoghi più vicini, e la minimappa dice quando ce ne sono altri.",
+            "Nell'Atlante, le zone ricche di luoghi di raccolta prendono un verde tenue, i luoghi confermati si vedono chiaramente e quelli raccolti o vuoti sbiadiscono. Un pulsante Giro di raccolta (o /wmaps tour) traccia un anello tra i luoghi della zona da dove ti trovi, i confermati per primi, come tuo percorso con la sua freccia. Chiede prima di sostituire un percorso che segui, e lo stesso pulsante lo termina. La dimensione del cerchio libero, la distanza di dissolvenza, il numero di luoghi e il tempo di occultamento dopo la raccolta sono nelle impostazioni."
+          ]
+        },
+        {
+          "id": "other-addons",
+          "h2": "Funziona con GatherMate2, HandyNotes e Questie?",
+          "paragraphs": [
+            "Sì. I loro segni restano sulla minimappa, dove quegli addon li disegnano. L'Atlante mostra anche i punti di raccolta di GatherMate2 e le note di HandyNotes, con tutti i suoi plugin, con le loro icone, nomi e suggerimenti, secondo quanto hai scelto in ciascuno. Un pulsante della legenda e un'opzione li spengono, e quando una mappa ne contiene troppi, il pannello dice che si vedono solo i primi.",
+            "Il tuo percorso e le tue note sulla minimappa sono posizionati come fa la maggior parte degli addon di mappa, quindi minimappe quadrate, zoom, rotazione, interni e bordi si comportano come ti aspetti."
           ]
         },
         {
@@ -664,7 +690,8 @@
           "h2": "Come vedo tutte le mie ricette con le icone in WoW Forever?",
           "paragraphs": [
             "Il tasto che già usi per le professioni apre il banco da lavoro. Le tue professioni che creano qualcosa stanno su una barra, a un clic una dall'altra. Le ricette appaiono come elenco o come muro di icone: vivaci quando puoi farle, grigie quando no, quante nell'angolo. Puoi cercare per ricetta o per componente. Con il controller, anche la voce Professioni della ruota radiale apre il banco da lavoro. Anche un incantamento si applica dal banco di lavoro: il suo oggetto si sceglie tra caselle come nelle tue borse, ciò che indossi per primo.",
-            "La ricetta scelta appare in grande: il pezzo indossato dal tuo personaggio quando è possibile, come si vincola e che armatura è, e i suoi colori di abilità su una sola barra con la tua abilità segnata."
+            "La ricetta scelta appare in grande: il pezzo indossato dal tuo personaggio quando è possibile, come si vincola e che armatura è, e i suoi colori di abilità su una sola barra con la tua abilità segnata.",
+            "I tuoi mestieri di raccolta, erboristeria, scuoiatura e pesca, stanno anch'essi sulla barra, dopo gli altri, con la loro abilità: non serve aprire la finestra del gioco per vederla."
           ]
         },
         {
@@ -712,6 +739,15 @@
           "paragraphs": [
             "Gli oggetti del campo sono ordinati per livello: quelli che conosci, ciò che puoi fare ora e il Progetto che ciascuno chiede. Una Commissione nelle tue borse dice cosa chiede, se puoi farla e dove consegnarla quando si sa.",
             "Prima di specializzarti, ogni via dice cosa apre, con un avviso chiaro: è una scelta che chiude le altre."
+          ]
+        },
+        {
+          "id": "gathering",
+          "h2": "Può aiutarmi a raccogliere erbe e minerali?",
+          "paragraphs": [
+            "Sì, con Wanderer Maps. Professions sa dove crescono le erbe e dove corrono i filoni, circa 20.000 luoghi del mondo classico, solo per i mestieri che hai e il grado che hai, e Maps li mostra sul tuo atlante e sulla tua minimappa. Un'opzione mostra anche quelli un po' sopra la tua abilità, in grigio. Conosce anche ciò che dà ogni erba o filone, così Maps riconosce ciò che hai appena raccolto e dà un nome a un luogo che ha imparato. Erbe e filoni portano il nome nella lingua del tuo gioco.",
+            "Un promemoria discreto, attivo di default, ti avvisa quando il Trova erbe o Trova minerali che avevi attivo è sparito dopo una morte, un viaggio o un accesso. Non compare mai in combattimento né in un'istanza, e un clic riattiva il tracciamento.",
+            "Se hai entrambi i mestieri, un'alternanza facoltativa, spenta di default, passa dalle erbe ai filoni ogni 8, 12, 20 o 30 secondi. Aspetta in combattimento, mentre lanci un incantesimo, a bottino aperto, in città, da fermo, in volo, furtivo o mentre miri. Lascia in pace per un minuto un tracciamento scelto da te, e Maiusc la mette in pausa."
           ]
         },
         {

@@ -132,7 +132,8 @@
           "id": "buy",
           "h2": "Comment chercher et acheter ?",
           "paragraphs": [
-            "Cherchez par nom dans les catégories du jeu, avec la rareté, les niveaux, les objets utilisables seulement et vos favoris ; vos dernières recherches attendent sous le champ de recherche. Un prix s'affiche en vert quand il est bien sous son prix habituel, en rouge quand il est bien au-dessus. Les marchandises s'achètent à la quantité, leur coût total annoncé d'abord, les objets au rachat ou à l'enchère, et chaque achat et chaque enchère est confirmé."
+            "Cherchez par nom dans les catégories du jeu, avec la rareté, les niveaux, les objets utilisables seulement et vos favoris ; vos dernières recherches attendent sous le champ de recherche. Un prix s'affiche en vert quand il est bien sous son prix habituel, en rouge quand il est bien au-dessus. Les marchandises s'achètent à la quantité, leur coût total annoncé d'abord, les objets au rachat ou à l'enchère, et chaque achat et chaque enchère est confirmé.",
+            "Wanderer prépare l'achat et vous demande de le confirmer. Si le jeu refuse un achat fait par un addon, vous en êtes prévenu une fois, le refus est gardé, et les boutons d'achat deviennent « Acheter dans la fenêtre du jeu » : l'objet est donné en lien dans le chat et la fenêtre du jeu s'ouvre dessus, pour l'acheter vous-même. Rien n'échoue en silence. /wauction buy dit comment les achats se font, et /wauction buy retry réessaie."
           ]
         },
         {
@@ -171,7 +172,8 @@
           "h2": "Puis-je tenir une liste d'achats ?",
           "paragraphs": [
             "Oui, et elle s'ouvre partout. Ajoutez un objet depuis vos sacs, vos quêtes, votre pense-bête ou la fenêtre d'un métier, qui envoie les composants qui vous manquent et dit ce que coûte la recette face à ce qu'elle rapporte. Une ligne peut valoir pour une fois, ou toujours sur vous avec un nombre : flèches, nourriture, composants. À l'hôtel des ventes, toute la liste est cherchée d'un coup, le moins cher d'abord.",
-            "Chez un marchand qui le vend, un lien +N achète exactement ce qui manque. Si vous le souhaitez, l'achat se fait à l'arrivée, en or uniquement et sous un plafond par visite, et le banquier peut d'abord vous remettre ce que votre banque contient. Maintenez Maj pour éviter les deux."
+            "Chez un marchand qui le vend, un lien +N achète exactement ce qui manque. Si vous le souhaitez, l'achat se fait à l'arrivée, en or uniquement et sous un plafond par visite, et le banquier peut d'abord vous remettre ce que votre banque contient. Maintenez Maj pour éviter les deux.",
+            "Une section de la liste, Rachats habituels, montre ce que Wanderer a appris que vous rachetez sans cesse chez les marchands, avec le nombre habituel et ce que vous portez. Cliquez-en un pour l'oublier ou l'ajouter à votre liste d'achats, toujours sur vous, acheté à l'arrivée si vous l'avez choisi. Rien de plus n'est acheté tout seul, et sans provisions apprises la section n'apparaît pas."
           ]
         }
       ],
@@ -203,6 +205,10 @@
         {
           "q": "Ma liste d'achats est-elle partagée entre personnages ?",
           "a": "La liste est propre à chaque personnage. Les prix que vous avez vus sont partagés par tous."
+        },
+        {
+          "q": "Et si le jeu refuse un achat ?",
+          "a": "Wanderer vous le dit une fois et s'en souvient. Les boutons d'achat deviennent alors « Acheter dans la fenêtre du jeu » : l'objet en lien dans le chat et la fenêtre du jeu pour l'acheter vous-même. Rien n'échoue en silence. /wauction buy retry réessaie depuis Wanderer."
         }
       ]
     },
@@ -313,7 +319,8 @@
           "h2": "Peut-il montrer sur la carte du monde les quêtes que je peux prendre ?",
           "paragraphs": [
             "Oui. Le « ! » du jeu apparaît sur chaque donneur qui a une quête que vous pourriez prendre maintenant, de trois niveaux sous le vôtre à trois au-dessus, et les plus anciennes aussi si vous le souhaitez, grisées. Chaque donneur, objectif et destinataire est à un clic : suivi par la flèche de Wanderer Maps, ou par l'épingle du jeu.",
-            "Chaque donjon et raid a un bouton qui épingle son entrée sur votre carte, à la porte même, y compris là où le jeu n'en donne pas. Près d'un donjon, une notice discrète peut dire combien de ses quêtes vous pourriez encore prendre avant."
+            "Chaque donjon et raid a un bouton qui épingle son entrée sur votre carte, à la porte même, y compris là où le jeu n'en donne pas. Près d'un donjon, une notice discrète peut dire combien de ses quêtes vous pourriez encore prendre avant.",
+            "Sur l'Atlas, les zones d'une quête couvrent davantage de ce qu'elle demande : les objets à ramasser au sol (caisses, plantes, coffres) ont leurs zones, les petits camps d'une créature ne sont plus oubliés, et les créatures trouvées à de nouveaux endroits dans WoW Forever s'y montrent aussi. Les donneurs de quêtes et les créatures de Dun Morogh qui n'existent que dans Forever ont leur place sur la carte. Une quête dont les choses à trouver sont partout ne prend plus toute la carte : chaque quête garde sa part, et celle qui a plus de lieux qu'il n'en est montré reçoit aussi les zones du jeu. Une quinzaine de quêtes de Forever classées sans zone apparaissent maintenant dans la zone où elles sont données."
           ]
         },
         {
@@ -389,8 +396,9 @@
           "h2": "La carte peut-elle montrer où sont mes objectifs de quêtes ?",
           "paragraphs": [
             "Oui, avec Wanderer Quests installé. Dans l'Atlas, chaque objectif est une zone bleue autour de l'endroit où se tiennent les créatures et les objets, d'après les données de pfQuest, avec son propre contour pour que les quêtes qui se chevauchent restent distinctes. Ce qui est fait disparaît, et une quête terminée montre qui la reprend. Chaque créature ou objet demandé a sa propre zone, là où il se trouve vraiment : quatre créatures en quatre lieux font quatre zones, et la zone sous la souris nomme ce qui s'y trouve.",
-            "Un clic sur une zone met la quête en tête de votre liste de Wanderer Quests, et ses objectifs se lisent dans le panneau latéral. Les positions viennent de données publiques : Forever a pu déplacer certaines créatures. Une quête que les données ne connaissent pas garde la seule marque que le jeu lui donne.",
-            "Une quête choisie dans l'Atlas ouvre sa fiche de Wanderer Quests à côté, tout ce qu'elle dit, demande et donne, et le panneau garde sa liste, la quête éclairée d'or. La quête que vous suivez reste choisie sur sa carte tant que rien d'autre ne l'est, une case à côté de chaque quête la suit dans vos objectifs ou la laisse, et un clic droit propose d'y aller, de la partager ou de l'abandonner, après confirmation."
+            "Un clic sur une zone met la quête en tête de votre liste de Wanderer Quests, et ses objectifs se lisent dans le panneau latéral. L'Atlas montre la zone de quête propre au jeu pour chaque quête non terminée de la carte, et celle que vous suivez ou choisissez ressort dans une seconde couche, plus marquée. Les zones calculées d'après les données de quêtes ne remplacent que les quêtes que le jeu ne place pas sur cette carte, jamais les deux à la fois. Survolez ou cliquez une zone et le jeu dit de quelle quête il s'agit. Les positions viennent de données publiques : Forever a pu déplacer certaines créatures.",
+            "Une quête choisie dans l'Atlas ouvre sa fiche de Wanderer Quests à côté, tout ce qu'elle dit, demande et donne, et le panneau garde sa liste, la quête éclairée d'or. La quête que vous suivez reste choisie sur sa carte tant que rien d'autre ne l'est, une case à côté de chaque quête la suit dans vos objectifs ou la laisse, et un clic droit propose d'y aller, de la partager ou de l'abandonner, après confirmation.",
+            "La liste Sur cette carte du panneau latéral se lit comme le journal : mêmes lignes, niveau coloré selon la difficulté, objectifs faits sur total, Échouée en rouge, une case pour suivre la quête et une icône sur celle à rendre, dans une vraie liste défilante. Un clic choisit la quête et la cadre, un clic droit ouvre sa fiche, Maj+clic la met en lien. Une recherche au-dessus du journal et de cette liste trouve vos quêtes par titre, objectif ou zone, sans tenir compte des majuscules ni des accents, et Échap l'efface."
           ]
         },
         {
@@ -399,6 +407,24 @@
           "paragraphs": [
             "Oui, avec Wanderer Bestiary. Sous vos quêtes, Sur cette carte liste les créatures qu'elles y demandent, chacune avec son portrait, et un clic ouvre sa fiche à côté de l'Atlas.",
             "Depuis la fiche d'une créature, Sur l'Atlas dessine où elle vit en zones d'un rouge doux au bord net. Le reste de la carte s'efface pendant ce temps, la croix du panneau vous rend la carte telle que vous l'aviez, et un clic dans une zone rouvre la fiche. Un boss ou un rare jamais rencontré garde son secret."
+          ]
+        },
+        {
+          "id": "gathering",
+          "h2": "La carte peut-elle montrer où récolter herbes et minerai ?",
+          "paragraphs": [
+            "Oui, avec Wanderer Professions. L'Atlas et la minicarte montrent les herbes et les filons de vos métiers : des herbes pour un herboriste, des filons pour un mineur, les deux pour les deux, et rien sans l'un ni l'autre. Survolez un lieu pour son nom et le niveau qu'il demande ; ceux que votre rang ne permet pas encore de récolter sont grisés. Un seul interrupteur, Afficher les lieux de récolte, les coupe pour chaque personnage. Maj+clic sur un lieu pour son lien de carte, Ctrl+clic pour en faire une étape.",
+            "La minicarte ne ment pas à leur sujet. Chaque lieu a un état : possible, un petit point pâle ; confirmé, quand vous ou l'un de vos personnages y avez récolté, avec la vraie icône ; récolté, masqué un moment ; vu vide, quand vous étiez juste devant et que le jeu n'a rien proposé, plus pâle pendant quelques minutes. Elle lit seulement ce que le jeu montre et ne change jamais un réglage du jeu.",
+            "Récolter apprend la carte. Une herbe ou un filon récolté confirme le lieu connu le plus proche ou en ajoute un nouveau : les lieux que seul Forever possède se découvrent en jouant. Ce qui est appris appartient au compte, puisque le monde est partagé. Votre flèche reste dégagée : aucun repère dans un cercle autour du centre de la minicarte, et un lieu plus proche que 30 mètres s'efface pour laisser voir le point de pistage du jeu. Seuls les lieux les plus proches sont dessinés, et la minicarte dit quand il y en a d'autres.",
+            "Dans l'Atlas, les zones riches en lieux de récolte prennent un vert doux, les lieux confirmés se voient nettement et ceux récoltés ou vides pâlissent. Un bouton Tour de récolte (ou /wmaps tour) trace une boucle à travers les lieux de la zone depuis l'endroit où vous êtes, les confirmés d'abord, comme votre trajet avec sa flèche. Il demande avant de remplacer un trajet que vous suivez, et le même bouton y met fin. La taille du cercle dégagé, la distance d'effacement, le nombre de lieux et le temps de masquage après récolte se règlent dans les options."
+          ]
+        },
+        {
+          "id": "other-addons",
+          "h2": "Fonctionne-t-il avec GatherMate2, HandyNotes et Questie ?",
+          "paragraphs": [
+            "Oui. Leurs repères restent sur la minicarte, là où ces addons les dessinent. L'Atlas montre aussi les points de récolte de GatherMate2 et les notes de HandyNotes, avec tous ses modules, avec leurs propres icônes, noms et infobulles, selon ce que vous avez choisi dans chacun. Un bouton de la légende et une option les coupent, et quand une carte en contient trop, le panneau dit que seuls les premiers sont affichés.",
+            "Votre trajet et vos notes sur la minicarte sont placés comme le font la plupart des addons de carte : minicartes carrées, zoom, rotation, intérieurs et bords se comportent comme vous l'attendez."
           ]
         },
         {
@@ -664,7 +690,8 @@
           "h2": "Comment voir toutes mes recettes avec leur icône dans WoW Forever ?",
           "paragraphs": [
             "La touche que vous utilisez déjà pour les métiers ouvre l'établi. Vos métiers qui fabriquent quelque chose se tiennent sur un rail, à un clic l'un de l'autre. Les recettes s'affichent en liste ou en mur d'icônes : vives quand vous pouvez les faire, grises sinon, le nombre possible dans le coin. Vous pouvez chercher par recette ou par composant. À la manette, l'entrée Métiers de la roue ouvre aussi l'établi. Un enchantement se pose aussi depuis l'établi : son objet se choisit parmi des cases comme dans vos sacs, ce que vous portez en premier.",
-            "La recette choisie s'affiche en grand : la pièce portée par votre personnage quand c'est possible, comment elle se lie, quelle armure c'est, et ses couleurs de compétence sur une seule barre où votre niveau est marqué."
+            "La recette choisie s'affiche en grand : la pièce portée par votre personnage quand c'est possible, comment elle se lie, quelle armure c'est, et ses couleurs de compétence sur une seule barre où votre niveau est marqué.",
+            "Vos métiers de récolte, herboristerie, dépeçage et pêche, figurent aussi sur le rail, après les autres, avec leur niveau : inutile d'ouvrir la fenêtre du jeu pour le voir."
           ]
         },
         {
@@ -712,6 +739,15 @@
           "paragraphs": [
             "Les objets de camp sont rangés par palier : ceux que vous connaissez, ce que vous pouvez faire maintenant et le Plan que chacun demande. Un Bon d'artisan dans vos sacs dit ce qu'il demande, si vous pouvez le faire et où le rendre quand on le sait.",
             "Avant de vous spécialiser, chaque voie dit ce qu'elle ouvre, avec un avertissement clair : c'est un choix qui ferme les autres."
+          ]
+        },
+        {
+          "id": "gathering",
+          "h2": "Peut-il m'aider à récolter herbes et minerai ?",
+          "paragraphs": [
+            "Oui, avec Wanderer Maps. Professions sait où poussent les herbes et où courent les filons, environ 20 000 lieux du monde classique, seulement pour les métiers que vous avez et le rang que vous avez, et Maps les montre sur votre atlas et votre minicarte. Une option montre aussi ceux un peu au-dessus de votre niveau, grisés. Il connaît aussi ce que donne chaque herbe ou filon, si bien que Maps reconnaît ce que vous venez de récolter et nomme un lieu qu'il a appris. Herbes et filons portent le nom dans la langue de votre jeu.",
+            "Un rappel discret, activé par défaut, vous prévient quand le Pistage des herbes ou des minerais que vous aviez est tombé après une mort, un voyage ou une connexion. Il n'apparaît jamais en combat ni en instance, et un clic remet le pistage.",
+            "Si vous avez les deux métiers, une alternance facultative, désactivée par défaut, passe des herbes aux filons toutes les 8, 12, 20 ou 30 secondes. Elle attend en combat, pendant une incantation, butin ouvert, en ville, à l'arrêt, en vol, furtif ou en visant. Elle laisse tranquille pendant une minute un pistage que vous avez choisi vous-même, et Maj la met en pause."
           ]
         },
         {

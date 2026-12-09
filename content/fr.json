@@ -102,7 +102,8 @@
       "paragraphs": [
         "Sur un objet que vous pourriez porter, une ligne dit comment il se compare à ce que vous portez, pour votre façon de jouer : l'ours et le félin à part chez un druide farouche. Les poids sont calculés à partir de votre propre équipement et de vos talents, ou réglés à la main, et les échelles de Pawn s'importent et s'exportent telles que Raidbots et les guides de classe les donnent.",
         "Chaque infobulle dit ce qu'un marchand en donnerait, et un composant dit quels métiers l'utilisent, les vôtres en doré.",
-        "Un druide farouche peut aussi choisir le jeu hybride : un seul équipement pour les deux formes, le félin seul et l'ours en foule ou en donjon. Les comparaisons pèsent alors la moitié de chacun. C'est un choix sous Ce que vous jouez, et ceux qui ne le choisissent pas ne voient jamais de troisième ligne."
+        "Un druide farouche peut aussi choisir le jeu hybride : un seul équipement pour les deux formes, le félin seul et l'ours en foule ou en donjon. Les comparaisons pèsent alors la moitié de chacun. C'est un choix sous Ce que vous jouez, et ceux qui ne le choisissent pas ne voient jamais de troisième ligne.",
+        "Un seul verdict partout : infobulles, butin, jets, marchands, sacs et récompenses de quête posent la même question, donc la même pièce reçoit la même réponse et le même pourcentage, où que vous la croisiez. Une pièce que le jeu n'a pas encore décrite ne dit rien tant qu'elle n'est pas connue, et l'affichage se corrige à son arrivée. Une récompense qui comble un emplacement vide, ou qui aide là où rien de ce que vous portez ne compte, le dit avec des mots."
       ],
       "image": {
         "file": "items",
@@ -114,7 +115,8 @@
       "h2": "Un seul addon pour vendre la camelote, réparer, ramasser le butin et pêcher au double clic ?",
       "paragraphs": [
         "Wanderer vend votre camelote et répare chez les marchands, ramasse le butin instantanément avec le butin automatique du jeu, et vous laisse pêcher d'un double clic droit, l'étiquette au-dessus du bouchon racontant chaque prise. Ce que vous rachetez toujours (flèches, eau, composants) vous est proposé de nouveau en un clic, et les maîtres reçoivent un bouton Tout apprendre.",
-        "En arrivant dans une ville, une seule notice réunit ce qui vous y attend : réparations, nouveaux sorts, votre liste d'achats, votre courrier. Tout ce qui agit à votre place peut être désactivé, et maintenir Maj garde toujours la main."
+        "En arrivant dans une ville, une seule notice réunit ce qui vous y attend : réparations, nouveaux sorts, votre liste d'achats, votre courrier. Tout ce qui agit à votre place peut être désactivé, et maintenir Maj garde toujours la main.",
+        "Sous les onglets d'un marchand, une ligne dit d'où viennent vos rachats habituels : « Vous rachetez souvent ». Wanderer les apprend tout seul d'après ce que vous achetez par piles et gardez sur vous en partant. Ce n'est pas votre liste d'achats, et l'infobulle explique comment lui en faire oublier un. Wanderer Auction les montre dans sa liste d'achats."
       ]
     },
     {
@@ -122,7 +124,8 @@
       "h2": "Les fenêtres du marchand, du butin et des jets peuvent-elles être aussi calmes que le reste ?",
       "paragraphs": [
         "Oui. Les marchands s'ouvrent dans une fenêtre de Wanderer : toutes leurs marchandises dans une seule liste, chacune avec son prix, ce que vous ne pouvez pas utiliser ou connaissez déjà marqué, et le rachat, les réparations et votre camelote au même endroit. Le butin s'ouvre dans une fenêtre calme qui dit ce que vaut chaque chose, et les jets de groupe se rassemblent dans une seule fenêtre avec Besoin, Cupidité et Passer. Chacune garde un lien vers la fenêtre du jeu, et un réglage la rend pour de bon.",
-        "Les fenêtres de Wanderer ont deux allures : la sienne, calme et sombre, ou le design du jeu, avec ses cadres, ses barres de titre, ses boutons et ses cases à cocher, à un choix dans les réglages. Les autres fenêtres du jeu gardent leur allure, et les couleurs de Wanderer sur elles restent à une option. Le repère de navigation du jeu montre le chemin vers la quête suivie, et ce que vous ramassez monte sur le côté de l'écran, argent compris, même celui d'une lettre."
+        "Les fenêtres de Wanderer ont deux allures : la sienne, calme et sombre, ou le design du jeu, avec ses cadres, ses barres de titre, ses boutons et ses cases à cocher, à un choix dans les réglages. Les autres fenêtres du jeu gardent leur allure, et les couleurs de Wanderer sur elles restent à une option. Le repère de navigation du jeu montre le chemin vers la quête suivie, et ce que vous ramassez monte sur le côté de l'écran, argent compris, même celui d'une lettre.",
+        "Un personnage affiché en 3D, sur la fiche ou parmi l'équipement de l'hôtel des ventes, ne transparaît plus à travers une fenêtre placée devant lui : il s'efface tant que la fenêtre le recouvre et revient dès qu'elle le libère."
       ]
     },
     {
@@ -130,7 +133,8 @@
       "h2": "L'interface peut-elle s'effacer pendant que je voyage ou que je m'absente ?",
       "paragraphs": [
         "En vol, l'interface s'estompe, la caméra recule et une carte annonce votre destination. Loin du clavier, la caméra tourne lentement autour de vous, vous assoit près du feu ou s'éloigne au-dessus du paysage. Le mode photo cache tout d'une seule touche. Si les mouvements de caméra vous gênent, Mouvements calmes laisse la caméra où vous l'avez mise et rien ne glisse à l'écran.",
-        "La minicarte et le suivi des quêtes peuvent prendre l'allure discrète de Wanderer, une barre fine réunit son menu et les icônes de vos addons, et chaque fenêtre du jeu s'ouvre là où vous l'avez laissée, la dernière cliquée au premier plan. Quests, la carte et vos messages restent sur cette barre ; chaque autre fenêtre attend dans Plus, une carte avec l'icône et le compte de chacune, où une étoile l'épingle à la barre, pour chaque profil."
+        "La minicarte et le suivi des quêtes peuvent prendre l'allure discrète de Wanderer, une barre fine réunit son menu et les icônes de vos addons, et chaque fenêtre du jeu s'ouvre là où vous l'avez laissée, la dernière cliquée au premier plan. Quests, la carte et vos messages restent sur cette barre ; chaque autre fenêtre attend dans Plus, une carte avec l'icône et le compte de chacune, où une étoile l'épingle à la barre, pour chaque profil.",
+        "Le bouton de Wanderer sur la minicarte rejoint les tiroirs d'icônes des autres addons (ElvUI, MinimapButtonButton et consorts), qui le gèrent comme n'importe quel autre : même aspect, mêmes clics, sa place gardée. Seuls les vrais boutons d'addons entrent dans la barre de Wanderer. Les repères que GatherMate2, HandyNotes ou Questie dessinent sur la minicarte restent là où ils sont."
       ],
       "image": {
         "file": "travel",
@@ -178,7 +182,8 @@
       "h2": "Puis-je jouer à la manette dans WoW Forever ?",
       "paragraphs": [
         "Oui. Wanderer laisse intact le mode manette du jeu : les fenêtres, les sacs, la carte et les menus du jeu fonctionnent comme toujours. Chaque fenêtre de Wanderer se pilote aussi à la manette : la croix passe d'un bouton à l'autre, un cadre doré sur votre choix, le bouton du bas clique, celui de droite ferme, celui du haut fait le clic droit et le stick droit fait défiler.",
-        "Les gâchettes passent d'une fenêtre ouverte à l'autre, celles du jeu comprises, et en fermer une vous ramène là où vous étiez. Les menus deviennent des cartes, le bouton du pavé tactile ouvre la barre de Wanderer en haut de l'écran, d'où s'ouvre toute la famille, et en combat chaque bouton revient au jeu. Vos barres d'action restent visibles et ne s'effacent que pendant les conversations. Les réglages qui demandent une souris ou un clavier le disent, et les mots à l'écran suivent aussitôt quand vous passez de la souris à la manette."
+        "Les gâchettes passent d'une fenêtre ouverte à l'autre, celles du jeu comprises, et en fermer une vous ramène là où vous étiez. Les menus deviennent des cartes, le bouton du pavé tactile ouvre la barre de Wanderer en haut de l'écran, d'où s'ouvre toute la famille, et en combat chaque bouton revient au jeu. Vos barres d'action restent visibles et ne s'effacent que pendant les conversations. Les réglages qui demandent une souris ou un clavier le disent, et les mots à l'écran suivent aussitôt quand vous passez de la souris à la manette.",
+        "Maintenez la gâchette gauche et appuyez sur Vue (Créer sur une manette PlayStation) pour entrer dans la barre de Wanderer : cela marche désormais sur toutes les manettes, pas seulement avec le pavé tactile. Les indications à l'écran montrent les deux."
       ]
     }
   ],
@@ -224,6 +229,10 @@
       {
         "q": "Wanderer est-il gratuit ?",
         "a": "Oui, entièrement, et rien ne sort de votre jeu : aucune communication avec d'autres joueurs ou des sites."
+      },
+      {
+        "q": "Fonctionne-t-il avec GatherMate2, HandyNotes et mes addons de boutons de minicarte ?",
+        "a": "Oui. Les tiroirs d'icônes des autres addons gèrent le bouton de Wanderer comme n'importe quel autre, et les repères que GatherMate2, HandyNotes ou Questie dessinent sur la minicarte y restent. Avec Wanderer Maps, les points de récolte de GatherMate2 et les notes de HandyNotes apparaissent aussi dans l'Atlas."
       }
     ]
   },
@@ -256,7 +265,7 @@
     "languages": "Langues",
     "languagesValue": "{count} langues",
     "compatibility": "Compatible avec",
-    "compatibilityValue": "ElvUI, Questie, Total RP 3",
+    "compatibilityValue": "ElvUI, Questie, GatherMate2, HandyNotes, Total RP 3",
     "updated": "Dernière mise à jour",
     "updatedValue": "{date}, version {version}",
     "platforms": "Télécharger",

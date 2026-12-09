@@ -102,7 +102,8 @@
       "paragraphs": [
         "Over an item you could wear, one line tells how it compares with what you wear, for the way you play: a bear and a cat apart for a feral druid. The weights are worked out from your own gear and talents, or set by hand, and Pawn scales come in and out as Raidbots and the class guides give them.",
         "Every tooltip says what a merchant would give, and a reagent says which professions use it, yours in gold.",
-        "A feral druid can also choose the hybrid way of play: one gear for both forms, the cat alone and the bear in a crowd or a dungeon. The comparisons then weigh half of each. It is a choice under What you play, and those who do not choose it never see a third line."
+        "A feral druid can also choose the hybrid way of play: one gear for both forms, the cat alone and the bear in a crowd or a dungeon. The comparisons then weigh half of each. It is a choice under What you play, and those who do not choose it never see a third line.",
+        "One verdict everywhere: tooltips, loot, rolls, merchants, bags and quest rewards all ask the same question, so the same piece gets the same answer and the same percentage wherever you meet it. A piece the game has not described yet says nothing until it is known, and the display corrects itself when it arrives. A reward that fills an empty place, or helps where nothing you wear counts, says it in words."
       ],
       "image": {
         "file": "items",
@@ -114,7 +115,8 @@
       "h2": "One addon to sell junk, repair, loot instantly and fish with a double click?",
       "paragraphs": [
         "Wanderer sells your junk and repairs at merchants, loots instantly with the game's Auto Loot, and lets you fish with a double right-click, the label over the bobber telling every catch. What you always rebuy, arrows, water, reagents, is offered again in one click, and trainers get a Learn all button.",
-        "Arriving in a town, one notice gathers what waits for you there: repairs, new spells, your shopping list, your mail. Anything that acts for you can be turned off, and holding Shift always keeps things manual."
+        "Arriving in a town, one notice gathers what waits for you there: repairs, new spells, your shopping list, your mail. Anything that acts for you can be turned off, and holding Shift always keeps things manual.",
+        "Under a merchant's tabs, a line tells where your usual rebuys come from: \"You often buy again\". Wanderer learns them by itself from what you buy by the stack and carry when you leave. They are not your shopping list, and the tooltip tells how to make it forget one. Wanderer Auction shows them in its shopping list."
       ]
     },
     {
@@ -122,7 +124,8 @@
       "h2": "Can the merchant, loot and roll windows look as calm as the rest?",
       "paragraphs": [
         "Yes. Merchants open in a Wanderer window: all their goods in one list, each with its price, what you cannot use or already know marked, and the buyback, the repairs and your junk in the same place. Loot opens in a calm window that tells what each thing is worth, and group rolls gather in one window with Need, Greed and Pass. Each keeps a link to the game's own window, and a setting brings it back for good.",
-        "Wanderer's own windows come in two looks: its own, calm and dark, or the game's own design, with its frames, title bars, buttons and boxes to tick, one choice in the options. The game's other windows keep their look, and Wanderer's colors on them stay one option away. The game's navigation marker shows the way to the quest you follow, and what you pick up rises at the side of the screen, money included, even from a letter."
+        "Wanderer's own windows come in two looks: its own, calm and dark, or the game's own design, with its frames, title bars, buttons and boxes to tick, one choice in the options. The game's other windows keep their look, and Wanderer's colors on them stay one option away. The game's navigation marker shows the way to the quest you follow, and what you pick up rises at the side of the screen, money included, even from a letter.",
+        "A character shown in 3D, on the sheet or among the auction house's gear, no longer shows through a window in front of it: it steps away while the window covers it and comes back when it is uncovered."
       ]
     },
     {
@@ -130,7 +133,8 @@
       "h2": "Can the interface step aside while I travel or stay away?",
       "paragraphs": [
         "On a flight the interface fades, the camera steps back and a card names your destination. Away from the keyboard, the camera slowly circles you, sits you by the fire or pulls back over the landscape. Photo mode hides everything with one key. If camera movement bothers you, Calm movements keeps the camera where you put it and lets nothing slide on screen.",
-        "The minimap and the quest tracker can take Wanderer's quiet look, a slim bar gathers its menu and your addons' icons, and every game window opens where you left it, the last one clicked in front. Quests, the map and your messages stay on that bar; every other window waits in More, a card with each one's icon and count, where a star pins it to the bar, for each profile."
+        "The minimap and the quest tracker can take Wanderer's quiet look, a slim bar gathers its menu and your addons' icons, and every game window opens where you left it, the last one clicked in front. Quests, the map and your messages stay on that bar; every other window waits in More, a card with each one's icon and count, where a star pins it to the bar, for each profile.",
+        "Wanderer's minimap button joins the icon drawers of other addons (ElvUI, MinimapButtonButton and the like), which manage it like any other: same look, same clicks, its place kept. Only real addon buttons go into Wanderer's own bar. The marks that GatherMate2, HandyNotes or Questie draw on the minimap stay where they are."
       ],
       "image": {
         "file": "travel",
@@ -178,7 +182,8 @@
       "h2": "Can I play with a controller in WoW Forever?",
       "paragraphs": [
         "Yes. Wanderer leaves the game's own controller mode alone: the game's windows, bags, map and menus keep working as they always have. Every Wanderer window answers the controller too: the cross moves from button to button, a gold frame on your choice, the bottom button clicks, the right one closes, the top one is the right click and the right stick scrolls.",
-        "The triggers switch between the open windows, the game's included, and closing one brings you back where you were. Menus become cards, the touchpad button opens Wanderer's bar at the top of the screen, from which the whole family opens, and in a fight every button goes back to the game. Your action bars stay in view and fade only during conversations. Settings that need a mouse or a keyboard say so, and the words on screen follow at once when you switch between the mouse and the controller."
+        "The triggers switch between the open windows, the game's included, and closing one brings you back where you were. Menus become cards, the touchpad button opens Wanderer's bar at the top of the screen, from which the whole family opens, and in a fight every button goes back to the game. Your action bars stay in view and fade only during conversations. Settings that need a mouse or a keyboard say so, and the words on screen follow at once when you switch between the mouse and the controller.",
+        "Hold the left trigger and press View (Create on a PlayStation controller) to enter Wanderer's bar: it works on every controller now, not only with the touchpad. The hints on screen show both."
       ]
     }
   ],
@@ -224,6 +229,10 @@
       {
         "q": "Is Wanderer free?",
         "a": "Yes, completely, and nothing leaves your game: no communication with other players or websites."
+      },
+      {
+        "q": "Does it work with GatherMate2, HandyNotes and my minimap button addons?",
+        "a": "Yes. The icon drawers of other addons manage Wanderer's minimap button like any other, and the marks that GatherMate2, HandyNotes or Questie draw on the minimap stay on it. With Wanderer Maps, the gathering nodes of GatherMate2 and the notes of HandyNotes also appear in the Atlas."
       }
     ]
   },
@@ -256,7 +265,7 @@
     "languages": "Languages",
     "languagesValue": "{count} languages",
     "compatibility": "Works with",
-    "compatibilityValue": "ElvUI, Questie, Total RP 3",
+    "compatibilityValue": "ElvUI, Questie, GatherMate2, HandyNotes, Total RP 3",
     "updated": "Last update",
     "updatedValue": "{date}, version {version}",
     "platforms": "Download",

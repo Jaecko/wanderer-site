@@ -132,7 +132,8 @@
           "id": "buy",
           "h2": "How do I search and buy?",
           "paragraphs": [
-            "Search by name within the game's categories, with rarity, levels, usable items only and your favorites; your last searches wait under the search box. A price shows in green when it is well under its usual price, in red when well over. Commodities are bought by quantity with their total said first, items by buyout or bid, and every purchase and bid is confirmed."
+            "Search by name within the game's categories, with rarity, levels, usable items only and your favorites; your last searches wait under the search box. A price shows in green when it is well under its usual price, in red when well over. Commodities are bought by quantity with their total said first, items by buyout or bid, and every purchase and bid is confirmed.",
+            "Wanderer prepares the purchase and asks you to confirm it. If the game refuses a purchase made by an addon, you are told once, the refusal is kept, and the buy buttons become Buy in the game's window: the item is given as a link in the chat and the game's own window opens on it, to buy it yourself. Nothing fails silently. /wauction buy tells how purchases are made, and /wauction buy retry tries again."
           ]
         },
         {
@@ -171,7 +172,8 @@
           "h2": "Can I keep a shopping list?",
           "paragraphs": [
             "Yes, and it opens anywhere. Add an item from your bags, your quests, your reminders or a profession's window, which sends the reagents you lack and says what the recipe costs against what it sells for. A line can be for once, or always on you with a count: arrows, food, reagents. At the auction house the whole list is searched at once, cheapest first.",
-            "At a merchant who sells it, a +N link buys exactly what is missing. If you wish, it is bought on arrival, for gold only and under a cap per visit, and the banker can hand over what your bank holds first. Hold Shift to skip both."
+            "At a merchant who sells it, a +N link buys exactly what is missing. If you wish, it is bought on arrival, for gold only and under a cap per visit, and the banker can hand over what your bank holds first. Hold Shift to skip both.",
+            "A section of the list, Usual rebuys, shows what Wanderer learned you buy again and again at merchants, with the usual count and what you carry. Click one to forget it or to add it to your shopping list, always on you, bought on arrival if you chose that. Nothing more is bought by itself, and without learned provisions the section does not appear."
           ]
         }
       ],
@@ -203,6 +205,10 @@
         {
           "q": "Is my shopping list shared between characters?",
           "a": "The list belongs to each character. The prices you have seen are shared by all of them."
+        },
+        {
+          "q": "What if the game refuses a purchase?",
+          "a": "Wanderer tells you once and remembers it. The buy buttons then become Buy in the game's window: the item as a link in the chat and the game's own window to buy it yourself. Nothing fails silently. /wauction buy retry tries again from Wanderer."
         }
       ]
     },
@@ -313,7 +319,8 @@
           "h2": "Can it show the quests I can take on the world map?",
           "paragraphs": [
             "Yes. The game's own \"!\" appears at each giver with a quest you could take now, from three levels below yours to three above, and the older ones too if you wish, greyed. Every giver, objective and ender is a click away: followed by the arrow of Wanderer Maps, or the game's own pin.",
-            "Every dungeon and raid has a button to pin its entrance on your map, at the door itself, even where the game gives none. Near a dungeon, a quiet notice can say how many of its quests you could still take first."
+            "Every dungeon and raid has a button to pin its entrance on your map, at the door itself, even where the game gives none. Near a dungeon, a quiet notice can say how many of its quests you could still take first.",
+            "On the Atlas, the areas of a quest cover more of what it asks: things to gather on the ground (crates, plants, chests) have their areas, the smaller camps of a creature are no longer left out, and creatures found at new places in WoW Forever show there too. The quest givers and creatures of Dun Morogh that only exist in Forever have their place on the map. A quest whose things to find are everywhere no longer takes the whole map: each quest keeps its share, and one with more places than shown also gets the game's own areas. About fifteen Forever quests filed under no zone now appear under the zone where they are given."
           ]
         },
         {
@@ -389,8 +396,9 @@
           "h2": "Can the map show where my quest objectives are?",
           "paragraphs": [
             "Yes, with Wanderer Quests installed. In the Atlas, each objective is a blue zone around where the creatures and objects stand, from pfQuest data, with its own outline so that quests that overlap stay apart. What is done goes away, and a finished quest shows who takes it back. Each creature or object asked has its own zone, where it really stands: four creatures in four places make four zones, and the zone under the mouse names what is there.",
-            "A click on a zone puts the quest in front of your Wanderer Quests list, and its objectives can be read in the side panel. Positions come from public data, so Forever may have moved some creatures. A quest the data does not know keeps the one mark the game gives it.",
-            "A quest you choose in the Atlas opens its Wanderer Quests sheet beside it, all it says, asks and gives, and the panel keeps its list with the quest lit in gold. The quest you follow stays chosen on its map whenever nothing else is, a box beside each quest follows it in your objectives or lets it go, and a right click offers to go there, share it or abandon it, asked first."
+            "A click on a zone puts the quest in front of your Wanderer Quests list, and its objectives can be read in the side panel. The Atlas shows the game's own quest area for every unfinished quest of the map, and the one you follow or choose stands out in a second, stronger layer. The zones worked out from the quest data only stand in for the quests the game does not place on this map, never both. Hover or click an area and the game says which quest it is. Positions come from public data, so Forever may have moved some creatures.",
+            "A quest you choose in the Atlas opens its Wanderer Quests sheet beside it, all it says, asks and gives, and the panel keeps its list with the quest lit in gold. The quest you follow stays chosen on its map whenever nothing else is, a box beside each quest follows it in your objectives or lets it go, and a right click offers to go there, share it or abandon it, asked first.",
+            "The On this map list of the side panel reads like the journal: the same lines, the level colored by difficulty, objectives done over total, Failed in red, a box to follow the quest and an icon on the one to hand in, in a real scrolling list. A click chooses and frames the quest, a right click opens its sheet, Shift+click links it. A search above the journal and this list finds your quests by title, objective or zone, ignoring capitals and accents, and Escape clears it."
           ]
         },
         {
@@ -399,6 +407,24 @@
           "paragraphs": [
             "Yes, with Wanderer Bestiary. Under your quests, On this map lists the creatures they ask for there, each with its portrait, and a click opens its card beside the Atlas.",
             "From a creature's card, On the atlas draws where it lives as soft red zones with a clear edge. The rest of the map steps aside meanwhile, the panel's cross gives you back the map as you had it, and a click in a zone opens the card again. A boss or a rare you never met keeps its secret."
+          ]
+        },
+        {
+          "id": "gathering",
+          "h2": "Can the map show where to gather herbs and ore?",
+          "paragraphs": [
+            "Yes, with Wanderer Professions. The Atlas and the minimap show the herbs and veins of your trades: herbs for an herbalist, veins for a miner, both for both, and nothing without either trade. Hover a spot for its name and the skill it asks; the ones your rank cannot gather yet are grayed. One switch, Show gathering spots, turns them off for each character. Shift+click a spot for its map link, Ctrl+click to make it a step.",
+            "The minimap does not lie about them. Each place has a state: possible, a small pale dot; confirmed, when you or one of your characters gathered there, with the real icon; gathered, hidden for a while; seen empty, when you stood right in front of it and the game offered nothing, paler for a few minutes. It only reads what the game shows and never changes a game setting.",
+            "Gathering teaches the map. An herb or a vein you gather confirms the nearest known place or adds a new one, so the places only Forever has are found by playing. What is learned belongs to the account, since the world is shared. Your arrow stays clear: no mark in a circle around the middle of the minimap, and a spot closer than 30 yards fades so the game's own tracking dot shows. Only the nearest spots are drawn, and the minimap says when there are more.",
+            "In the Atlas, zones rich in gathering spots take a soft green, confirmed places show clearly and gathered or empty ones pale. A Gathering tour button (or /wmaps tour) lays a loop through the zone's places from where you stand, the confirmed ones first, as your route with its arrow. It asks before replacing a route you follow, and the same button ends it. The size of the clear circle, the fade distance, the number of spots and the time hidden after gathering are in the settings."
+          ]
+        },
+        {
+          "id": "other-addons",
+          "h2": "Does it work with GatherMate2, HandyNotes and Questie?",
+          "paragraphs": [
+            "Yes. Their marks stay on the minimap, where those addons draw them. The Atlas also shows the gathering nodes of GatherMate2 and the notes of HandyNotes, with all its plugins, with their own icons, names and tooltips, following what you chose in each. A button of the legend and an option turn them off, and when a map holds too many, the panel says that only the first ones are shown.",
+            "Your own route and notes on the minimap are placed the way most map addons do it, so square minimaps, zoom, rotation, indoors and edges behave as you expect."
           ]
         },
         {
@@ -664,7 +690,8 @@
           "h2": "How do I see all my recipes with their icons in WoW Forever?",
           "paragraphs": [
             "The key you already use for professions opens the workbench. Your professions that make something stand on a rail, one click from one to another. Recipes come as a list or as a wall of icons: bright when you can make it, grey when you cannot, how many in the corner. You can search by recipe or by reagent. With a controller, the Professions entry of the radial wheel opens the workbench too. An enchant is laid on the workbench too: its item is chosen among squares as in your bags, what you wear first.",
-            "The recipe you choose is shown large: the piece worn on your character when it can be, how it binds and what armor it is, and its skill colors on one bar with your skill marked on it."
+            "The recipe you choose is shown large: the piece worn on your character when it can be, how it binds and what armor it is, and its skill colors on one bar with your skill marked on it.",
+            "Your gathering trades, herbalism, skinning and fishing, stand on the rail too, after the others, with their skill, so you need not open the game's window to see it."
           ]
         },
         {
@@ -712,6 +739,15 @@
           "paragraphs": [
             "Camp objects are sorted by tier: the ones you know, what you can make now and the Blueprint each one asks. A Craftsman's Writ in your bags says what it asks, whether you can make it, and where to hand it in when that is known.",
             "Before you specialize, each path says what it opens, with a clear warning: it is a choice that closes the others."
+          ]
+        },
+        {
+          "id": "gathering",
+          "h2": "Can it help me gather herbs and ore?",
+          "paragraphs": [
+            "Yes, with Wanderer Maps. Professions knows where herbs and veins grow, about 20,000 places of the classic world, only for the trades you have and the rank you have, and Maps shows them on your atlas and minimap. An option also shows the ones a little above your skill, grayed. It knows what each herb or vein gives too, so Maps can recognise what you just gathered and name a place it learned. Herbs and veins carry the names of your game's language.",
+            "A discreet reminder, on by default, tells you when the Find Herbs or Find Minerals you had on is gone after a death, a trip or a login. It never shows in a fight or an instance, and a click turns the tracking back on.",
+            "If you have both trades, an optional alternation, off by default, switches between herbs and veins every 8, 12, 20 or 30 seconds. It waits in a fight, while casting, with the loot open, in town, standing still, in flight, stealthed or aiming. It leaves a tracking you picked yourself alone for a minute, and Shift pauses it."
           ]
         },
         {

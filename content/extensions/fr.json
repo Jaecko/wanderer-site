@@ -296,7 +296,8 @@
           "h2": "Que montre la fiche d'une quête ?",
           "paragraphs": [
             "Un clic sur une quête ouvre sa fiche à côté de la fenêtre : son étape dans la chaîne, une ligne Prête (votre niveau, les quêtes d'avant, ce que vous portez), ce qu'elle demande avec combien vous en avez déjà et les créatures qui le donnent, qui la donne et à qui la rendre.",
-            "Un bouton principal suit où vous en êtes : aller au donneur, aller à l'objectif, aller la rendre. Les récompenses sont celles que Forever donne vraiment, apprises quand vous les voyez, avec une flèche verte quand l'une est meilleure pour vous. Si vous le souhaitez, l'histoire d'une quête que vous n'avez pas prise reste repliée, pour que vous l'entendiez d'abord de la bouche de son donneur."
+            "Un bouton principal suit où vous en êtes : aller au donneur, aller à l'objectif, aller la rendre. Les récompenses sont celles que Forever donne vraiment, apprises quand vous les voyez, avec une flèche verte quand l'une est meilleure pour vous. Si vous le souhaitez, l'histoire d'une quête que vous n'avez pas prise reste repliée, pour que vous l'entendiez d'abord de la bouche de son donneur.",
+            "Si l'addon Spoken a la voix d'une quête, un petit haut-parleur sur sa fiche la fait lire à voix haute ; un second clic l'arrête."
           ]
         },
         {

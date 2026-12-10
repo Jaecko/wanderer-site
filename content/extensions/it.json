@@ -296,7 +296,8 @@
           "h2": "Cosa mostra la scheda di una missione?",
           "paragraphs": [
             "Un clic su una missione apre la sua scheda accanto alla finestra: il suo passo nella catena, una riga Pronta (il tuo livello, le missioni precedenti, ciò che porti), cosa chiede con quanti ne hai già e le creature che lo lasciano, chi la assegna e a chi riconsegnarla.",
-            "Un pulsante principale segue il tuo avanzamento: vai dal datore, vai all'obiettivo, vai a consegnarla. Le ricompense sono quelle che Forever dà davvero, imparate man mano che le vedi, con una freccia verde quando una è migliore per te. Se vuoi, la storia di una missione che non hai ancora preso resta chiusa, così la senti prima dal suo datore."
+            "Un pulsante principale segue il tuo avanzamento: vai dal datore, vai all'obiettivo, vai a consegnarla. Le ricompense sono quelle che Forever dà davvero, imparate man mano che le vedi, con una freccia verde quando una è migliore per te. Se vuoi, la storia di una missione che non hai ancora preso resta chiusa, così la senti prima dal suo datore.",
+            "Se l'addon Spoken ha la voce di una missione, un piccolo altoparlante sulla sua scheda la legge ad alta voce; un secondo clic la ferma."
           ]
         },
         {

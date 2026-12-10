@@ -296,7 +296,8 @@
           "h2": "O que a ficha de uma missão mostra?",
           "paragraphs": [
             "Um clique em uma missão abre a ficha dela ao lado da janela: sua etapa na cadeia, uma linha Pronto (seu nível, as missões anteriores, o que você carrega), o que ela pede com quantos você já tem e as criaturas que derrubam o item, quem a dá e a quem devolvê-la.",
-            "Um botão principal acompanha o seu progresso: ir até quem dá, ir ao objetivo, ir entregar. As recompensas são as que o Forever realmente dá, aprendidas à medida que você as vê, com uma seta verde quando uma é melhor para você. Se quiser, a história de uma missão que você ainda não pegou fica recolhida, para ouvi-la primeiro de quem a dá."
+            "Um botão principal acompanha o seu progresso: ir até quem dá, ir ao objetivo, ir entregar. As recompensas são as que o Forever realmente dá, aprendidas à medida que você as vê, com uma seta verde quando uma é melhor para você. Se quiser, a história de uma missão que você ainda não pegou fica recolhida, para ouvi-la primeiro de quem a dá.",
+            "Se o addon Spoken tiver a voz de uma missão, um pequeno alto-falante na ficha dela a lê em voz alta; um segundo clique a interrompe."
           ]
         },
         {

@@ -248,12 +248,14 @@
     "heading": "의견을 들려주세요",
     "text": "Wanderer는 플레이어 한 명이 만들고 여러분의 의견으로 자랍니다. 버그, 아이디어, 고칠 번역이 있다면 알려 주세요. 모든 메시지를 읽습니다.",
     "comments": "CurseForge 댓글",
-    "github": "GitHub 프로젝트"
+    "github": "GitHub 프로젝트",
+    "discord": "Discord 서버 참여하기"
   },
   "footer": {
     "text": "Wanderer는 팬이 만든 무료 애드온입니다. World of Warcraft는 Blizzard Entertainment의 상표이며, Blizzard Entertainment는 이 애드온을 보증하지 않습니다.",
     "madeBy": "{author} 제작, {curseforge} 및 {github}.",
-    "studio": "사이트와 애드온은 {studio}에서 만들었습니다."
+    "studio": "사이트와 애드온은 {studio}에서 만들었습니다.",
+    "discord": "{discord} 서버에서 다른 플레이어와 이야기하고, 도움을 요청하고, 아이디어를 나눠 보세요."
   },
   "facts": {
     "heading": "한눈에 보는 Wanderer",

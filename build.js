@@ -517,6 +517,7 @@ function footer(page, sub) {
 		.replace('{curseforge}', `<a href="${esc(AUTHOR.curseforge)}" rel="noopener author">CurseForge</a>`)
 		.replace('{github}', `<a href="${esc(AUTHOR.github)}" rel="noopener">GitHub</a>`)}</p>
 	${config.studio && t.footer.studio ? `<p class="studio">${esc(t.footer.studio).replace('{studio}', `<a href="${esc(config.studio.url)}" rel="noopener" lang="en">${esc(config.studio.name)}</a>`)}</p>` : ''}
+	${config.links.discord ? `<p class="community">${esc(t.footer.discord).replace('{discord}', `<a href="${esc(config.links.discord)}" rel="noopener">Discord</a>`)}</p>` : ''}
 	<p class="legal">${esc(t.footer.text)}</p>
 </footer>`;
 }
@@ -692,6 +693,7 @@ function render(page) {
 		.join('');
 	const github = config.links.github;
 	const feedbackLinks = [`<li><a href="${esc(config.links.curseforgeComments)}" rel="noopener">${esc(t.feedback.comments)}</a></li>`]
+		.concat(config.links.discord ? [`<li><a href="${esc(config.links.discord)}" rel="noopener">${esc(t.feedback.discord)}</a></li>`] : [])
 		.concat(github ? [`<li><a href="${esc(github)}" rel="noopener">${esc(t.feedback.github)}</a></li>`] : [])
 		.join('\n\t\t\t\t');
 	const videoId = config.video.id;

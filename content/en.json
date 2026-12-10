@@ -248,12 +248,14 @@
     "heading": "Tell me what you think",
     "text": "Wanderer is made by one player and grows with your feedback. A bug, an idea, a translation to fix: every message is read.",
     "comments": "Comments on CurseForge",
-    "github": "The project on GitHub"
+    "github": "The project on GitHub",
+    "discord": "Join the Discord server"
   },
   "footer": {
     "text": "Wanderer is a free fan-made addon. World of Warcraft is a trademark of Blizzard Entertainment, which does not endorse this addon.",
     "madeBy": "Made by {author}, on {curseforge} and {github}.",
-    "studio": "The site and the addons were created by {studio}."
+    "studio": "The site and the addons were created by {studio}.",
+    "discord": "Chat with other players, ask for help or share ideas on the {discord} server."
   },
   "facts": {
     "heading": "Wanderer at a glance",

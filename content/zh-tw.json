@@ -248,12 +248,14 @@
     "heading": "告訴我你的想法",
     "text": "Wanderer 由一名玩家製作，並隨著大家的回饋不斷成長。發現問題、有新點子或想修正翻譯，都歡迎留言，每則訊息都會認真閱讀。",
     "comments": "CurseForge 留言區",
-    "github": "GitHub 專案"
+    "github": "GitHub 專案",
+    "discord": "加入 Discord 伺服器"
   },
   "footer": {
     "text": "Wanderer 是一款由玩家製作的免費插件。World of Warcraft 是 Blizzard Entertainment 的商標，Blizzard Entertainment 不為本插件背書。",
     "madeBy": "由 {author} 製作，見 {curseforge} 與 {github}。",
-    "studio": "本站與插件由 {studio} 創作。"
+    "studio": "本站與插件由 {studio} 創作。",
+    "discord": "在 {discord} 伺服器上與其他玩家交流、尋求協助或分享想法。"
   },
   "facts": {
     "heading": "Wanderer 一覽",

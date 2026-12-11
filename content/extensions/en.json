@@ -106,10 +106,10 @@
     "auction": {
       "meta": {
         "title": "Wanderer Auction: a calm auction house addon (WoW Forever)",
-        "description": "Wanderer Auction, a free WoW Forever addon: sell, buy and follow in one window, a fair price offered, never below a merchant, a shopping list."
+        "description": "Wanderer Auction, a free WoW Forever addon: sell and follow in one window, a fair price offered, never below a merchant, a shopping list."
       },
       "h1": "The auction house in one quiet window, never below a merchant",
-      "lead": "Wanderer Auction is a free extension of Wanderer for World of Warcraft Forever. It brings the game's own auction house into a single Wanderer window, to sell, buy, follow your auctions and read the prices of the last days, and adds a shopping list you can open anywhere. One rule above all: you never sell for less than a merchant would give you.",
+      "lead": "Wanderer Auction is a free extension of Wanderer for World of Warcraft Forever. It brings the game's own auction house into a single Wanderer window, to sell, search, follow your sales and read the prices of the last days, and takes you in one click to the game's window to buy. It adds a shopping list you can open anywhere. One rule above all: you never sell for less than a merchant would give you.",
       "sections": [
         {
           "id": "sell",
@@ -132,8 +132,8 @@
           "id": "buy",
           "h2": "How do I search and buy?",
           "paragraphs": [
-            "Search by name within the game's categories, with rarity, levels, usable items only and your favorites; your last searches wait under the search box. A price shows in green when it is well under its usual price, in red when well over. Commodities are bought by quantity with their total said first, items by buyout or bid, and every purchase and bid is confirmed.",
-            "Wanderer prepares the purchase and asks you to confirm it. If the game refuses a purchase made by an addon, you are told once, the refusal is kept, and the buy buttons become Buy in the game's window: the item is given as a link in the chat and the game's own window opens on it, to buy it yourself. Nothing fails silently. /wauction buy tells how purchases are made, and /wauction buy retry tries again."
+            "Search by name within the game's categories, with rarity, levels, usable items only and your favorites; your last searches wait under the search box. A price shows in green when it is well under its usual price, in red when well over.",
+            "Buying, confirming a sale and canceling are done in the game's Auction House window, because WoW Forever refuses them to an addon. Wanderer's buttons take you straight there, with the item as a link in the chat, and nothing fails silently. Putting an item up for sale is still done from Wanderer. /wauction buy tells where things stand, and /wauction buy retry tries once more from Wanderer."
           ]
         },
         {
@@ -158,7 +158,15 @@
           "id": "follow",
           "h2": "How do I follow my auctions and bids?",
           "paragraphs": [
-            "The Following tab gathers your auctions and your bids: cheaper elsewhere, the cheapest, sold and on its way by mail, outbid. One action per row: cancel with its cost asked first, bid again at the least possible, or buy out. Take back the undercut gathers the auctions worth reposting in one card, each canceled with its own click, the deposit lost said first."
+            "The Following tab gathers your sales and your bids: cheaper elsewhere, the cheapest, sold and on its way by mail, outbid. Each row takes you to the game's window to cancel, bid again or buy out. Take back the undercut gathers the auctions worth reposting in one card, the deposit lost said first."
+          ]
+        },
+        {
+          "id": "salesbook",
+          "h2": "How do I know if an item is worth putting up again?",
+          "paragraphs": [
+            "Wanderer Auction keeps a sales book: each copy you put up for sale is followed on its own until the mailbox, whether it sold, expired or was canceled. On the sale card and when you hover the item, you see the deposits it has already cost you and whether it is better to put it back on the Auction House or sell it to a merchant.",
+            "/wauction sales sums up your sales."
           ]
         },
         {
@@ -185,7 +193,7 @@
         },
         {
           "q": "Does Wanderer Auction buy or sell anything by itself?",
-          "a": "No. Every sale needs your gesture, every purchase, bid and cancel is confirmed first. At a merchant, nothing is bought unless you click +N or turn on buying on arrival, capped per visit."
+          "a": "No. Every sale needs your gesture, and purchases, bids and cancellations are made by you, in the game's window. At a merchant nothing is bought unless you click +N or turn on buying on arrival, capped per visit."
         },
         {
           "q": "What if I type a wrong price by mistake?",
@@ -208,8 +216,8 @@
           "a": "The list belongs to each character. The prices you have seen are shared by all of them."
         },
         {
-          "q": "What if the game refuses a purchase?",
-          "a": "Wanderer tells you once and remembers it. The buy buttons then become Buy in the game's window: the item as a link in the chat and the game's own window to buy it yourself. Nothing fails silently. /wauction buy retry tries again from Wanderer."
+          "q": "Why do I buy in the game's window?",
+          "a": "Because WoW Forever refuses buying, confirming a sale and canceling to an addon, so Wanderer no longer tries them. Its buttons take you straight to the game's Auction House window, with the item as a link in the chat, and nothing fails silently. Putting an item up for sale is still done from Wanderer. /wauction buy retry tries once more from Wanderer."
         }
       ]
     },
@@ -635,6 +643,14 @@
           "h2": "Can my character sheet look better?",
           "paragraphs": [
             "Yes. Wanderer Outfits dresses the character sheet: your character in the middle, your pieces in two columns around it, and beside it your characteristics, your outfits and your titles. Every click works as on the game's sheet, and a link brings the game's own back."
+          ]
+        },
+        {
+          "id": "drawer",
+          "h2": "Where can I see my reputations and currencies?",
+          "paragraphs": [
+            "Open your character sheet: Reputation, Currency, Skills, PvP and Statistics open beside it, in a drawer that slides out from behind it, without leaving it. Tabs on the edge of the sheet switch from one page to another, and the game's keys for Reputation, Currency or PvP open the sheet on the right page. The five pages look the same: the key figures at the top, a search, your pinned rows first, groups that fold, and on every row a bar that announces what comes next, the next rank or reward, the week's cap with its countdown.",
+            "At the bottom, the detail of the chosen row and its actions: show it on the bar, make it inactive, set it at war, show the currency on the backpack. You also see the reputation and amounts of your other characters. What you pinned, folded and looked at last is kept for each character. With a controller, LB and RB turn the pages and B closes the drawer."
           ]
         },
         {

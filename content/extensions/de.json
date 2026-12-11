@@ -106,10 +106,10 @@
     "auction": {
       "meta": {
         "title": "Wanderer Auction: ruhiges Auktionshaus-Addon (WoW Forever)",
-        "description": "Wanderer Auction, kostenloses Addon für WoW Forever: verkaufen, kaufen, verfolgen, ein fairer Preis, nie unter dem Händlerpreis, eine Einkaufsliste."
+        "description": "Wanderer Auction, kostenloses Addon für WoW Forever: verkaufen und verfolgen in einem Fenster, ein fairer Preis, nie unter dem Händlerpreis, eine Einkaufsliste."
       },
       "h1": "Das Auktionshaus in einem ruhigen Fenster, nie unter dem Händlerpreis",
-      "lead": "Wanderer Auction ist eine kostenlose Erweiterung von Wanderer für World of Warcraft Forever. Es holt das Auktionshaus des Spiels in ein einziges Wanderer-Fenster, um zu verkaufen, zu kaufen, deine Auktionen zu verfolgen und die Preise der letzten Tage zu lesen, und fügt eine Einkaufsliste hinzu, die du überall öffnen kannst. Eine Regel vor allem: Du verkaufst nie für weniger, als dir ein Händler geben würde.",
+      "lead": "Wanderer Auction ist eine kostenlose Erweiterung von Wanderer für World of Warcraft Forever. Es holt das Auktionshaus des Spiels in ein einziges Wanderer-Fenster, um zu verkaufen, zu suchen, deine Verkäufe zu verfolgen und die Preise der letzten Tage zu lesen, und führt dich mit einem Klick zum Fenster des Spiels, wo du kaufst. Dazu kommt eine Einkaufsliste, die du überall öffnen kannst. Eine Regel vor allem: Du verkaufst nie für weniger, als dir ein Händler geben würde.",
       "sections": [
         {
           "id": "sell",
@@ -132,8 +132,8 @@
           "id": "buy",
           "h2": "Wie suche und kaufe ich?",
           "paragraphs": [
-            "Suche nach Name in den Kategorien des Spiels, mit Seltenheit, Stufen, nur benutzbaren Gegenständen und deinen Favoriten; deine letzten Suchen warten unter dem Suchfeld. Ein Preis erscheint in Grün, wenn er deutlich unter seinem üblichen Preis liegt, in Rot, wenn deutlich darüber. Waren kaufst du nach Menge, die Gesamtkosten werden zuerst genannt, Gegenstände per Sofortkauf oder Gebot, und jeder Kauf und jedes Gebot wird bestätigt.",
-            "Wanderer bereitet den Kauf vor und bittet dich, ihn zu bestätigen. Lehnt das Spiel einen Kauf durch ein Addon ab, wirst du einmal informiert, die Ablehnung wird gemerkt, und die Kaufknöpfe werden zu „Im Fenster des Spiels kaufen“: Der Gegenstand wird als Link in den Chat gelegt, und das Fenster des Spiels öffnet sich darauf, damit du ihn selbst kaufst. Nichts scheitert stillschweigend. /wauction buy sagt, wie gekauft wird, und /wauction buy retry versucht es erneut."
+            "Suche nach Name in den Kategorien des Spiels, mit Seltenheit, Stufen, nur benutzbaren Gegenständen und deinen Favoriten; deine letzten Suchen warten unter dem Suchfeld. Ein Preis erscheint in Grün, wenn er deutlich unter seinem üblichen Preis liegt, in Rot, wenn deutlich darüber.",
+            "Kaufen, einen Verkauf bestätigen und abbrechen geht im Auktionshaus-Fenster des Spiels, denn WoW Forever lässt das einem Addon nicht zu. Die Knöpfe von Wanderer führen dich direkt dorthin, mit dem Gegenstand als Link im Chat, und nichts scheitert stillschweigend. Einstellen kannst du weiterhin von Wanderer aus. /wauction buy sagt, wo es steht, und /wauction buy retry versucht es einmal erneut von Wanderer aus."
           ]
         },
         {
@@ -158,7 +158,15 @@
           "id": "follow",
           "h2": "Wie verfolge ich meine Auktionen und Gebote?",
           "paragraphs": [
-            "Der Reiter Laufend vereint deine Auktionen und deine Gebote: anderswo günstiger, das günstigste, verkauft und per Post unterwegs, überboten. Eine Aktion pro Zeile: abbrechen, die Kosten zuerst erfragt, mit dem kleinstmöglichen Betrag erneut bieten oder sofort kaufen. „Unterbotene zurücknehmen“ sammelt die Auktionen, die ein neues Einstellen lohnen, in einer Karte, jede mit einem eigenen Klick abgebrochen, die verlorene Anzahlung zuerst genannt."
+            "Der Reiter Laufend vereint deine Verkäufe und deine Gebote: anderswo günstiger, das günstigste, verkauft und per Post unterwegs, überboten. Jede Zeile führt dich zum Fenster des Spiels, um abzubrechen, erneut zu bieten oder sofort zu kaufen. „Unterbotene zurücknehmen“ sammelt die Auktionen, die ein neues Einstellen lohnen, in einer Karte, die verlorene Anzahlung zuerst genannt."
+          ]
+        },
+        {
+          "id": "salesbook",
+          "h2": "Woher weiß ich, ob sich ein erneutes Einstellen lohnt?",
+          "paragraphs": [
+            "Wanderer Auction führt ein Verkaufsbuch: Jedes eingestellte Exemplar wird einzeln bis zum Briefkasten verfolgt, ob verkauft, abgelaufen oder abgebrochen. Auf der Verkaufskarte und beim Darüberfahren mit der Maus siehst du, wie viel Anzahlung es dich schon gekostet hat und ob es besser ist, es wieder ins Auktionshaus zu stellen oder an einen Händler zu verkaufen.",
+            "/wauction sales zieht die Bilanz deiner Verkäufe."
           ]
         },
         {
@@ -185,7 +193,7 @@
         },
         {
           "q": "Kauft oder verkauft Wanderer Auction etwas von selbst?",
-          "a": "Nein. Jeder Verkauf braucht deine Geste, jeder Kauf, jedes Gebot und jeder Abbruch wird vorher bestätigt. Beim Händler wird nichts gekauft, außer du klickst auf +N oder schaltest den Kauf beim Eintreffen ein, mit einer Grenze pro Besuch."
+          "a": "Nein. Jeder Verkauf braucht deine Geste, und Käufe, Gebote und Abbrüche machst du selbst im Fenster des Spiels. Beim Händler wird nichts gekauft, außer du klickst auf +N oder schaltest den Kauf beim Eintreffen ein, mit einer Grenze pro Besuch."
         },
         {
           "q": "Was, wenn ich aus Versehen einen falschen Preis eingebe?",
@@ -208,8 +216,8 @@
           "a": "Die Liste gehört jedem Charakter selbst. Die Preise, die du gesehen hast, teilen sich alle."
         },
         {
-          "q": "Was, wenn das Spiel einen Kauf ablehnt?",
-          "a": "Wanderer sagt es dir einmal und merkt es sich. Die Kaufknöpfe werden dann zu „Im Fenster des Spiels kaufen“: der Gegenstand als Link im Chat und das Fenster des Spiels, um ihn selbst zu kaufen. Nichts scheitert stillschweigend. /wauction buy retry versucht es erneut von Wanderer aus."
+          "q": "Warum kaufe ich im Fenster des Spiels?",
+          "a": "Weil WoW Forever Kauf, Bestätigung eines Verkaufs und Abbruch einem Addon verweigert, versucht Wanderer sie nicht mehr. Seine Knöpfe führen dich direkt zum Auktionshaus-Fenster des Spiels, mit dem Gegenstand als Link im Chat, und nichts scheitert stillschweigend. Einstellen kannst du weiterhin von Wanderer aus. /wauction buy retry versucht es einmal erneut von Wanderer aus."
         }
       ]
     },
@@ -635,6 +643,14 @@
           "h2": "Kann mein Charakterfenster schöner aussehen?",
           "paragraphs": [
             "Ja. Wanderer Outfits gestaltet das Charakterfenster: dein Charakter in der Mitte, deine Teile in zwei Spalten darum, daneben deine Werte, deine Outfits und deine Titel. Jeder Klick wirkt wie im Fenster des Spiels, und ein Link holt das Fenster des Spiels zurück."
+          ]
+        },
+        {
+          "id": "drawer",
+          "h2": "Wo sehe ich meinen Ruf und meine Währungen?",
+          "paragraphs": [
+            "Öffne dein Charakterfenster: Ruf, Währungen, Fertigkeiten, PvP und Statistiken öffnen sich daneben, in einer Schublade, die hinter ihm hervorfährt, ohne dass du es verlässt. Reiter am Rand des Fensters wechseln von Seite zu Seite, und die Tasten des Spiels für Ruf, Währungen oder PvP öffnen das Fenster direkt auf der richtigen Seite. Alle fünf Seiten sehen gleich aus: die wichtigsten Zahlen oben, eine Suche, deine angehefteten Zeilen zuerst, einklappbare Gruppen und auf jeder Zeile ein Balken, der das Nächste ankündigt, den nächsten Rang oder die nächste Belohnung, die Wochengrenze mit ihrem Countdown.",
+            "Unten stehen die Details der gewählten Zeile und ihre Aktionen: auf der Leiste zeigen, inaktiv setzen, auf Krieg setzen, die Währung am Rucksack anzeigen. Du siehst dort auch Ruf und Beträge deiner anderen Charaktere. Was du angeheftet, eingeklappt und zuletzt angesehen hast, wird für jeden Charakter gemerkt. Mit dem Controller blättern LB und RB durch die Seiten, B schließt die Schublade."
           ]
         },
         {

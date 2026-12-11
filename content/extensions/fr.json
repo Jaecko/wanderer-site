@@ -106,10 +106,10 @@
     "auction": {
       "meta": {
         "title": "Wanderer Auction : l'hôtel des ventes serein (WoW Forever)",
-        "description": "Wanderer Auction, addon gratuit pour WoW Forever : vendre, acheter et suivre dans une fenêtre, un prix juste, jamais sous un marchand, une liste d'achats."
+        "description": "Wanderer Auction, addon gratuit pour WoW Forever : vendre et suivre dans une fenêtre, un prix juste, jamais sous un marchand, une liste d'achats."
       },
       "h1": "L'hôtel des ventes dans une fenêtre sobre, jamais sous un marchand",
-      "lead": "Wanderer Auction est une extension gratuite de Wanderer pour World of Warcraft Forever. Elle met l'hôtel des ventes du jeu dans une seule fenêtre Wanderer, pour vendre, acheter, suivre vos ventes et lire les prix des derniers jours, et ajoute une liste d'achats que vous ouvrez partout. Une règle avant tout : vous ne vendez jamais moins cher que ce qu'un marchand vous donnerait.",
+      "lead": "Wanderer Auction est une extension gratuite de Wanderer pour World of Warcraft Forever. Elle met l'hôtel des ventes du jeu dans une seule fenêtre Wanderer, pour vendre, chercher, suivre vos ventes et lire les prix des derniers jours, et vous mène d'un clic à la fenêtre du jeu pour acheter. Elle ajoute une liste d'achats que vous ouvrez partout. Une règle avant tout : vous ne vendez jamais moins cher que ce qu'un marchand vous donnerait.",
       "sections": [
         {
           "id": "sell",
@@ -132,8 +132,8 @@
           "id": "buy",
           "h2": "Comment chercher et acheter ?",
           "paragraphs": [
-            "Cherchez par nom dans les catégories du jeu, avec la rareté, les niveaux, les objets utilisables seulement et vos favoris ; vos dernières recherches attendent sous le champ de recherche. Un prix s'affiche en vert quand il est bien sous son prix habituel, en rouge quand il est bien au-dessus. Les marchandises s'achètent à la quantité, leur coût total annoncé d'abord, les objets au rachat ou à l'enchère, et chaque achat et chaque enchère est confirmé.",
-            "Wanderer prépare l'achat et vous demande de le confirmer. Si le jeu refuse un achat fait par un addon, vous en êtes prévenu une fois, le refus est gardé, et les boutons d'achat deviennent « Acheter dans la fenêtre du jeu » : l'objet est donné en lien dans le chat et la fenêtre du jeu s'ouvre dessus, pour l'acheter vous-même. Rien n'échoue en silence. /wauction buy dit comment les achats se font, et /wauction buy retry réessaie."
+            "Cherchez par nom dans les catégories du jeu, avec la rareté, les niveaux, les objets utilisables seulement et vos favoris ; vos dernières recherches attendent sous le champ de recherche. Un prix s'affiche en vert quand il est bien sous son prix habituel, en rouge quand il est bien au-dessus.",
+            "L'achat, la confirmation d'une vente et l'annulation se font dans la fenêtre de l'Hôtel des ventes du jeu, car WoW Forever les refuse à un addon. Les boutons de Wanderer vous y mènent directement, avec l'objet en lien dans le chat, et rien n'échoue en silence. La mise en vente se fait toujours depuis Wanderer. /wauction buy dit où vous en êtes, et /wauction buy retry retente une fois depuis Wanderer."
           ]
         },
         {
@@ -158,7 +158,15 @@
           "id": "follow",
           "h2": "Comment suivre ses ventes et ses enchères ?",
           "paragraphs": [
-            "L'onglet Suivi réunit vos ventes et vos enchères : moins cher ailleurs, le moins cher, vendu et en route par courrier, surenchéri. Une action par ligne : annuler, son coût demandé d'abord, enchérir de nouveau au plus juste, ou racheter. « Reprendre les dépassées » réunit dans une carte les ventes qui valent d'être remises en vente, chacune annulée d'un clic, le dépôt perdu annoncé d'abord."
+            "L'onglet Suivi réunit vos ventes et vos enchères : moins cher ailleurs, le moins cher, vendu et en route par courrier, surenchéri. Chaque ligne vous mène à la fenêtre du jeu pour annuler, enchérir de nouveau ou racheter. « Reprendre les dépassées » réunit dans une carte les ventes qui valent d'être remises en vente, le dépôt perdu annoncé d'abord."
+          ]
+        },
+        {
+          "id": "salesbook",
+          "h2": "Comment savoir s'il vaut mieux remettre un objet en vente ?",
+          "paragraphs": [
+            "Wanderer Auction tient un carnet de ventes : chaque exemplaire mis en vente est suivi à part jusqu'à la boîte aux lettres, qu'il soit vendu, expiré ou annulé. Sur la carte de vente et au survol de l'objet, vous voyez les dépôts qu'il vous a déjà coûtés et s'il vaut mieux le remettre à l'Hôtel des ventes ou le vendre à un marchand.",
+            "/wauction sales fait le bilan de vos ventes."
           ]
         },
         {
@@ -185,7 +193,7 @@
         },
         {
           "q": "Wanderer Auction achète-t-il ou vend-il quelque chose tout seul ?",
-          "a": "Non. Chaque vente demande votre geste, chaque achat, enchère et annulation est confirmé d'abord. Chez un marchand, rien n'est acheté sauf si vous cliquez sur +N ou activez l'achat à l'arrivée, plafonné par visite."
+          "a": "Non. Chaque vente demande votre geste, et les achats, enchères et annulations se font par vous, dans la fenêtre du jeu. Chez un marchand, rien n'est acheté sauf si vous cliquez sur +N ou activez l'achat à l'arrivée, plafonné par visite."
         },
         {
           "q": "Et si je tape un mauvais prix par erreur ?",
@@ -208,8 +216,8 @@
           "a": "La liste est propre à chaque personnage. Les prix que vous avez vus sont partagés par tous."
         },
         {
-          "q": "Et si le jeu refuse un achat ?",
-          "a": "Wanderer vous le dit une fois et s'en souvient. Les boutons d'achat deviennent alors « Acheter dans la fenêtre du jeu » : l'objet en lien dans le chat et la fenêtre du jeu pour l'acheter vous-même. Rien n'échoue en silence. /wauction buy retry réessaie depuis Wanderer."
+          "q": "Pourquoi achète-t-on dans la fenêtre du jeu ?",
+          "a": "Parce que WoW Forever refuse l'achat, la confirmation d'une vente et l'annulation à un addon : Wanderer ne les tente donc plus. Ses boutons vous mènent directement à la fenêtre de l'Hôtel des ventes du jeu, avec l'objet en lien dans le chat, et rien n'échoue en silence. La mise en vente se fait toujours depuis Wanderer. /wauction buy retry retente une fois depuis Wanderer."
         }
       ]
     },
@@ -635,6 +643,14 @@
           "h2": "Ma fiche de personnage peut-elle être plus belle ?",
           "paragraphs": [
             "Oui. Wanderer Outfits habille la fiche de personnage : votre personnage au centre, vos pièces sur deux colonnes autour, et à côté vos caractéristiques, vos tenues et vos titres. Chaque clic fonctionne comme sur la fiche du jeu, et un lien rend celle du jeu."
+          ]
+        },
+        {
+          "id": "drawer",
+          "h2": "Où voir ses réputations et ses monnaies ?",
+          "paragraphs": [
+            "Ouvrez votre fiche de personnage : Réputation, Monnaies, Compétences, JcJ et Statistiques s'ouvrent à côté, dans un tiroir qui sort de derrière elle, sans la quitter. Des onglets sur le bord de la fiche passent d'une page à l'autre, et les touches du jeu pour Réputation, Monnaies ou JcJ ouvrent la fiche sur la bonne page. Les cinq pages se présentent de la même façon : les chiffres clés en haut, une recherche, vos lignes épinglées d'abord, des groupes qui se replient, et sur chaque ligne une barre qui annonce la suite, le prochain rang ou la prochaine récompense, le plafond de la semaine avec son compte à rebours.",
+            "En bas, le détail de la ligne choisie et ses actions : la montrer sur la barre, la rendre inactive, la mettre en guerre, afficher la monnaie sur le sac à dos. Vous y voyez aussi la réputation et les montants de vos autres personnages. Ce que vous avez épinglé, replié et consulté en dernier est gardé pour chaque personnage. À la manette, LB et RB tournent les pages et B referme le tiroir."
           ]
         },
         {

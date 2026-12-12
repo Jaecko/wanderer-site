@@ -166,7 +166,7 @@
           "h2": "¿Cómo saber si merece la pena volver a poner un objeto a la venta?",
           "paragraphs": [
             "Wanderer Auction lleva un cuaderno de ventas: cada ejemplar puesto a la venta se sigue por separado hasta el buzón, ya se haya vendido, caducado o cancelado. En la tarjeta de venta y al pasar el ratón por el objeto ves los depósitos que ya te ha costado y si conviene más volver a ponerlo en la casa de subastas o venderlo a un mercader.",
-            "/wauction sales hace el balance de tus ventas."
+            "Un botón de balance de ventas, en la pestaña que sigue tus ventas y en los ajustes, escribe en el chat lo vendido, lo devuelto y los depósitos perdidos, como /wauction sales."
           ]
         },
         {
@@ -469,7 +469,8 @@
           "h2": "¿Puede el mapa del continente mostrar todas las zonas de una pieza?",
           "paragraphs": [
             "Sí. En el mapa de un continente, el terreno de cada zona se dibuja donde está, tan nítido como en su propio mapa: un solo mundo sin cortes. Las tierras que aún no has explorado aparecen suavizadas y sin color, y la barra del mapa dice cuántas áreas de la zona has explorado.",
-            "Junto al nombre de la zona, sus niveles en los colores de su dificultad para ti y, cuando pescas, la habilidad que exigen sus aguas: dos cosas que WoW Forever no muestra. Si quieres, las posadas, buzones, bancos, casas de subastas e instructores que has visitado reciben una pequeña marca."
+            "Junto al nombre de la zona, sus niveles en los colores de su dificultad para ti y, cuando pescas, la habilidad que exigen sus aguas: dos cosas que WoW Forever no muestra. Si quieres, las posadas, buzones, bancos, casas de subastas e instructores que has visitado reciben una pequeña marca.",
+            "Con Wanderer Professions, el mapa también indica la habilidad que piden las plantas y los filones de la zona para tus oficios de recolección: en rojo cuando aún no hay nada para ti, en amarillo cuando solo una parte, en verde cuando todo. Al pasar el ratón ves cada planta y cada filón con su habilidad."
           ]
         },
         {
@@ -765,7 +766,8 @@
           "paragraphs": [
             "Sí, con Wanderer Maps. Professions sabe dónde crecen las hierbas y dónde corren las vetas, unos 20.000 lugares del mundo clásico, solo para los oficios que tienes y el rango que tienes, y Maps los muestra en tu atlas y tu minimapa. Una opción muestra también los que están un poco por encima de tu habilidad, en gris. También conoce lo que da cada hierba o veta, así que Maps reconoce lo que acabas de recolectar y nombra un lugar que aprendió. Las hierbas y las vetas llevan el nombre en el idioma de tu juego.",
             "Un recordatorio discreto, activado por defecto, te avisa cuando el Buscar hierbas o Buscar minerales que tenías puesto se ha ido tras una muerte, un viaje o un inicio de sesión. Nunca aparece en combate ni en una instancia, y un clic vuelve a activar el rastreo.",
-            "Si tienes ambos oficios, una alternancia opcional, desactivada por defecto, cambia entre hierbas y vetas cada 8, 12, 20 o 30 segundos. Espera en combate, al lanzar un hechizo, con el botín abierto, en ciudad, parado, en vuelo, en sigilo o apuntando. Deja en paz durante un minuto un rastreo que elegiste tú, y Mayús la pausa."
+            "Si tienes ambos oficios, una alternancia opcional, desactivada por defecto, cambia entre hierbas y vetas cada 8, 12, 20 o 30 segundos. Espera en combate, al lanzar un hechizo, con el botín abierto, en ciudad, parado, en vuelo, en sigilo o apuntando. Deja en paz durante un minuto un rastreo que elegiste tú, y Mayús la pausa.",
+            "En el mapa de una zona, Maps muestra junto a su nombre las habilidades de herboristería y minería que pide la zona, con el color de lo que la tuya permite."
           ]
         },
         {
@@ -958,6 +960,73 @@
         {
           "q": "¿De dónde vienen sus datos?",
           "a": "Las criaturas, su fuerza, sus hechizos y sus lugares vienen de la base de datos clásica de CMaNGOS y de pfQuest, citados en el addon. Wanderer Bestiary es software libre bajo la GPL 3.0."
+        }
+      ]
+    },
+    "adventures": {
+      "meta": {
+        "title": "Wanderer Adventures: buscar grupo y cuaderno",
+        "description": "Wanderer Adventures, addon gratuito para WoW Forever: encuentra grupo de mazmorra y mira cuánto da por hora cada salida o ronda de farmeo."
+      },
+      "h1": "Encuentra grupo y sabe cuánto dan tus salidas",
+      "lead": "Wanderer Adventures es una extensión gratuita de Wanderer para World of Warcraft Forever. Da al buscador de grupos del juego una ventana propia, mazmorras primero, y lleva un cuaderno de salidas para saber qué mazmorra o ronda de farmeo merece tu tarde. No publica, no susurra ni busca por su cuenta: cada acción empieza con tu clic.",
+      "sections": [
+        {
+          "id": "find",
+          "h2": "¿Cómo encuentro grupo de mazmorra en WoW Forever?",
+          "paragraphs": [
+            "Abre Adventures con /wadventures, el menú de Wanderer, tu tecla del buscador de grupos (una opción) o un botón en la ventana de grupos del juego. Los lugares de tu nivel van primero, en imágenes grandes, cada uno con su número de grupos y cuántos tienen una plaza libre para tu rol. Las bandas, y las misiones y zonas, tienen su página.",
+            "En el lugar elegido, cada grupo aparece en una tarjeta: sus miembros por clase y rol, la corona del líder, las plazas libres con la tuya rodeada de oro, su idioma, su comentario y los jefes ya derrotados. Un campo de búsqueda encuentra un lugar."
+          ]
+        },
+        {
+          "id": "join",
+          "h2": "¿Cómo me uno a un grupo o invito a un jugador?",
+          "paragraphs": [
+            "Unirse abre un susurro al líder, preparado con tu rol y tu nivel, y lo envías con Intro. Los jugadores que buscan solos aparecen bajo los grupos, con Invitar para sumarlos al tuyo.",
+            "Solo se busca cuando haces clic en Actualizar, nunca en combate, y se indica la antigüedad de los resultados. Para publicar tu anuncio, un botón abre la ventana de grupos del juego, que sigue como está."
+          ]
+        },
+        {
+          "id": "languages",
+          "h2": "¿Puedo buscar grupos solo en mis idiomas?",
+          "paragraphs": [
+            "Sí. Busca en los idiomas del juego, en todos o en tu selección. Es la misma elección que el botón de Wanderer en la ventana de grupos del juego, guardada para cada personaje, igual que tu rol."
+          ]
+        },
+        {
+          "id": "book",
+          "h2": "¿Cuánto oro por hora da una mazmorra?",
+          "paragraphs": [
+            "El cuaderno anota solo cada salida a una mazmorra: tiempo, monedas, botín, oro de misión, recolección y reparaciones. Una ronda de farmeo fuera de mazmorra, para desuello, plantas o pesca, la empiezas y la terminas tú.",
+            "Los lugares se ordenan por lo que dan por hora, con dos cifras: seguro, a precios de mercader, y probable, a precios de la casa de subastas con Wanderer Auction. Un botín excepcional queda fuera de la media, y se dice."
+          ]
+        },
+        {
+          "id": "during",
+          "h2": "¿Qué veo durante una salida?",
+          "paragraphs": [
+            "Una línea pequeña bajo el seguimiento de misiones muestra el tiempo, lo ganado hasta ahora, tu media en ese lugar y las mazmorras de la hora. Al terminar, una tarjeta compara la salida con tu media.",
+            "Puedes quitar una salida, ocultar la línea o la tarjeta, o desactivar el cuaderno. No se envía nada al chat."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Wanderer Adventures sustituye al buscador de grupos del juego?",
+          "a": "No. Muestra los mismos grupos en su propia ventana. La del juego sigue como está, a un clic, y es la que publica tu anuncio."
+        },
+        {
+          "q": "¿Envía mensajes o invitaciones por su cuenta?",
+          "a": "No. El susurro solo se prepara, lo envías tú, y una invitación solo sale cuando haces clic en Invitar."
+        },
+        {
+          "q": "¿De dónde salen los precios de subasta?",
+          "a": "De Wanderer Auction, si lo tienes: el precio visto en la casa de subastas menos su comisión. Sin él, el cuaderno cuenta precios de mercader."
+        },
+        {
+          "q": "¿Se puede jugar con mando?",
+          "a": "Sí, como en todas las ventanas de Wanderer. Habla los diez idiomas del juego."
         }
       ]
     }

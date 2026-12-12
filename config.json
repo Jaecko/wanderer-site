@@ -26,7 +26,9 @@
     "professionsCurseforge": "https://www.curseforge.com/wow/addons/wanderer-professions",
     "professionsGithub": "https://github.com/Jaecko/wanderer-professions",
     "bestiaryCurseforge": "https://www.curseforge.com/wow/addons/wanderer-bestiary",
-    "bestiaryGithub": "https://github.com/Jaecko/wanderer-bestiary"
+    "bestiaryGithub": "https://github.com/Jaecko/wanderer-bestiary",
+    "adventuresCurseforge": "https://www.curseforge.com/wow/addons/wanderer-adventures",
+    "adventuresGithub": "https://github.com/Jaecko/wanderer-adventures"
   },
   "video": {
     "id": "iptaXzImWI4",

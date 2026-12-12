@@ -54,7 +54,7 @@ La racine `/` envoie vers `/en/` (version de référence, aussi `x-default`).
 
 ## Extensions (refonte du 2026-11-08)
 
-- Les 10 extensions ont leur page dans chaque langue : `/<langue>/<clé>/` (bags, auction, mail, quests, maps, training, outfits, professions, chat, bestiary ; liste `EXTENSIONS` dans `build.js`, à reporter dans les listes de `check.js` et `check-audit.js`).
+- Les 11 extensions ont leur page dans chaque langue : `/<langue>/<clé>/` (bags, auction, mail, quests, maps, training, outfits, professions, chat, bestiary, adventures ; liste `EXTENSIONS` dans `build.js`, à reporter dans les listes de `check.js` et `check-audit.js`).
 - L'accueil montre la famille en grille de cartes (`t.<clé>` : alt, tagline, summary), puis Wanderer lui-même (`core` puis `sections`).
 - Une extension pas encore sur CurseForge : sa clé dans `config.comingSoon`. Sa page existe, avec « Bientôt sur CurseForge » au lieu des boutons. À sa publication, retirer la clé de `comingSoon`, puis build.
 - `config.unreleased` retire une extension du site entièrement.

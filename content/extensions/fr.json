@@ -166,7 +166,7 @@
           "h2": "Comment savoir s'il vaut mieux remettre un objet en vente ?",
           "paragraphs": [
             "Wanderer Auction tient un carnet de ventes : chaque exemplaire mis en vente est suivi à part jusqu'à la boîte aux lettres, qu'il soit vendu, expiré ou annulé. Sur la carte de vente et au survol de l'objet, vous voyez les dépôts qu'il vous a déjà coûtés et s'il vaut mieux le remettre à l'Hôtel des ventes ou le vendre à un marchand.",
-            "/wauction sales fait le bilan de vos ventes."
+            "Un bouton Bilan des ventes, dans l'onglet qui suit vos ventes et dans les réglages, écrit dans la discussion ce qui s'est vendu, ce qui est revenu et les dépôts perdus, comme /wauction sales."
           ]
         },
         {
@@ -469,7 +469,8 @@
           "h2": "La carte d'un continent peut-elle montrer toutes les zones d'un seul tenant ?",
           "paragraphs": [
             "Oui. Sur la carte d'un continent, les terres de chaque zone sont dessinées là où elles se trouvent, aussi nettes que sur leur propre carte : un seul monde, d'un seul tenant. Les terres que vous n'avez pas encore explorées apparaissent adoucies et sans couleurs, et la barre de la carte dit combien de lieux de la zone vous avez explorés.",
-            "À côté du nom de la zone, ses niveaux aux couleurs de leur difficulté pour vous et, quand vous pêchez, la compétence que ses eaux demandent : deux choses que WoW Forever n'affiche pas. Si vous le souhaitez, les auberges, boîtes aux lettres, banques, hôtels des ventes et maîtres que vous avez visités reçoivent une petite marque."
+            "À côté du nom de la zone, ses niveaux aux couleurs de leur difficulté pour vous et, quand vous pêchez, la compétence que ses eaux demandent : deux choses que WoW Forever n'affiche pas. Si vous le souhaitez, les auberges, boîtes aux lettres, banques, hôtels des ventes et maîtres que vous avez visités reçoivent une petite marque.",
+            "Avec Wanderer Professions, la carte donne aussi la compétence que demandent les plantes et les filons de la zone, pour vos métiers de récolte : rouge quand rien n'est encore à votre portée, jaune quand une partie l'est, vert quand tout l'est. Au survol, chaque plante et chaque filon avec sa compétence."
           ]
         },
         {
@@ -765,7 +766,8 @@
           "paragraphs": [
             "Oui, avec Wanderer Maps. Professions sait où poussent les herbes et où courent les filons, environ 20 000 lieux du monde classique, seulement pour les métiers que vous avez et le rang que vous avez, et Maps les montre sur votre atlas et votre minicarte. Une option montre aussi ceux un peu au-dessus de votre niveau, grisés. Il connaît aussi ce que donne chaque herbe ou filon, si bien que Maps reconnaît ce que vous venez de récolter et nomme un lieu qu'il a appris. Herbes et filons portent le nom dans la langue de votre jeu.",
             "Un rappel discret, activé par défaut, vous prévient quand le Pistage des herbes ou des minerais que vous aviez est tombé après une mort, un voyage ou une connexion. Il n'apparaît jamais en combat ni en instance, et un clic remet le pistage.",
-            "Si vous avez les deux métiers, une alternance facultative, désactivée par défaut, passe des herbes aux filons toutes les 8, 12, 20 ou 30 secondes. Elle attend en combat, pendant une incantation, butin ouvert, en ville, à l'arrêt, en vol, furtif ou en visant. Elle laisse tranquille pendant une minute un pistage que vous avez choisi vous-même, et Maj la met en pause."
+            "Si vous avez les deux métiers, une alternance facultative, désactivée par défaut, passe des herbes aux filons toutes les 8, 12, 20 ou 30 secondes. Elle attend en combat, pendant une incantation, butin ouvert, en ville, à l'arrêt, en vol, furtif ou en visant. Elle laisse tranquille pendant une minute un pistage que vous avez choisi vous-même, et Maj la met en pause.",
+            "Sur la carte d'une zone, Maps affiche à côté de son nom les compétences d'herboristerie et de minage que la zone demande, à la couleur de ce que la vôtre permet."
           ]
         },
         {
@@ -958,6 +960,73 @@
         {
           "q": "D'où viennent ses données ?",
           "a": "Les créatures, leur force, leurs sorts et leurs lieux viennent de la base classique de CMaNGOS et de pfQuest, crédités dans l'addon. Wanderer Bestiary est un logiciel libre sous GPL 3.0."
+        }
+      ]
+    },
+    "adventures": {
+      "meta": {
+        "title": "Wanderer Adventures : groupes et carnet de sorties",
+        "description": "Wanderer Adventures, addon gratuit pour WoW Forever : trouver un groupe de donjon et voir ce que rapporte à l'heure chaque sortie."
+      },
+      "h1": "Trouver un groupe, et savoir ce que rapportent vos sorties",
+      "lead": "Wanderer Adventures est une extension gratuite de Wanderer pour World of Warcraft Forever. Elle donne à la recherche de groupe du jeu sa propre fenêtre, les donjons d'abord, et tient un carnet de sorties pour savoir quel donjon ou quelle tournée vaut votre soirée. Elle ne publie rien, ne chuchote rien et ne cherche rien d'elle-même : chaque action part de votre clic.",
+      "sections": [
+        {
+          "id": "find",
+          "h2": "Comment trouver un groupe de donjon sur WoW Forever ?",
+          "paragraphs": [
+            "Ouvrez Adventures avec /wadventures, le menu de Wanderer, votre touche de recherche de groupe (une option) ou un bouton dans la fenêtre de groupe du jeu. Les lieux de votre niveau viennent en premier, en grandes images, chacun avec son nombre de groupes et combien ont une place libre pour votre rôle. Les raids, puis les quêtes et zones, ont leur page.",
+            "Pour le lieu choisi, chaque groupe tient sur une carte : ses membres par classe et rôle, la couronne du chef, les places libres avec la vôtre cerclée d'or, sa langue, son commentaire et les boss déjà vaincus. Un champ de recherche retrouve un lieu."
+          ]
+        },
+        {
+          "id": "join",
+          "h2": "Comment rejoindre un groupe ou inviter un joueur ?",
+          "paragraphs": [
+            "Rejoindre ouvre un message privé au chef, prêt avec votre rôle et votre niveau, et vous l'envoyez avec Entrée. Les joueurs qui cherchent seuls sont sous les groupes, avec Inviter pour les prendre dans le vôtre.",
+            "Une recherche n'a lieu que lorsque vous cliquez sur Actualiser, jamais en combat, et l'âge des résultats est affiché. Pour publier votre propre annonce, un bouton ouvre la fenêtre de groupe du jeu, qui reste telle qu'elle est."
+          ]
+        },
+        {
+          "id": "languages",
+          "h2": "Peut-on chercher des groupes dans ses langues seulement ?",
+          "paragraphs": [
+            "Oui. Cherchez dans les langues du jeu, dans toutes, ou dans votre sélection. C'est le même choix que le bouton de Wanderer dans la fenêtre de groupe du jeu, gardé pour chaque personnage, comme votre rôle."
+          ]
+        },
+        {
+          "id": "book",
+          "h2": "Combien d'or à l'heure rapporte un donjon ?",
+          "paragraphs": [
+            "Le carnet note de lui-même chaque sortie en donjon : temps, pièces, butin, or de quête, récolte et réparations. Une tournée, pour le dépeçage, les plantes ou la pêche hors donjon, est une sortie que vous démarrez et terminez vous-même.",
+            "Les lieux sont classés par ce qu'ils rapportent à l'heure, en deux chiffres : sûr, aux prix des marchands, et probable, aux prix de l'hôtel des ventes avec Wanderer Auction. Un butin exceptionnel est laissé hors de la moyenne, et c'est dit."
+          ]
+        },
+        {
+          "id": "during",
+          "h2": "Que voit-on pendant une sortie ?",
+          "paragraphs": [
+            "Une petite ligne sous le suivi des quêtes montre le temps, ce que vous avez gagné, votre moyenne dans ce lieu et les donjons de l'heure. À la fin de la sortie, une carte la compare à votre moyenne.",
+            "Vous pouvez retirer une sortie, cacher la ligne ou la carte, ou couper le carnet. Rien n'est envoyé dans la discussion."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Wanderer Adventures remplace-t-il la recherche de groupe du jeu ?",
+          "a": "Non. Il montre les mêmes groupes dans sa propre fenêtre. La fenêtre du jeu reste telle qu'elle est, à un clic, et c'est elle qui publie votre annonce."
+        },
+        {
+          "q": "Envoie-t-il des messages ou des invitations tout seul ?",
+          "a": "Non. Un message privé est seulement préparé, c'est vous qui l'envoyez, et une invitation ne part que lorsque vous cliquez sur Inviter."
+        },
+        {
+          "q": "D'où viennent les prix de l'hôtel des ventes ?",
+          "a": "De Wanderer Auction, si vous l'avez : le prix vu à l'hôtel des ventes, commission déduite. Sans lui, le carnet compte les prix des marchands."
+        },
+        {
+          "q": "Peut-on jouer à la manette ?",
+          "a": "Oui, comme dans toutes les fenêtres de Wanderer. Il parle les dix langues du jeu."
         }
       ]
     }

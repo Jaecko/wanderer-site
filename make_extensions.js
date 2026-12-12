@@ -12,7 +12,7 @@ const LOGOS = 'C:/Users/jacks/.wanderer-tools/media/Logo';
 const OUT = path.join(__dirname, 'assets');
 // [source, name, size]: the extensions' emblems, and the site's logo (transparent) for the header and footer.
 const EMBLEMS = [['Wanderer Bags', 'bags'], ['Wanderer Auction', 'auction'], ['Wanderer Quests', 'quests'],
-	['Wanderer Training', 'training'], ['Wanderer Chat', 'chat'], ['Wanderer mail', 'mail'], ['Wanderer Maps', 'maps'], ['Wanderer Outfits', 'outfits'], ['Wanderer Professions', 'professions']];
+	['Wanderer Training', 'training'], ['Wanderer Chat', 'chat'], ['Wanderer mail', 'mail'], ['Wanderer Maps', 'maps'], ['Wanderer Outfits', 'outfits'], ['Wanderer Professions', 'professions'], ['Wanderer Adventures', 'adventures']];
 const IMAGES = EMBLEMS.map(([file, key]) => [LOGOS + '/' + file + '.png', key + '.webp', 720]).concat([[path.join(OUT, 'logo.png'), 'logo.webp', 224]]);
 
 const ONLY = process.argv[2];

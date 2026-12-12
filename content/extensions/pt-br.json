@@ -166,7 +166,7 @@
           "h2": "Como saber se vale a pena colocar um item à venda de novo?",
           "paragraphs": [
             "O Wanderer Auction mantém um caderno de vendas: cada exemplar colocado à venda é acompanhado separadamente até a caixa de correio, seja vendido, expirado ou cancelado. No cartão de venda e ao passar o mouse sobre o item, você vê os depósitos que ele já custou e se compensa mais colocá-lo de novo na Casa de Leilões ou vendê-lo a um mercador.",
-            "/wauction sales faz o balanço das suas vendas."
+            "Um botão de balanço de vendas, na aba que acompanha suas vendas e nas configurações, escreve no chat o que foi vendido, o que voltou e os depósitos perdidos, como /wauction sales."
           ]
         },
         {
@@ -469,7 +469,8 @@
           "h2": "O mapa do continente pode mostrar todas as zonas numa peça só?",
           "paragraphs": [
             "Sim. No mapa de um continente, a terra de cada zona é desenhada onde fica, tão nítida quanto no mapa dela: um único mundo sem emendas. A terra que você ainda não explorou aparece suavizada e sem cores, e a barra do mapa diz quantas áreas da zona você explorou.",
-            "Ao lado do nome da zona, seus níveis nas cores da dificuldade para você e, quando você pesca, a perícia que as águas exigem: duas coisas que o WoW Forever não mostra. Se quiser, as estalagens, caixas de correio, bancos, casas de leilões e instrutores que você visitou ganham uma pequena marca."
+            "Ao lado do nome da zona, seus níveis nas cores da dificuldade para você e, quando você pesca, a perícia que as águas exigem: duas coisas que o WoW Forever não mostra. Se quiser, as estalagens, caixas de correio, bancos, casas de leilões e instrutores que você visitou ganham uma pequena marca.",
+            "Com o Wanderer Professions, o mapa também informa a perícia que as plantas e os veios da zona exigem das suas profissões de coleta: em vermelho quando ainda não há nada para você, em amarelo quando só uma parte, em verde quando tudo. Ao passar o mouse, cada planta e cada veio com sua perícia."
           ]
         },
         {
@@ -765,7 +766,8 @@
           "paragraphs": [
             "Sim, com o Wanderer Maps. O Professions sabe onde crescem as ervas e correm os veios, cerca de 20.000 lugares do mundo clássico, só para as profissões que você tem e o nível que você tem, e o Maps os mostra no seu atlas e no seu minimapa. Uma opção mostra também os que estão um pouco acima da sua habilidade, em cinza. Ele conhece também o que cada erva ou veio dá, então o Maps reconhece o que você acabou de coletar e dá nome a um lugar que aprendeu. Ervas e veios levam o nome no idioma do seu jogo.",
             "Um lembrete discreto, ligado por padrão, avisa quando o Encontrar ervas ou Encontrar minerais que você tinha ativo acabou após uma morte, uma viagem ou um login. Ele nunca aparece em combate nem em instância, e um clique liga o rastreamento de novo.",
-            "Se você tem as duas profissões, uma alternância opcional, desligada por padrão, troca entre ervas e veios a cada 8, 12, 20 ou 30 segundos. Ela espera em combate, durante uma conjuração, com o saque aberto, na cidade, parado, em voo, furtivo ou mirando. Deixa em paz por um minuto um rastreamento que você mesmo escolheu, e Shift a pausa."
+            "Se você tem as duas profissões, uma alternância opcional, desligada por padrão, troca entre ervas e veios a cada 8, 12, 20 ou 30 segundos. Ela espera em combate, durante uma conjuração, com o saque aberto, na cidade, parado, em voo, furtivo ou mirando. Deixa em paz por um minuto um rastreamento que você mesmo escolheu, e Shift a pausa.",
+            "No mapa de uma zona, o Maps mostra ao lado do nome as perícias de herborismo e mineração que a zona exige, na cor do que a sua permite."
           ]
         },
         {
@@ -958,6 +960,73 @@
         {
           "q": "De onde vêm os dados?",
           "a": "As criaturas, a força, os feitiços e os lugares delas vêm do banco de dados clássico do CMaNGOS e do pfQuest, creditados no addon. O Wanderer Bestiary é software livre sob a GPL 3.0."
+        }
+      ]
+    },
+    "adventures": {
+      "meta": {
+        "title": "Wanderer Adventures: achar grupo e caderno",
+        "description": "Wanderer Adventures, addon grátis para WoW Forever: ache grupo de masmorra e veja quanto rende por hora cada saída ou rota de farm."
+      },
+      "h1": "Ache um grupo e saiba quanto rendem suas saídas",
+      "lead": "Wanderer Adventures é uma extensão gratuita do Wanderer para World of Warcraft Forever. Ela dá ao localizador de grupos do jogo uma janela própria, masmorras primeiro, e mantém um caderno de saídas para você saber qual masmorra ou rota de farm vale a sua noite. Ela nunca publica, sussurra ou busca sozinha: cada ação começa com o seu clique.",
+      "sections": [
+        {
+          "id": "find",
+          "h2": "Como achar grupo de masmorra no WoW Forever?",
+          "paragraphs": [
+            "Abra o Adventures com /wadventures, o menu do Wanderer, sua tecla do localizador de grupos (uma opção) ou um botão na janela de grupos do jogo. Os lugares do seu nível vêm primeiro, em imagens grandes, cada um com o número de grupos e quantos têm vaga para a sua função. Raides, e missões e zonas, têm páginas próprias.",
+            "No lugar escolhido, cada grupo aparece num cartão: os membros por classe e função, a coroa do líder, as vagas livres com a sua circulada em dourado, o idioma, o comentário e os chefes já derrotados. Um campo de busca acha um lugar."
+          ]
+        },
+        {
+          "id": "join",
+          "h2": "Como entrar num grupo ou convidar um jogador?",
+          "paragraphs": [
+            "Entrar abre um sussurro para o líder, pronto com sua função e nível, e você envia com Enter. Os jogadores que procuram sozinhos ficam abaixo dos grupos, com Convidar para trazê-los ao seu.",
+            "A busca só acontece quando você clica em Atualizar, nunca em combate, e a idade dos resultados aparece. Para publicar seu anúncio, um botão abre a janela de grupos do jogo, que continua como é."
+          ]
+        },
+        {
+          "id": "languages",
+          "h2": "Posso buscar grupos só nos meus idiomas?",
+          "paragraphs": [
+            "Sim. Busque nos idiomas do jogo, em todos ou na sua seleção. É a mesma escolha do botão do Wanderer na janela de grupos do jogo, guardada para cada personagem, assim como a sua função."
+          ]
+        },
+        {
+          "id": "book",
+          "h2": "Quanto ouro por hora rende uma masmorra?",
+          "paragraphs": [
+            "O caderno anota sozinho cada saída em masmorra: tempo, moedas, saque, ouro de missão, coleta e reparos. Uma rota de farm fora de masmorra, para esfola, ervas ou pesca, você começa e encerra.",
+            "Os lugares são ordenados pelo que rendem por hora, em dois números: garantido, a preços de mercador, e provável, a preços da casa de leilões com o Wanderer Auction. Um saque excepcional fica fora da média, e isso é dito."
+          ]
+        },
+        {
+          "id": "during",
+          "h2": "O que vejo durante uma saída?",
+          "paragraphs": [
+            "Uma linha pequena abaixo do rastreador de missões mostra o tempo, o que você ganhou até agora, sua média naquele lugar e as masmorras da hora. No fim, um cartão compara a saída com a sua média.",
+            "Você pode remover uma saída, ocultar a linha ou o cartão, ou desligar o caderno. Nada é enviado ao chat."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "O Wanderer Adventures substitui o localizador de grupos do jogo?",
+          "a": "Não. Ele mostra os mesmos grupos em sua própria janela. A janela do jogo continua como é, a um clique, e é ela que publica o seu anúncio."
+        },
+        {
+          "q": "Ele envia mensagens ou convites sozinho?",
+          "a": "Não. O sussurro é só preparado, você envia, e um convite só sai quando você clica em Convidar."
+        },
+        {
+          "q": "De onde vêm os preços de leilão?",
+          "a": "Do Wanderer Auction, se você o tiver: o preço visto na casa de leilões menos a taxa. Sem ele, o caderno conta preços de mercador."
+        },
+        {
+          "q": "Dá para jogar com controle?",
+          "a": "Sim, como em todas as janelas do Wanderer. Ele fala os dez idiomas do jogo."
         }
       ]
     }

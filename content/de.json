@@ -5,7 +5,7 @@
   "nativeName": "Deutsch",
   "meta": {
     "title": "Wanderer: Immersion und Komfort für WoW Forever",
-    "description": "Kostenlose Addons für WoW Forever: Namen über Köpfen verborgen, Schildchen beim Überfahren, Quests als Szenen, klare Einheitenfenster, 10 Erweiterungen."
+    "description": "Kostenlose Addons für WoW Forever: Namen über Köpfen verborgen, Schildchen beim Überfahren, Quests als Szenen, klare Einheitenfenster, 11 Erweiterungen."
   },
   "ui": {
     "skip": "Zum Inhalt",
@@ -144,7 +144,8 @@
       "h2": "Kann Wanderer in der Gruppe helfen, ohne für mich zu spielen?",
       "paragraphs": [
         "Halte eine Taste über einem Feind, und die acht Schlachtzugsmarkierungen öffnen sich um den Mauszeiger, ohne dein Ziel zu wechseln. Segen, die auf dir oder deiner Gruppe auslaufen, werden zum Erneuern gemeldet, und ein Monster, das noch niemand getroffen hat, wird angezeigt.",
-        "Anfragen können auf Wunsch für dich beantwortet werden (Gruppeneinladungen von Freunden, Beschwörungen, Wiederbelebungen), eine Wiederbelebung im Schlachtzug aber nie. Mit gehaltener Umschalttaste wartet jede Anfrage auf deine eigene Antwort. Alles bleibt Information: keine Rotationshilfe, keine Entscheidung im Kampf."
+        "Anfragen können auf Wunsch für dich beantwortet werden (Gruppeneinladungen von Freunden, Beschwörungen, Wiederbelebungen), eine Wiederbelebung im Schlachtzug aber nie. Mit gehaltener Umschalttaste wartet jede Anfrage auf deine eigene Antwort. Alles bleibt Information: keine Rotationshilfe, keine Entscheidung im Kampf.",
+        "In der Gruppensuche des Spiels wählt ein kleiner Knopf unter den Filtern die Sprachen der Suche: die des Spiels, alle oder deine Auswahl, und aktualisiert dann die Liste. Die Wahl wird für jeden Charakter gemerkt, übersetzt wird nichts."
       ],
       "image": {
         "file": "group",
@@ -156,7 +157,8 @@
       "h2": "Kann ich es nach meiner Spielweise einrichten und danach alles ändern?",
       "paragraphs": [
         "Die Begrüßung führt dich Schritt für Schritt, jeder Schritt seitlich benannt, oder behält mit einem Klick die empfohlenen Einstellungen. Eine Begrüßung am Feuer bietet sechs Spielweisen an (der Neuling, der Wanderer, der Erzähler, der erfahrene Abenteurer, der Tiefenforscher, der Handwerker) und stellt nur für diesen Charakter ein, was passt, mit Rückgängig. Jede Einstellung ist voreingestellt, und jede Einstellung lässt sich ändern.",
-        "Ein einziges Einstellungsfenster vereint die ganze Familie, mit einer Suche, einer Seite Was du geändert hast und Profilen pro Charakter und pro Art von Ort. Sechs Stile gestalten das Schildchen und die Tooltips einheitlich. Schaltest du Wanderer aus, bekommst du jede Spieleinstellung zurück, die es geändert hat."
+        "Ein einziges Einstellungsfenster vereint die ganze Familie, mit einer Suche, einer Seite Was du geändert hast und Profilen pro Charakter und pro Art von Ort. Sechs Stile gestalten das Schildchen und die Tooltips einheitlich. Schaltest du Wanderer aus, bekommst du jede Spieleinstellung zurück, die es geändert hat.",
+        "Eine Seite Bild in den Einstellungen versammelt die Grafikeinstellungen des Spiels, auch die versteckten: Sichtweite, Gras, Schatten, Wasser, Wetter, Farben und Schärfe, größter Kameraabstand und HDR, mit vier Voreinstellungen, Niedrig, Mittel, Hoch und Extra. Die Begrüßung bietet dieselbe Wahl in einem Schritt Bild, in dem deine Einstellungen bleiben, solange du keine anderen nimmst. Die Wahl gilt für diesen Charakter, jeder Wert lässt sich auf deinen eigenen zurücksetzen, und im Kampf wird nichts geändert."
       ],
       "image": {
         "file": "options-styles",
@@ -222,7 +224,7 @@
       },
       {
         "q": "Was sind die Erweiterungen von Wanderer?",
-        "a": "Zehn kostenlose Addons, die Wanderer ergänzen: Bags, Auction, Mail, Quests, Maps, Training, Outfits, Professions, Chat und Bestiary. Nimm nur, was du willst: Jedes benötigt Wanderer, das ohne sie allein funktioniert, und jedes hat seine eigene Seite auf wanderer-addon.com."
+        "a": "Elf kostenlose Addons, die Wanderer ergänzen: Bags, Auction, Mail, Quests, Maps, Training, Outfits, Professions, Chat, Bestiary und Adventures. Nimm nur, was du willst: Jedes benötigt Wanderer, das ohne sie allein funktioniert, und jedes hat seine eigene Seite auf wanderer-addon.com."
       },
       {
         "q": "Ist Wanderer kostenlos?",
@@ -274,7 +276,7 @@
   },
   "extensions": {
     "kicker": "Die Familie",
-    "title": "Zehn Begleiter für unterwegs",
+    "title": "Elf Begleiter für unterwegs",
     "intro": "Kostenlose Addons, die den Stil, die Profile und das Einstellungsfenster von Wanderer teilen. Nimm nur, was du willst: Wanderer läuft auch allein, und die CurseForge-App installiert es mit ihnen."
   },
   "bags": {
@@ -326,5 +328,10 @@
     "alt": "Emblem von Wanderer Bestiary: ein aufgeschlagenes Buch mit einem in Gold gezeichneten Wolfskopf",
     "tagline": "Die Kreaturen der Welt",
     "summary": "Jede Kreatur mit 3D-Modell, Stärke und Zaubern, enthüllt, sobald du ihr begegnest, und deine eigene Jagdliste."
+  },
+  "adventures": {
+    "alt": "Logo von Wanderer Adventures: ein Steinportal mit Laterne, ein offenes Buch und Goldmünzen",
+    "tagline": "Gruppen und Läufe",
+    "summary": "Ein Fenster für die Gruppensuche, Dungeons zuerst, und ein Buch, das sagt, was ein Dungeon oder eine Farmrunde pro Stunde bringt."
   }
 }

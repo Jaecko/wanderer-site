@@ -5,7 +5,7 @@
   "nativeName": "Português (Brasil)",
   "meta": {
     "title": "Wanderer: addons de imersão e conforto para WoW Forever",
-    "description": "Addons grátis para WoW Forever: nomes ocultos acima das cabeças, etiqueta ao passar o mouse, missões como cenas, quadros limpos e dez extensões."
+    "description": "Addons grátis para WoW Forever: nomes ocultos acima das cabeças, etiqueta ao passar o mouse, missões como cenas, quadros limpos e onze extensões."
   },
   "ui": {
     "skip": "Ir para o conteúdo",
@@ -144,7 +144,8 @@
       "h2": "O Wanderer pode ajudar em grupo sem jogar por mim?",
       "paragraphs": [
         "Segure uma tecla sobre um inimigo e as oito marcas de raide se abrem em volta do cursor, sem mudar seu alvo. Suas bênçãos que somem em você ou no grupo são lembradas para lançar de novo, e um monstro que ninguém atingiu ainda é apontado.",
-        "Os pedidos podem ser respondidos por você, se quiser: convites de amigos para grupo, invocações, ressurreições, mas nunca uma ressurreição em raide. Segure Shift e cada pedido espera a sua própria resposta. Tudo continua sendo informação: nenhuma ajuda de rotação, nenhuma decisão tomada em combate."
+        "Os pedidos podem ser respondidos por você, se quiser: convites de amigos para grupo, invocações, ressurreições, mas nunca uma ressurreição em raide. Segure Shift e cada pedido espera a sua própria resposta. Tudo continua sendo informação: nenhuma ajuda de rotação, nenhuma decisão tomada em combate.",
+        "No localizador de grupos do jogo, um pequeno botão abaixo dos filtros escolhe os idiomas da busca: os do jogo, todos ou a sua seleção, e atualiza a lista. A escolha fica salva para cada personagem e nada é traduzido."
       ],
       "image": {
         "file": "group",
@@ -156,7 +157,8 @@
       "h2": "Posso ajustar tudo ao meu jeito de jogar e mudar depois?",
       "paragraphs": [
         "A acolhida guia você passo a passo, cada passo nomeado ao lado, ou mantém as configurações aconselhadas em um clique. Uma acolhida junto à fogueira oferece seis jeitos de jogar (o novato, o andarilho, o contador de histórias, o aventureiro experiente, o explorador de masmorras, o artesão) e ajusta o que combina só para este personagem, com desfazer. Cada configuração vem predefinida, e cada configuração pode ser mudada.",
-        "Uma única janela de configurações reúne toda a família, com busca, uma página O que você mudou e perfis por personagem e por tipo de lugar. Seis estilos vestem juntos a etiqueta e as dicas. Desligue o Wanderer e cada configuração do jogo que ele mudou volta para você."
+        "Uma única janela de configurações reúne toda a família, com busca, uma página O que você mudou e perfis por personagem e por tipo de lugar. Seis estilos vestem juntos a etiqueta e as dicas. Desligue o Wanderer e cada configuração do jogo que ele mudou volta para você.",
+        "Uma página Imagem nas configurações reúne as opções gráficas do jogo, inclusive as ocultas: distância de visão, grama, sombras, água, clima, cores e nitidez, zoom máximo da câmera e HDR, com quatro predefinições, Baixo, Médio, Alto e Extra. A tela de boas-vindas oferece a mesma escolha num passo Imagem, em que as suas ficam até você escolher outras. A escolha é deste personagem, cada valor pode voltar ao seu e nada é alterado em combate."
       ],
       "image": {
         "file": "options-styles",
@@ -222,7 +224,7 @@
       },
       {
         "q": "Quais são as extensões do Wanderer?",
-        "a": "Dez addons gratuitos que completam o Wanderer: Bags, Auction, Mail, Quests, Maps, Training, Outfits, Professions, Chat e Bestiary. Pegue só os que quiser: cada um precisa do Wanderer, que funciona sozinho sem eles, e cada um tem sua página em wanderer-addon.com."
+        "a": "Onze addons gratuitos que completam o Wanderer: Bags, Auction, Mail, Quests, Maps, Training, Outfits, Professions, Chat, Bestiary e Adventures. Pegue só os que quiser: cada um precisa do Wanderer, que funciona sozinho sem eles, e cada um tem sua página em wanderer-addon.com."
       },
       {
         "q": "O Wanderer é gratuito?",
@@ -274,7 +276,7 @@
   },
   "extensions": {
     "kicker": "A família",
-    "title": "Dez companheiros de viagem",
+    "title": "Onze companheiros de viagem",
     "intro": "Addons gratuitos que compartilham o visual do Wanderer, seus perfis e sua janela de configurações. Pegue só os que quiser: o Wanderer funciona sozinho, e o aplicativo do CurseForge o instala junto com eles."
   },
   "bags": {
@@ -326,5 +328,10 @@
     "alt": "Emblema do Wanderer Bestiary: um tomo aberto com uma cabeça de lobo desenhada em ouro",
     "tagline": "As criaturas do mundo",
     "summary": "Cada criatura com seu modelo 3D, sua força e seus feitiços, revelada quando você a encontra, e o seu próprio registro de caça."
+  },
+  "adventures": {
+    "alt": "Logo do Wanderer Adventures: um portal de pedra com um lampião, um livro aberto e moedas de ouro",
+    "tagline": "Grupos e saídas",
+    "summary": "Uma janela para achar grupo, masmorras primeiro, e um caderno que diz quanto rende por hora cada masmorra ou rota de farm."
   }
 }

@@ -106,7 +106,7 @@
     "auction": {
       "meta": {
         "title": "Wanderer Auction: ruhiges Auktionshaus-Addon (WoW Forever)",
-        "description": "Wanderer Auction, kostenloses Addon für WoW Forever: verkaufen und verfolgen in einem Fenster, ein fairer Preis, nie unter dem Händlerpreis, eine Einkaufsliste."
+        "description": "Wanderer Auction, kostenloses Addon für WoW Forever: verkaufen und verfolgen in einem Fenster, fairer Preis, nie unter Händlerwert, Einkaufsliste."
       },
       "h1": "Das Auktionshaus in einem ruhigen Fenster, nie unter dem Händlerpreis",
       "lead": "Wanderer Auction ist eine kostenlose Erweiterung von Wanderer für World of Warcraft Forever. Es holt das Auktionshaus des Spiels in ein einziges Wanderer-Fenster, um zu verkaufen, zu suchen, deine Verkäufe zu verfolgen und die Preise der letzten Tage zu lesen, und führt dich mit einem Klick zum Fenster des Spiels, wo du kaufst. Dazu kommt eine Einkaufsliste, die du überall öffnen kannst. Eine Regel vor allem: Du verkaufst nie für weniger, als dir ein Händler geben würde.",
@@ -166,7 +166,7 @@
           "h2": "Woher weiß ich, ob sich ein erneutes Einstellen lohnt?",
           "paragraphs": [
             "Wanderer Auction führt ein Verkaufsbuch: Jedes eingestellte Exemplar wird einzeln bis zum Briefkasten verfolgt, ob verkauft, abgelaufen oder abgebrochen. Auf der Verkaufskarte und beim Darüberfahren mit der Maus siehst du, wie viel Anzahlung es dich schon gekostet hat und ob es besser ist, es wieder ins Auktionshaus zu stellen oder an einen Händler zu verkaufen.",
-            "/wauction sales zieht die Bilanz deiner Verkäufe."
+            "Ein Knopf für die Verkaufsbilanz, im Reiter, der deine Verkäufe verfolgt, und in den Einstellungen, schreibt in den Chat, was verkauft wurde, was zurückkam und welche Anzahlungen verloren sind, wie /wauction sales."
           ]
         },
         {
@@ -469,7 +469,8 @@
           "h2": "Kann die Kontinentkarte jedes Gebiet aus einem Guss zeigen?",
           "paragraphs": [
             "Ja. Auf der Karte eines Kontinents wird das Land jedes Gebiets dort gezeichnet, wo es liegt, so scharf wie auf seiner eigenen Karte: eine Welt aus einem Guss. Das Land, das du noch nicht erkundet hast, erscheint gedämpft und ohne Farben, und die Leiste der Karte sagt, wie viele Bereiche des Gebiets du erkundet hast.",
-            "Neben dem Namen des Gebiets stehen seine Stufen in den Farben ihrer Schwierigkeit für dich und, wenn du angelst, die Fertigkeit, die seine Gewässer verlangen: zwei Dinge, die WoW Forever nicht zeigt. Auf Wunsch bekommen die Gasthäuser, Briefkästen, Banken, Auktionshäuser und Lehrer, die du besucht hast, eine kleine Markierung."
+            "Neben dem Namen des Gebiets stehen seine Stufen in den Farben ihrer Schwierigkeit für dich und, wenn du angelst, die Fertigkeit, die seine Gewässer verlangen: zwei Dinge, die WoW Forever nicht zeigt. Auf Wunsch bekommen die Gasthäuser, Briefkästen, Banken, Auktionshäuser und Lehrer, die du besucht hast, eine kleine Markierung.",
+            "Mit Wanderer Professions nennt die Karte auch die Fertigkeit, die Kräuter und Adern des Gebiets für deine Sammelberufe verlangen: rot, wenn noch nichts für dich dabei ist, gelb, wenn nur ein Teil, grün, wenn alles. Beim Überfahren siehst du jede Pflanze und jede Ader mit ihrer Fertigkeit."
           ]
         },
         {
@@ -765,7 +766,8 @@
           "paragraphs": [
             "Ja, mit Wanderer Maps. Professions weiß, wo Kräuter wachsen und Adern verlaufen, rund 20.000 Orte der klassischen Welt, nur für die Berufe, die du hast, und den Rang, den du hast, und Maps zeigt sie in deinem Atlas und auf deiner Minikarte. Eine Option zeigt auch die, die etwas über deiner Fertigkeit liegen, ausgegraut. Es kennt auch, was jedes Kraut und jede Ader ergibt, sodass Maps erkennt, was du gerade gesammelt hast, und einen gelernten Ort benennt. Kräuter und Adern tragen die Namen in der Sprache deines Spiels.",
             "Eine dezente Erinnerung, standardmäßig an, sagt dir, wenn das Kräuter oder Erz aufspüren, das du an hattest, nach einem Tod, einer Reise oder einem Login weg ist. Sie erscheint nie im Kampf oder in einer Instanz, und ein Klick schaltet das Aufspüren wieder ein.",
-            "Wenn du beide Berufe hast, wechselt eine optionale Abwechslung, standardmäßig aus, alle 8, 12, 20 oder 30 Sekunden zwischen Kräutern und Adern. Sie wartet im Kampf, beim Zaubern, bei offener Beute, in der Stadt, im Stehen, im Flug, getarnt oder beim Zielen. Ein Aufspüren, das du selbst gewählt hast, lässt sie eine Minute in Ruhe, und Umschalt pausiert sie."
+            "Wenn du beide Berufe hast, wechselt eine optionale Abwechslung, standardmäßig aus, alle 8, 12, 20 oder 30 Sekunden zwischen Kräutern und Adern. Sie wartet im Kampf, beim Zaubern, bei offener Beute, in der Stadt, im Stehen, im Flug, getarnt oder beim Zielen. Ein Aufspüren, das du selbst gewählt hast, lässt sie eine Minute in Ruhe, und Umschalt pausiert sie.",
+            "Auf der Karte eines Gebiets zeigt Maps neben seinem Namen die Fertigkeit in Kräuterkunde und Bergbau, die das Gebiet verlangt, in der Farbe dessen, was deine erlaubt."
           ]
         },
         {
@@ -958,6 +960,73 @@
         {
           "q": "Woher stammen seine Daten?",
           "a": "Die Kreaturen, ihre Stärke, Zauber und Orte stammen aus der klassischen Datenbank von CMaNGOS und aus pfQuest, im Addon genannt. Wanderer Bestiary ist freie Software unter der GPL 3.0."
+        }
+      ]
+    },
+    "adventures": {
+      "meta": {
+        "title": "Wanderer Adventures: Gruppensuche und Laufbuch",
+        "description": "Wanderer Adventures, kostenloses Addon für WoW Forever: Dungeongruppen in einem ruhigen Fenster finden und sehen, was jeder Lauf pro Stunde bringt."
+      },
+      "h1": "Eine Gruppe finden und wissen, was deine Läufe bringen",
+      "lead": "Wanderer Adventures ist eine kostenlose Erweiterung von Wanderer für World of Warcraft Forever. Sie gibt der Gruppensuche des Spiels ein eigenes Fenster, Dungeons zuerst, und führt ein Laufbuch, damit du weißt, welcher Dungeon oder welche Farmrunde deinen Abend wert ist. Von selbst trägt sie nichts ein, flüstert niemanden an und sucht nicht: Jede Aktion beginnt mit deinem Klick.",
+      "sections": [
+        {
+          "id": "find",
+          "h2": "Wie finde ich in WoW Forever eine Dungeongruppe?",
+          "paragraphs": [
+            "Öffne Adventures mit /wadventures, über das Menü von Wanderer, deine Taste für die Gruppensuche (eine Option) oder einen Knopf im Gruppenfenster des Spiels. Die Orte deiner Stufe stehen zuerst, als große Bilder, jeder mit der Zahl seiner Gruppen und wie viele einen freien Platz für deine Rolle haben. Schlachtzüge sowie Quests und Gebiete haben eigene Seiten.",
+            "Für den gewählten Ort steht jede Gruppe auf einer Karte: Mitglieder nach Klasse und Rolle, die Krone des Anführers, die freien Plätze, deiner golden umrandet, Sprache, Kommentar und die schon besiegten Bosse. Ein Suchfeld findet einen Ort."
+          ]
+        },
+        {
+          "id": "join",
+          "h2": "Wie trete ich einer Gruppe bei oder lade einen Spieler ein?",
+          "paragraphs": [
+            "Beitreten öffnet eine Flüsternachricht an den Anführer, mit deiner Rolle und Stufe vorbereitet, und du schickst sie mit der Eingabetaste ab. Spieler, die allein suchen, stehen unter den Gruppen, mit Einladen für deine eigene.",
+            "Gesucht wird nur, wenn du auf Aktualisieren klickst, nie im Kampf, und das Alter der Ergebnisse steht dabei. Für deinen eigenen Eintrag öffnet ein Knopf das Gruppenfenster des Spiels, das bleibt, wie es ist."
+          ]
+        },
+        {
+          "id": "languages",
+          "h2": "Kann ich nur in meinen Sprachen suchen?",
+          "paragraphs": [
+            "Ja. Suche in den Sprachen des Spiels, in allen oder in deiner Auswahl. Es ist dieselbe Wahl wie beim Knopf von Wanderer im Gruppenfenster des Spiels, gemerkt für jeden Charakter, wie auch deine Rolle."
+          ]
+        },
+        {
+          "id": "book",
+          "h2": "Wie viel Gold pro Stunde bringt ein Dungeon?",
+          "paragraphs": [
+            "Das Laufbuch notiert jeden Dungeonlauf von selbst: Zeit, Münzen, Beute, Questgold, Gesammeltes und Reparaturen. Eine Farmrunde außerhalb eines Dungeons, für Kürschnern, Kräuter oder Angeln, startest und beendest du selbst.",
+            "Die Orte sind nach dem Ertrag pro Stunde geordnet, mit zwei Zahlen: sicher, zu Händlerpreisen, und wahrscheinlich, zu Auktionspreisen mit Wanderer Auction. Ein außergewöhnlicher Fund bleibt aus dem Durchschnitt, und das wird gesagt."
+          ]
+        },
+        {
+          "id": "during",
+          "h2": "Was sehe ich während eines Laufs?",
+          "paragraphs": [
+            "Eine kleine Zeile unter der Questverfolgung zeigt die Zeit, das bisher Verdiente, deinen Durchschnitt an diesem Ort und die Dungeons der Stunde. Am Ende vergleicht eine Karte den Lauf mit deinem Durchschnitt.",
+            "Du kannst einen Lauf entfernen, Zeile oder Karte ausblenden oder das Buch abschalten. Nichts geht in den Chat."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Ersetzt Wanderer Adventures die Gruppensuche des Spiels?",
+          "a": "Nein. Es zeigt dieselben Gruppen in einem eigenen Fenster. Das Fenster des Spiels bleibt, wie es ist, einen Klick entfernt, und dort wird dein Eintrag veröffentlicht."
+        },
+        {
+          "q": "Verschickt es von selbst Nachrichten oder Einladungen?",
+          "a": "Nein. Eine Flüsternachricht wird nur vorbereitet, du schickst sie ab, und eingeladen wird nur mit deinem Klick auf Einladen."
+        },
+        {
+          "q": "Woher stammen die Auktionspreise?",
+          "a": "Von Wanderer Auction, falls installiert: der im Auktionshaus gesehene Preis abzüglich der Gebühr. Ohne es zählt das Buch Händlerpreise."
+        },
+        {
+          "q": "Kann ich mit Controller spielen?",
+          "a": "Ja, wie in jedem Fenster von Wanderer. Es spricht die zehn Sprachen des Spiels."
         }
       ]
     }

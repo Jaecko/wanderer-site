@@ -32,7 +32,7 @@ else ok('none in ' + textFiles.length + ' files');
 
 // 2. Every page: one h1, headings in order, alt texts, size, structured data.
 // Every language's page, and its extensions' pages (no video there: a breadcrumb instead).
-const SUBS = [null, 'bags', 'auction', 'mail', 'quests', 'maps', 'training', 'outfits', 'professions', 'chat', 'bestiary'];
+const SUBS = [null, 'bags', 'auction', 'mail', 'quests', 'maps', 'training', 'outfits', 'professions', 'chat', 'bestiary', 'adventures'];
 const pages = SUBS.flatMap((sub) => config.languages.map((slug) => ({
 	slug, sub, name: slug + (sub ? '/' + sub : ''), url: SITE + '/' + slug + '/' + (sub ? sub + '/' : ''),
 	file: path.join(DIST, slug, ...(sub ? [sub] : []), 'index.html'),
@@ -124,8 +124,8 @@ for (const page of pages) {
 
 	const bytes = Buffer.byteLength(html);
 	// (68 KB: Cyrillic and Korean letters weigh two or three bytes each; still light once compressed.
-	// Raised from 64/80 KB on 2026-11-10 for the controller section and question of the home page.)
-	if (bytes > (/^(ru|ko|zh-cn|zh-tw)/.test(name) ? 92000 : 74000)) fail(name + ": page is " + bytes + " bytes");
+	// Raised from 64/80 KB on 2026-11-10 for the controller section and question of the home page; to 80/100 KB on 2026-12-12 for the eleventh extension and the Picture and languages paragraphs.)
+	if (bytes > (/^(ru|ko|zh-cn|zh-tw)/.test(name) ? 100000 : 80000)) fail(name + ": page is " + bytes + " bytes");
 	if (!html.includes('name="viewport"')) fail(name + ': no viewport');
 }
 const totalBytes = pages.reduce((sum, p) => sum + (fs.existsSync(p.file) ? fs.statSync(p.file).size : 0), 0);

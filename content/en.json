@@ -5,7 +5,7 @@
   "nativeName": "English",
   "meta": {
     "title": "Wanderer: immersion and comfort addons for WoW Forever",
-    "description": "Free WoW Forever addons: names hidden above heads, a label on hover, quests as quiet scenes, clean unit frames, and ten extensions."
+    "description": "Free WoW Forever addons: names hidden above heads, a label on hover, quests as quiet scenes, clean unit frames, and eleven extensions."
   },
   "ui": {
     "skip": "Skip to content",
@@ -144,7 +144,8 @@
       "h2": "Can Wanderer help in a group without playing for me?",
       "paragraphs": [
         "Hold a key over an enemy and the eight raid markers open around the cursor, without changing your target. Your blessings that fade on you or your group are said to be cast again, and a monster that nobody has hit yet is pointed out.",
-        "Requests can be answered for you if you wish, groups from friends, summons, resurrections, but never a resurrection in a raid. Hold Shift and every request waits for your own answer. Everything stays information: no rotation help, no decision made in a fight."
+        "Requests can be answered for you if you wish, groups from friends, summons, resurrections, but never a resurrection in a raid. Hold Shift and every request waits for your own answer. Everything stays information: no rotation help, no decision made in a fight.",
+        "In the game's group finder, a small button under the filters chooses the languages you search: the game's, all of them, or your own selection, then refreshes the list. The choice is kept for each character, and nothing is translated."
       ],
       "image": {
         "file": "group",
@@ -156,7 +157,8 @@
       "h2": "Can I set it up the way I play, and change anything after?",
       "paragraphs": [
         "The welcome guides you step by step, each step named at its side, or keeps the advised settings in one click. A welcome by the fire offers six ways to play, the newcomer, the wanderer, the storyteller, the seasoned adventurer, the delver, the artisan, and sets what fits for this character only, with undo. Every setting is pre-set, and every setting can be changed.",
-        "One settings window holds the whole family, with a search, a What you changed page and profiles per character and per kind of place. Six styles dress the label and the tooltips alike. Turn Wanderer off and every game setting it changed is given back."
+        "One settings window holds the whole family, with a search, a What you changed page and profiles per character and per kind of place. Six styles dress the label and the tooltips alike. Turn Wanderer off and every game setting it changed is given back.",
+        "A Picture page in the settings gathers the game's picture settings, hidden ones included: view distance, grass, shadows, water, weather, colors and sharpness, the farthest camera zoom and HDR, with four presets, Low, Medium, High and Extra. The welcome offers the same choice in a Picture step, where yours are kept unless you pick another. Your choices belong to this character, each one can be put back to your own value, and nothing is written in a fight."
       ],
       "image": {
         "file": "options-styles",
@@ -222,7 +224,7 @@
       },
       {
         "q": "What are Wanderer's extensions?",
-        "a": "Ten free addons that add to Wanderer: Bags, Auction, Mail, Quests, Maps, Training, Outfits, Professions, Chat and Bestiary. Take only the ones you want: each needs Wanderer, which works on its own without them, and each has its page on wanderer-addon.com."
+        "a": "Eleven free addons that add to Wanderer: Bags, Auction, Mail, Quests, Maps, Training, Outfits, Professions, Chat, Bestiary and Adventures. Take only the ones you want: each needs Wanderer, which works on its own without them, and each has its page on wanderer-addon.com."
       },
       {
         "q": "Is Wanderer free?",
@@ -274,7 +276,7 @@
   },
   "extensions": {
     "kicker": "The family",
-    "title": "Ten companions for the road",
+    "title": "Eleven companions for the road",
     "intro": "Free addons that share Wanderer's look, its profiles and its settings window. Take only the ones you want: Wanderer works on its own, and the CurseForge app installs it with them."
   },
   "bags": {
@@ -326,5 +328,10 @@
     "alt": "Wanderer Bestiary emblem: an open tome with a wolf's head drawn in gold",
     "tagline": "The creatures of the world",
     "summary": "Every creature with its 3D model, strength and spells, revealed as you meet it, and your own hunting log."
+  },
+  "adventures": {
+    "alt": "Wanderer Adventures logo: a stone portal with a lantern, an open book and gold coins",
+    "tagline": "Groups and runs",
+    "summary": "A group finder window, dungeons first, and a run book that tells what each dungeon or farming tour brings per hour."
   }
 }

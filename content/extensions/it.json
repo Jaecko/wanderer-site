@@ -166,7 +166,7 @@
           "h2": "Come capisco se conviene rimettere in vendita un oggetto?",
           "paragraphs": [
             "Wanderer Auction tiene un registro delle vendite: ogni esemplare messo in vendita viene seguito a parte fino alla cassetta postale, che sia stato venduto, scaduto o annullato. Sulla scheda di vendita e passando il mouse sull'oggetto vedi i depositi che ti è già costato e se conviene di più rimetterlo alla casa d'aste o venderlo a un mercante.",
-            "/wauction sales fa il bilancio delle tue vendite."
+            "Un pulsante del bilancio vendite, nella scheda che segue le tue vendite e nelle impostazioni, scrive in chat cosa è stato venduto, cosa è tornato e i depositi persi, come /wauction sales."
           ]
         },
         {
@@ -469,7 +469,8 @@
           "h2": "La mappa del continente può mostrare tutte le zone in un pezzo solo?",
           "paragraphs": [
             "Sì. Sulla mappa di un continente, la terra di ogni zona è disegnata dove si trova, nitida come sulla sua mappa: un unico mondo senza giunture. La terra che non hai ancora esplorato appare attenuata e senza colori, e la barra della mappa dice quante aree della zona hai esplorato.",
-            "Accanto al nome della zona, i suoi livelli nei colori della loro difficoltà per te e, quando peschi, l'abilità richiesta dalle sue acque: due cose che WoW Forever non mostra. Se vuoi, le locande, le cassette della posta, le banche, le case d'aste e gli istruttori che hai visitato ricevono un piccolo segno."
+            "Accanto al nome della zona, i suoi livelli nei colori della loro difficoltà per te e, quando peschi, l'abilità richiesta dalle sue acque: due cose che WoW Forever non mostra. Se vuoi, le locande, le cassette della posta, le banche, le case d'aste e gli istruttori che hai visitato ricevono un piccolo segno.",
+            "Con Wanderer Professions la mappa indica anche l'abilità richiesta da piante e filoni della zona per le tue professioni di raccolta: in rosso quando non c'è ancora nulla per te, in giallo quando solo una parte, in verde quando tutto. Passando il mouse vedi ogni pianta e ogni filone con la sua abilità."
           ]
         },
         {
@@ -765,7 +766,8 @@
           "paragraphs": [
             "Sì, con Wanderer Maps. Professions sa dove crescono le erbe e dove corrono i filoni, circa 20.000 luoghi del mondo classico, solo per i mestieri che hai e il grado che hai, e Maps li mostra sul tuo atlante e sulla tua minimappa. Un'opzione mostra anche quelli un po' sopra la tua abilità, in grigio. Conosce anche ciò che dà ogni erba o filone, così Maps riconosce ciò che hai appena raccolto e dà un nome a un luogo che ha imparato. Erbe e filoni portano il nome nella lingua del tuo gioco.",
             "Un promemoria discreto, attivo di default, ti avvisa quando il Trova erbe o Trova minerali che avevi attivo è sparito dopo una morte, un viaggio o un accesso. Non compare mai in combattimento né in un'istanza, e un clic riattiva il tracciamento.",
-            "Se hai entrambi i mestieri, un'alternanza facoltativa, spenta di default, passa dalle erbe ai filoni ogni 8, 12, 20 o 30 secondi. Aspetta in combattimento, mentre lanci un incantesimo, a bottino aperto, in città, da fermo, in volo, furtivo o mentre miri. Lascia in pace per un minuto un tracciamento scelto da te, e Maiusc la mette in pausa."
+            "Se hai entrambi i mestieri, un'alternanza facoltativa, spenta di default, passa dalle erbe ai filoni ogni 8, 12, 20 o 30 secondi. Aspetta in combattimento, mentre lanci un incantesimo, a bottino aperto, in città, da fermo, in volo, furtivo o mentre miri. Lascia in pace per un minuto un tracciamento scelto da te, e Maiusc la mette in pausa.",
+            "Sulla mappa di una zona, Maps mostra accanto al nome le abilità di erbalismo ed estrazione richieste dalla zona, nel colore di ciò che la tua consente."
           ]
         },
         {
@@ -958,6 +960,73 @@
         {
           "q": "Da dove vengono i suoi dati?",
           "a": "Le creature, la loro forza, gli incantesimi e i luoghi vengono dal database classico di CMaNGOS e da pfQuest, citati nell'addon. Wanderer Bestiary è software libero sotto la GPL 3.0."
+        }
+      ]
+    },
+    "adventures": {
+      "meta": {
+        "title": "Wanderer Adventures: gruppi e registro uscite",
+        "description": "Wanderer Adventures, addon gratuito per WoW Forever: trova un gruppo per le spedizioni e scopri quanto rende all'ora ogni uscita."
+      },
+      "h1": "Trovare un gruppo, e sapere quanto rendono le tue uscite",
+      "lead": "Wanderer Adventures è un'estensione gratuita di Wanderer per World of Warcraft Forever. Dà alla ricerca dei gruppi del gioco una finestra propria, prima le spedizioni, e tiene un registro delle uscite per sapere quale spedizione o giro di farming merita la tua serata. Non pubblica, non sussurra e non cerca da sola: ogni azione parte dal tuo clic.",
+      "sections": [
+        {
+          "id": "find",
+          "h2": "Come trovo un gruppo per le spedizioni in WoW Forever?",
+          "paragraphs": [
+            "Apri Adventures con /wadventures, il menu di Wanderer, il tuo tasto della ricerca gruppi (un'opzione) o un pulsante nella finestra dei gruppi del gioco. I luoghi del tuo livello vengono per primi, in grandi immagini, ognuno con il numero di gruppi e quanti hanno un posto libero per il tuo ruolo. Le incursioni, e le missioni e zone, hanno la loro pagina.",
+            "Per il luogo scelto, ogni gruppo sta su una scheda: i membri per classe e ruolo, la corona del capogruppo, i posti liberi con il tuo cerchiato d'oro, la lingua, il commento e i boss già sconfitti. Un campo di ricerca trova un luogo."
+          ]
+        },
+        {
+          "id": "join",
+          "h2": "Come entro in un gruppo o invito un giocatore?",
+          "paragraphs": [
+            "Unisciti apre un messaggio privato al capogruppo, pronto con ruolo e livello, e lo mandi con Invio. I giocatori che cercano da soli stanno sotto i gruppi, con Invita per prenderli nel tuo.",
+            "Si cerca solo quando clicchi su Aggiorna, mai in combattimento, ed è indicata l'età dei risultati. Per pubblicare il tuo annuncio, un pulsante apre la finestra dei gruppi del gioco, che resta com'è."
+          ]
+        },
+        {
+          "id": "languages",
+          "h2": "Posso cercare gruppi solo nelle mie lingue?",
+          "paragraphs": [
+            "Sì. Cerca nelle lingue del gioco, in tutte o nella tua selezione. È la stessa scelta del pulsante di Wanderer nella finestra dei gruppi del gioco, conservata per ogni personaggio, come il tuo ruolo."
+          ]
+        },
+        {
+          "id": "book",
+          "h2": "Quanto oro all'ora rende una spedizione?",
+          "paragraphs": [
+            "Il registro annota da solo ogni spedizione: tempo, monete, bottino, oro delle missioni, raccolta e riparazioni. Un giro di farming fuori dalle spedizioni, per scuoiatura, erbe o pesca, lo avvii e lo chiudi tu.",
+            "I luoghi sono ordinati per quanto rendono all'ora, con due cifre: sicuro, ai prezzi dei mercanti, e probabile, ai prezzi della casa d'aste con Wanderer Auction. Un bottino eccezionale resta fuori dalla media, e viene detto."
+          ]
+        },
+        {
+          "id": "during",
+          "h2": "Cosa vedo durante un'uscita?",
+          "paragraphs": [
+            "Una piccola riga sotto il tracciamento delle missioni mostra il tempo, quanto hai guadagnato, la tua media in quel luogo e le spedizioni dell'ora. Alla fine, una scheda confronta l'uscita con la tua media.",
+            "Puoi rimuovere un'uscita, nascondere la riga o la scheda, o spegnere il registro. Nulla viene inviato in chat."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Wanderer Adventures sostituisce la ricerca gruppi del gioco?",
+          "a": "No. Mostra gli stessi gruppi in una sua finestra. Quella del gioco resta com'è, a un clic, ed è lei a pubblicare il tuo annuncio."
+        },
+        {
+          "q": "Invia messaggi o inviti da solo?",
+          "a": "No. Il messaggio privato è solo preparato, lo mandi tu, e un invito parte solo quando clicchi su Invita."
+        },
+        {
+          "q": "Da dove vengono i prezzi d'asta?",
+          "a": "Da Wanderer Auction, se lo hai: il prezzo visto alla casa d'aste meno la commissione. Senza, il registro conta i prezzi dei mercanti."
+        },
+        {
+          "q": "Si può giocare con il controller?",
+          "a": "Sì, come in tutte le finestre di Wanderer. Parla le dieci lingue del gioco."
         }
       ]
     }

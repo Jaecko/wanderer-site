@@ -984,7 +984,7 @@
           "h2": "How do I join a group or invite a player?",
           "paragraphs": [
             "Join opens a private message to the leader, ready with your role and level, and you send it with Enter. The players looking alone are listed under the groups, with Invite to ask them into yours.",
-            "A search happens only when you click Refresh, never in a fight, and the age of the results is shown. To post your own listing, a button opens the game's group window, which stays as it is."
+            "A search happens only when you click Refresh, never in a fight, and the age of the results is shown. Your own listing is posted from the same window, with your role, on your click; the game's group window stays one click away."
           ]
         },
         {
@@ -1014,7 +1014,7 @@
       "faq": [
         {
           "q": "Does Wanderer Adventures replace the game's group finder?",
-          "a": "No. It shows the same groups in its own window. The game's window stays as it is, one click away, and it is the one that posts your listing."
+          "a": "No. It shows the same groups in its own window. The game's window stays as it is, one click away; your listing is posted from Wanderer's window, on your click."
         },
         {
           "q": "Does it send messages or invite by itself?",

@@ -984,7 +984,7 @@
           "h2": "Comment rejoindre un groupe ou inviter un joueur ?",
           "paragraphs": [
             "Rejoindre ouvre un message privé au chef, prêt avec votre rôle et votre niveau, et vous l'envoyez avec Entrée. Les joueurs qui cherchent seuls sont sous les groupes, avec Inviter pour les prendre dans le vôtre.",
-            "Une recherche n'a lieu que lorsque vous cliquez sur Actualiser, jamais en combat, et l'âge des résultats est affiché. Pour publier votre propre annonce, un bouton ouvre la fenêtre de groupe du jeu, qui reste telle qu'elle est."
+            "Une recherche n'a lieu que lorsque vous cliquez sur Actualiser, jamais en combat, et l'âge des résultats est affiché. Votre propre annonce se publie depuis la même fenêtre, avec votre rôle, sur votre clic ; la fenêtre de groupe du jeu reste à un clic."
           ]
         },
         {
@@ -1014,7 +1014,7 @@
       "faq": [
         {
           "q": "Wanderer Adventures remplace-t-il la recherche de groupe du jeu ?",
-          "a": "Non. Il montre les mêmes groupes dans sa propre fenêtre. La fenêtre du jeu reste telle qu'elle est, à un clic, et c'est elle qui publie votre annonce."
+          "a": "Non. Il montre les mêmes groupes dans sa propre fenêtre. La fenêtre du jeu reste telle qu'elle est, à un clic ; votre annonce se publie depuis la fenêtre de Wanderer, sur votre clic."
         },
         {
           "q": "Envoie-t-il des messages ou des invitations tout seul ?",

@@ -984,7 +984,7 @@
           "h2": "Wie trete ich einer Gruppe bei oder lade einen Spieler ein?",
           "paragraphs": [
             "Beitreten öffnet eine Flüsternachricht an den Anführer, mit deiner Rolle und Stufe vorbereitet, und du schickst sie mit der Eingabetaste ab. Spieler, die allein suchen, stehen unter den Gruppen, mit Einladen für deine eigene.",
-            "Gesucht wird nur, wenn du auf Aktualisieren klickst, nie im Kampf, und das Alter der Ergebnisse steht dabei. Für deinen eigenen Eintrag öffnet ein Knopf das Gruppenfenster des Spiels, das bleibt, wie es ist."
+            "Gesucht wird nur, wenn du auf Aktualisieren klickst, nie im Kampf, und das Alter der Ergebnisse steht dabei. Deinen eigenen Eintrag veröffentlichst du im selben Fenster, mit deiner Rolle, auf deinen Klick; das Gruppenfenster des Spiels bleibt einen Klick entfernt."
           ]
         },
         {
@@ -1014,7 +1014,7 @@
       "faq": [
         {
           "q": "Ersetzt Wanderer Adventures die Gruppensuche des Spiels?",
-          "a": "Nein. Es zeigt dieselben Gruppen in einem eigenen Fenster. Das Fenster des Spiels bleibt, wie es ist, einen Klick entfernt, und dort wird dein Eintrag veröffentlicht."
+          "a": "Nein. Es zeigt dieselben Gruppen in einem eigenen Fenster. Das Fenster des Spiels bleibt, wie es ist, einen Klick entfernt; dein Eintrag wird im Fenster von Wanderer veröffentlicht, auf deinen Klick."
         },
         {
           "q": "Verschickt es von selbst Nachrichten oder Einladungen?",

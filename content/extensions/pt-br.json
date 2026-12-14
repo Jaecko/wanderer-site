@@ -984,7 +984,7 @@
           "h2": "Como entrar num grupo ou convidar um jogador?",
           "paragraphs": [
             "Entrar abre um sussurro para o líder, pronto com sua função e nível, e você envia com Enter. Os jogadores que procuram sozinhos ficam abaixo dos grupos, com Convidar para trazê-los ao seu.",
-            "A busca só acontece quando você clica em Atualizar, nunca em combate, e a idade dos resultados aparece. Para publicar seu anúncio, um botão abre a janela de grupos do jogo, que continua como é."
+            "A busca só acontece quando você clica em Atualizar, nunca em combate, e a idade dos resultados aparece. Seu anúncio é publicado na mesma janela, com sua função, ao seu clique; a janela de grupos do jogo continua a um clique de distância."
           ]
         },
         {
@@ -1014,7 +1014,7 @@
       "faq": [
         {
           "q": "O Wanderer Adventures substitui o localizador de grupos do jogo?",
-          "a": "Não. Ele mostra os mesmos grupos em sua própria janela. A janela do jogo continua como é, a um clique, e é ela que publica o seu anúncio."
+          "a": "Não. Ele mostra os mesmos grupos em sua própria janela. A janela do jogo continua como é, a um clique; o seu anúncio é publicado pela janela do Wanderer, ao seu clique."
         },
         {
           "q": "Ele envia mensagens ou convites sozinho?",

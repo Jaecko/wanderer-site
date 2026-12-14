@@ -984,7 +984,7 @@
           "h2": "Come entro in un gruppo o invito un giocatore?",
           "paragraphs": [
             "Unisciti apre un messaggio privato al capogruppo, pronto con ruolo e livello, e lo mandi con Invio. I giocatori che cercano da soli stanno sotto i gruppi, con Invita per prenderli nel tuo.",
-            "Si cerca solo quando clicchi su Aggiorna, mai in combattimento, ed è indicata l'età dei risultati. Per pubblicare il tuo annuncio, un pulsante apre la finestra dei gruppi del gioco, che resta com'è."
+            "Si cerca solo quando clicchi su Aggiorna, mai in combattimento, ed è indicata l'età dei risultati. Il tuo annuncio si pubblica dalla stessa finestra, con il tuo ruolo, al tuo clic; la finestra dei gruppi del gioco resta a un clic."
           ]
         },
         {
@@ -1014,7 +1014,7 @@
       "faq": [
         {
           "q": "Wanderer Adventures sostituisce la ricerca gruppi del gioco?",
-          "a": "No. Mostra gli stessi gruppi in una sua finestra. Quella del gioco resta com'è, a un clic, ed è lei a pubblicare il tuo annuncio."
+          "a": "No. Mostra gli stessi gruppi in una sua finestra. Quella del gioco resta com'è, a un clic; il tuo annuncio viene pubblicato dalla finestra di Wanderer, al tuo clic."
         },
         {
           "q": "Invia messaggi o inviti da solo?",

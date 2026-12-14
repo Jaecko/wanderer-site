@@ -984,7 +984,7 @@
           "h2": "¿Cómo me uno a un grupo o invito a un jugador?",
           "paragraphs": [
             "Unirse abre un susurro al líder, preparado con tu rol y tu nivel, y lo envías con Intro. Los jugadores que buscan solos aparecen bajo los grupos, con Invitar para sumarlos al tuyo.",
-            "Solo se busca cuando haces clic en Actualizar, nunca en combate, y se indica la antigüedad de los resultados. Para publicar tu anuncio, un botón abre la ventana de grupos del juego, que sigue como está."
+            "Solo se busca cuando haces clic en Actualizar, nunca en combate, y se indica la antigüedad de los resultados. Tu anuncio se publica desde la misma ventana, con tu rol, al hacer clic; la ventana de grupos del juego sigue a un clic."
           ]
         },
         {
@@ -1014,7 +1014,7 @@
       "faq": [
         {
           "q": "¿Wanderer Adventures sustituye al buscador de grupos del juego?",
-          "a": "No. Muestra los mismos grupos en su propia ventana. La del juego sigue como está, a un clic, y es la que publica tu anuncio."
+          "a": "No. Muestra los mismos grupos en su propia ventana. La del juego sigue como está, a un clic; tu anuncio se publica desde la ventana de Wanderer, al hacer clic."
         },
         {
           "q": "¿Envía mensajes o invitaciones por su cuenta?",

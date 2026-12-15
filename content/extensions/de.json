@@ -31,7 +31,8 @@
           "h2": "Wie finde ich schnell einen Gegenstand?",
           "paragraphs": [
             "Eine Suche nach Name oder Art lässt zurücktreten, was nicht passt, und sagt, wie viele davon deine anderen Charaktere tragen. Sie kennt auch Stufen (>40, 30-40), Qualitäten, BoE, Ausrüstungsplätze, ! für ohne und | für oder. Die Gegenstandsstufe steht in der Ecke deiner Ausrüstung, „BoE“ auf dem, was beim Anlegen gebunden wird, Wanderers grüner Pfeil markiert, was für deine Spielweise besser ist, eine kleine Münze kennzeichnet den Plunder und ein Questzeichen die Gegenstände, die eine Quest von dir verlangt.",
-            "Über jedem Gegenstand sagt eine Liste, welche deiner Charaktere ihn tragen, in ihren Taschen und in ihrer Bank. Sind deine Taschen fast voll, nennen die freien Plätze die billigsten Dinge, die du trägst."
+            "Über jedem Gegenstand sagt eine Liste, welche deiner Charaktere ihn tragen, in ihren Taschen und in ihrer Bank. Sind deine Taschen fast voll, nennen die freien Plätze die billigsten Dinge, die du trägst.",
+            "Jeder Questgegenstand sagt, wofür er noch gut ist: „?“ für eine Quest in deinem Questlog, „!“ für eine noch nicht angenommene Quest, ein grünes Häkchen, wenn seine Quests hinter dir liegen, dann gesammelt im eigenen Abschnitt Abgeschlossene Quests. Ein Gegenstand, den du für eine Quest benutzen sollst, bleibt bei ihnen und wird nie an einen Händler verkauft. Kommende und abgeschlossene Quests brauchen Wanderer Quests."
           ]
         },
         {
@@ -109,7 +110,7 @@
         "description": "Wanderer Auction, kostenloses Addon für WoW Forever: verkaufen und verfolgen in einem Fenster, fairer Preis, nie unter Händlerwert, Einkaufsliste."
       },
       "h1": "Das Auktionshaus in einem ruhigen Fenster, nie unter dem Händlerpreis",
-      "lead": "Wanderer Auction ist eine kostenlose Erweiterung von Wanderer für World of Warcraft Forever. Es holt das Auktionshaus des Spiels in ein einziges Wanderer-Fenster, um zu verkaufen, zu suchen, deine Verkäufe zu verfolgen und die Preise der letzten Tage zu lesen, und führt dich mit einem Klick zum Fenster des Spiels, wo du kaufst. Dazu kommt eine Einkaufsliste, die du überall öffnen kannst. Eine Regel vor allem: Du verkaufst nie für weniger, als dir ein Händler geben würde.",
+      "lead": "Wanderer Auction ist eine kostenlose Erweiterung von Wanderer für World of Warcraft Forever. Es holt das Auktionshaus des Spiels in ein einziges Wanderer-Fenster, um zu verkaufen, zu suchen, zu kaufen, deine Verkäufe zu verfolgen und die Preise der letzten Tage zu lesen. Dazu kommt eine Einkaufsliste, die du überall öffnen kannst. Eine Regel vor allem: Du verkaufst nie für weniger, als dir ein Händler geben würde.",
       "sections": [
         {
           "id": "sell",
@@ -133,7 +134,7 @@
           "h2": "Wie suche und kaufe ich?",
           "paragraphs": [
             "Suche nach Name in den Kategorien des Spiels, mit Seltenheit, Stufen, nur benutzbaren Gegenständen und deinen Favoriten; deine letzten Suchen warten unter dem Suchfeld. Ein Preis erscheint in Grün, wenn er deutlich unter seinem üblichen Preis liegt, in Rot, wenn deutlich darüber.",
-            "Kaufen, einen Verkauf bestätigen und abbrechen geht im Auktionshaus-Fenster des Spiels, denn WoW Forever lässt das einem Addon nicht zu. Die Knöpfe von Wanderer führen dich direkt dorthin, mit dem Gegenstand als Link im Chat, und nichts scheitert stillschweigend. Einstellen kannst du weiterhin von Wanderer aus. /wauction buy sagt, wo es steht, und /wauction buy retry versucht es einmal erneut von Wanderer aus."
+            "Wähle, wie viele: Die Summe steht unter der Zahl, und ein einziger Knopf nennt den Preis und kauft auf deinen Klick. Eine Frage kommt nur, wenn der Preis inzwischen gestiegen ist oder über dem Doppelten des üblichen liegt. Gebote werden immer erst bestätigt. Lehnt das Spiel einen Kauf aus Wanderer ab, übernimmt sein eigenes Fenster bis zu deinem nächsten /reload, mit dem Gegenstand als Link im Chat, und nichts scheitert stillschweigend."
           ]
         },
         {
@@ -150,7 +151,7 @@
           "paragraphs": [
             "Ja, mit dem Reiter Ausrüstung. Er liest das ganze Auktionshaus auf einmal, was das Spiel alle 15 Minuten erlaubt, und zeigt das Blatt deines Charakters mit dem Teil, das sich für jeden Platz zu kaufen lohnt: das beste Preis-Leistungs-Verhältnis oder der größte Gewinn, deine Wahl, für das, was du spielst (dieselbe Wahl wie bei den Tooltips von Wanderer). Ein Platz zeigt den Gewinn auf seinem Symbol und den Preis darunter oder sagt, warum er keinen hat.",
             "Klicke auf einen Platz, um das Teil zu sehen, was es ersetzt, was es kostet, wenn ein Händler das alte zurücknimmt, und die anderen Möglichkeiten. Der Zeiger über einem Teil zieht deinem Charakter dieses an. Du kannst dich auf das beschränken, was dein Gold bezahlen kann, oder eine Preisgrenze setzen. Ein Teil mit Variante (des Bären, des Adlers ...) wird mit ihr benannt und hat seinen eigenen Preis. Die Ergebnisse bleiben nach dem Schließen des Fensters oder einem Neuladen erhalten.",
-            "Zum Kaufen gibt Ihnen der Knopf das Teil als Link im Chat: Umschalt+Klick darauf, und das Spiel sucht es in seinem eigenen Auktionshausfenster, wo Sie es selbst kaufen.",
+            "Zum Kaufen öffnet der Knopf das Teil im Reiter Kaufen, seine Auktion schon ausgewählt. Ist es gekauft, verschwindet genau dieses Teil von deinem Bogen.",
             "Ein Charakter in 3D, auf dem Bogen oder unter der Ausrüstung des Auktionshauses, scheint nicht mehr durch ein Fenster vor ihm hindurch: Er tritt zurück, solange das Fenster ihn verdeckt, und kommt wieder, sobald es ihn freigibt."
           ]
         },
@@ -158,7 +159,7 @@
           "id": "follow",
           "h2": "Wie verfolge ich meine Auktionen und Gebote?",
           "paragraphs": [
-            "Der Reiter Laufend vereint deine Verkäufe und deine Gebote: anderswo günstiger, das günstigste, verkauft und per Post unterwegs, überboten. Jede Zeile führt dich zum Fenster des Spiels, um abzubrechen, erneut zu bieten oder sofort zu kaufen. „Unterbotene zurücknehmen“ sammelt die Auktionen, die ein neues Einstellen lohnen, in einer Karte, die verlorene Anzahlung zuerst genannt."
+            "Der Reiter Laufend vereint deine Verkäufe und deine Gebote: anderswo günstiger, das günstigste, verkauft und per Post unterwegs, überboten. In jeder Zeile kannst du abbrechen oder erneut bieten, nach einer Rückfrage, oder mit einem Klick sofort kaufen. „Unterbotene zurücknehmen“ sammelt die Auktionen, die ein neues Einstellen lohnen, in einer Karte, die verlorene Anzahlung zuerst genannt."
           ]
         },
         {
@@ -193,7 +194,7 @@
         },
         {
           "q": "Kauft oder verkauft Wanderer Auction etwas von selbst?",
-          "a": "Nein. Jeder Verkauf braucht deine Geste, und Käufe, Gebote und Abbrüche machst du selbst im Fenster des Spiels. Beim Händler wird nichts gekauft, außer du klickst auf +N oder schaltest den Kauf beim Eintreffen ein, mit einer Grenze pro Besuch."
+          "a": "Nein. Jeder Verkauf, Kauf, jedes Gebot und jeder Abbruch braucht deinen Klick. Beim Händler wird nichts gekauft, außer du klickst auf +N oder schaltest den Kauf beim Eintreffen ein, mit einer Grenze pro Besuch."
         },
         {
           "q": "Was, wenn ich aus Versehen einen falschen Preis eingebe?",
@@ -216,8 +217,8 @@
           "a": "Die Liste gehört jedem Charakter selbst. Die Preise, die du gesehen hast, teilen sich alle."
         },
         {
-          "q": "Warum kaufe ich im Fenster des Spiels?",
-          "a": "Weil WoW Forever Kauf, Bestätigung eines Verkaufs und Abbruch einem Addon verweigert, versucht Wanderer sie nicht mehr. Seine Knöpfe führen dich direkt zum Auktionshaus-Fenster des Spiels, mit dem Gegenstand als Link im Chat, und nichts scheitert stillschweigend. Einstellen kannst du weiterhin von Wanderer aus. /wauction buy retry versucht es einmal erneut von Wanderer aus."
+          "q": "Kann ich kaufen, ohne das Fenster von Wanderer zu verlassen?",
+          "a": "Ja. Kaufen, bieten, abbrechen und einen Verkauf bestätigen geht im Fenster von Wanderer, jedes Mal auf deinen Klick. Lehnt das Spiel etwas davon ab, sagt Wanderer es und führt dich bis zu deinem nächsten /reload zum Auktionshaus-Fenster des Spiels, mit dem Gegenstand als Link im Chat. /wauction buy sagt, wo es steht, und /wauction buy retry versucht es sofort noch einmal."
         }
       ]
     },
@@ -406,7 +407,7 @@
           "h2": "Kann die Karte zeigen, wo meine Questziele sind?",
           "paragraphs": [
             "Ja, wenn Wanderer Quests installiert ist. Im Atlas ist jedes Ziel eine blaue Zone um die Stelle, an der die Kreaturen und Objekte stehen, nach den Daten von pfQuest, mit eigener Umrisslinie, damit sich überlappende Quests auseinanderzuhalten sind. Was erledigt ist, verschwindet, und eine fertige Quest zeigt, wer sie entgegennimmt. Jede verlangte Kreatur und jedes Objekt hat seine eigene Zone, dort, wo es wirklich steht: vier Kreaturen an vier Orten ergeben vier Zonen, und die Zone unter der Maus nennt, was dort ist.",
-            "Ein Klick auf eine Zone setzt die Quest an den Anfang deiner Liste in Wanderer Quests, und ihre Ziele stehen in der Seitenleiste. Der Atlas zeigt für jede unerledigte Quest der Karte das eigene Questgebiet des Spiels, und die, der du folgst oder die du wählst, hebt sich in einer zweiten, kräftigeren Ebene ab. Die aus den Questdaten berechneten Zonen springen nur für Quests ein, die das Spiel nicht auf dieser Karte verortet, nie beides zugleich. Fahre über ein Gebiet oder klicke darauf, und das Spiel sagt, welche Quest es ist. Die Positionen stammen aus öffentlichen Daten, Forever kann also manche Kreaturen versetzt haben.",
+            "Ein Klick auf eine Zone setzt die Quest an den Anfang deiner Liste in Wanderer Quests, und ihre Ziele stehen in der Seitenleiste. Der Atlas zeigt für jede unerledigte Quest der Karte das eigene Questgebiet des Spiels, und die, der du folgst oder die du wählst, hebt sich in einer zweiten, kräftigeren Ebene ab. Die aus den Questdaten berechneten Zonen springen nur für Quests ein, die das Spiel nicht auf dieser Karte verortet, nie beides zugleich. Das Gebiet hat genau die Form, die das Spiel ihm gibt, samt Inseln, und eine Quest ohne Gebiet zeigt nur ihre Markierung. Fahre über ein Gebiet oder klicke darauf, und das Spiel sagt, welche Quest es ist. Die Positionen stammen aus öffentlichen Daten, Forever kann also manche Kreaturen versetzt haben.",
             "Eine im Atlas gewählte Quest öffnet ihr Blatt von Wanderer Quests daneben, alles, was sie sagt, verlangt und gibt, und das Seitenfeld behält seine Liste, die Quest in Gold hervorgehoben. Die Quest, der du folgst, bleibt auf ihrer Karte gewählt, solange nichts anderes gewählt ist, ein Kästchen neben jeder Quest verfolgt sie in deinen Zielen oder lässt sie los, und ein Rechtsklick bietet an, hinzugehen, sie zu teilen oder abzubrechen, nach Rückfrage.",
             "Die Liste Auf dieser Karte in der Seitenleiste liest sich wie das Journal: dieselben Zeilen, die Stufe nach Schwierigkeit gefärbt, erledigte Ziele von gesamt, Fehlgeschlagen in Rot, ein Kästchen zum Verfolgen und ein Symbol bei der Quest zum Abgeben, in einer echten scrollbaren Liste. Ein Klick wählt die Quest und rahmt sie ein, ein Rechtsklick öffnet ihren Bogen, Umschalt+Klick setzt sie als Link. Eine Suche über Journal und Liste findet deine Quests nach Titel, Ziel oder Zone, ohne auf Groß- und Kleinschreibung oder Akzente zu achten, und Esc löscht sie."
           ]
@@ -426,7 +427,7 @@
             "Ja, mit Wanderer Professions. Der Atlas und die Minikarte zeigen die Kräuter und Erzadern deiner Berufe: Kräuter für Kräuterkundige, Adern für Bergleute, beides für beides und nichts ohne einen der Berufe. Fahre über einen Ort für seinen Namen und die verlangte Fertigkeit; Orte, die dein Rang noch nicht sammeln kann, sind ausgegraut. Ein Schalter, Sammelorte anzeigen, schaltet sie für jeden Charakter aus. Umschalt+Klick auf einen Ort für seinen Kartenlink, Strg+Klick macht ihn zu einem Schritt.",
             "Die Minikarte lügt dabei nicht. Jeder Ort hat einen Zustand: möglich, ein kleiner blasser Punkt; bestätigt, wenn du oder einer deiner Charaktere dort gesammelt hat, mit dem echten Symbol; gesammelt, eine Weile ausgeblendet; leer gesehen, wenn du direkt davor standest und das Spiel nichts anbot, einige Minuten blasser. Sie liest nur, was das Spiel zeigt, und ändert nie eine Spieleinstellung.",
             "Sammeln lehrt die Karte. Ein gesammeltes Kraut oder eine Ader bestätigt den nächsten bekannten Ort oder fügt einen neuen hinzu, so findet man Orte, die nur Forever hat, beim Spielen. Was gelernt wird, gehört zum Account, denn die Welt ist geteilt. Dein Pfeil bleibt frei: keine Markierung in einem Kreis um die Mitte der Minikarte, und ein Ort, der näher als 30 Meter liegt, blendet aus, damit der Aufspür-Punkt des Spiels sichtbar bleibt. Es werden nur die nächsten Orte gezeichnet, und die Minikarte sagt, wenn es mehr gibt.",
-            "Im Atlas färben sich Zonen mit vielen Sammelorten in ein sanftes Grün, bestätigte Orte sind deutlich zu sehen, gesammelte oder leere blass. Ein Knopf Sammeltour (oder /wmaps tour) legt von deinem Standort aus eine Runde durch die Orte der Zone, die bestätigten zuerst, als deine Route mit ihrem Pfeil. Er fragt nach, bevor er eine Route ersetzt, der du folgst, und derselbe Knopf beendet sie. Die Größe des freien Kreises, die Ausblendedistanz, die Zahl der Orte und die Zeit der Ausblendung nach dem Sammeln stehen in den Einstellungen."
+            "Im Atlas sind bestätigte Orte deutlich zu sehen, gesammelte oder leere blass. Ein Knopf Sammeltour (oder /wmaps tour) legt von deinem Standort aus eine Runde durch die Orte der Zone, die bestätigten zuerst, als deine Route mit ihrem Pfeil. Er fragt nach, bevor er eine Route ersetzt, der du folgst, und derselbe Knopf beendet sie. Die Größe des freien Kreises, die Ausblendedistanz, die Zahl der Orte und die Zeit der Ausblendung nach dem Sammeln stehen in den Einstellungen."
           ]
         },
         {

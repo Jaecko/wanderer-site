@@ -31,7 +31,8 @@
           "h2": "Come trovare velocemente un oggetto?",
           "paragraphs": [
             "Una ricerca per nome o per tipo fa passare in secondo piano ciò che non corrisponde, e dice quanti ne portano gli altri tuoi personaggi. Conosce anche i livelli (>40, 30-40), le qualità, BoE, gli slot di equipaggiamento, ! per «senza» e | per «o». Il livello dell'oggetto appare nell'angolo del tuo equipaggiamento, «BoE» su ciò che si vincola quando lo indossi, la freccia verde di Wanderer indica ciò che è migliore per come giochi, una piccola moneta segnala le cianfrusaglie e un segno di missione gli oggetti che una missione ti chiede di portare.",
-            "Sopra qualsiasi oggetto, un elenco dice quali tuoi personaggi lo portano, nelle borse e in banca. Quando le borse sono quasi piene, i posti liberi indicano le cose meno preziose che porti."
+            "Sopra qualsiasi oggetto, un elenco dice quali tuoi personaggi lo portano, nelle borse e in banca. Quando le borse sono quasi piene, i posti liberi indicano le cose meno preziose che porti.",
+            "Ogni oggetto di missione dice a cosa serve ancora: «?» per una missione del tuo diario, «!» per una missione non ancora accettata, una spunta verde quando le sue missioni sono alle spalle, riuniti allora nella loro sezione, Missioni concluse. Un oggetto ricevuto da usare per una missione resta con loro e non viene mai venduto a un mercante. Le missioni future e concluse richiedono Wanderer Quests."
           ]
         },
         {
@@ -109,7 +110,7 @@
         "description": "Wanderer Auction, addon gratuito per WoW Forever: vendi e segui in una finestra, un prezzo giusto, mai sotto un mercante, una lista della spesa."
       },
       "h1": "La casa d'aste in un'unica finestra tranquilla, mai sotto il prezzo del mercante",
-      "lead": "Wanderer Auction è un'estensione gratuita di Wanderer per World of Warcraft Forever. Porta la casa d'aste del gioco in un'unica finestra di Wanderer, per vendere, cercare, seguire le tue vendite e leggere i prezzi degli ultimi giorni, e ti porta con un clic alla finestra del gioco per comprare. Aggiunge una lista della spesa che puoi aprire ovunque. Una regola sopra tutte: non vendi mai per meno di quanto ti darebbe un mercante.",
+      "lead": "Wanderer Auction è un'estensione gratuita di Wanderer per World of Warcraft Forever. Porta la casa d'aste del gioco in un'unica finestra di Wanderer, per vendere, cercare, comprare, seguire le tue vendite e leggere i prezzi degli ultimi giorni. Aggiunge una lista della spesa che puoi aprire ovunque. Una regola sopra tutte: non vendi mai per meno di quanto ti darebbe un mercante.",
       "sections": [
         {
           "id": "sell",
@@ -133,7 +134,7 @@
           "h2": "Come cercare e comprare alla casa d'aste?",
           "paragraphs": [
             "Cerca per nome nelle categorie del gioco, con rarità, livelli, solo oggetti utilizzabili e i tuoi preferiti; le tue ultime ricerche ti aspettano sotto il campo di ricerca. Un prezzo appare in verde quando è ben sotto il suo prezzo abituale, in rosso quando è ben sopra.",
-            "Comprare, confermare una vendita e annullare si fanno nella finestra della casa d'aste del gioco, perché WoW Forever li rifiuta a un addon. I pulsanti di Wanderer ti portano direttamente lì, con l'oggetto come collegamento in chat, e niente fallisce in silenzio. Mettere in vendita si fa sempre da Wanderer. /wauction buy dice a che punto sei, e /wauction buy retry riprova una volta da Wanderer."
+            "Scegli quanti: il totale appare sotto il numero, e un solo pulsante dice il prezzo e compra al tuo clic. Una domanda arriva solo se il prezzo è salito nel frattempo o supera il doppio di quello abituale. Le offerte vengono sempre confermate prima. Se il gioco rifiuta un acquisto da Wanderer, subentra la sua finestra fino al tuo prossimo /reload, con l'oggetto come collegamento in chat, e niente fallisce in silenzio."
           ]
         },
         {
@@ -150,7 +151,7 @@
           "paragraphs": [
             "Sì, con la scheda Equipaggiamento. Legge tutta la casa d'aste in una volta, cosa che il gioco permette ogni 15 minuti, e mostra la scheda del tuo personaggio con, per ogni posto, il pezzo che vale la pena comprare: il miglior rapporto qualità prezzo o il guadagno maggiore, scegli tu, per ciò che giochi (la stessa scelta dei suggerimenti di Wanderer). Un posto mostra il guadagno sulla sua icona e il prezzo sotto, o dice perché non ne ha.",
             "Fai clic su un posto per vedere il pezzo, ciò che sostituisce, quanto costa una volta che un mercante riprende il vecchio, e le altre scelte. Il puntatore su un pezzo lo fa indossare al tuo personaggio. Puoi limitarti a ciò che paghi con l'oro che porti, o fissare un prezzo massimo. Un pezzo con variante (dell'Orso, dell'Aquila...) è nominato con essa e ha il suo prezzo. I risultati restano dopo la chiusura della finestra o un ricaricamento.",
-            "Per comprarlo, il pulsante ti dà il pezzo come link in chat: Maiusc+clic sul link e il gioco lo cerca nella propria finestra della casa d'aste, dove lo compri tu.",
+            "Per comprarlo, il pulsante apre il pezzo nella scheda Compra, con la sua asta già scelta. Una volta comprato, proprio quel pezzo lascia la tua scheda.",
             "Un personaggio mostrato in 3D, sulla scheda o tra l'equipaggiamento della casa d'aste, non traspare più attraverso una finestra davanti a lui: si ritira finché la finestra lo copre e torna quando lo libera."
           ]
         },
@@ -158,7 +159,7 @@
           "id": "follow",
           "h2": "Come seguire le mie aste e offerte?",
           "paragraphs": [
-            "La scheda In corso riunisce le tue vendite e le tue offerte: più economico altrove, il più economico, venduto e in arrivo per posta, offerta superata. Ogni riga ti porta alla finestra del gioco per annullare, rilanciare o comprare subito. «Riprendi le superate» raccoglie in una scheda le aste che conviene rimettere in vendita, con il deposito perso indicato prima."
+            "La scheda In corso riunisce le tue vendite e le tue offerte: più economico altrove, il più economico, venduto e in arrivo per posta, offerta superata. In ogni riga puoi annullare o rilanciare, dopo una conferma, o comprare subito con un clic. «Riprendi le superate» raccoglie in una scheda le aste che conviene rimettere in vendita, con il deposito perso indicato prima."
           ]
         },
         {
@@ -193,7 +194,7 @@
         },
         {
           "q": "Wanderer Auction compra o vende qualcosa da solo?",
-          "a": "No. Ogni vendita richiede un tuo gesto, e acquisti, offerte e annullamenti li fai tu, nella finestra del gioco. Da un mercante, nulla viene comprato se non clicchi +N o non attivi l'acquisto all'arrivo, con un limite per visita."
+          "a": "No. Ogni vendita, acquisto, offerta o annullamento richiede il tuo clic. Da un mercante, nulla viene comprato se non clicchi +N o non attivi l'acquisto all'arrivo, con un limite per visita."
         },
         {
           "q": "E se scrivo un prezzo sbagliato per errore?",
@@ -216,8 +217,8 @@
           "a": "La lista appartiene a ogni personaggio. I prezzi che hai visto sono condivisi da tutti."
         },
         {
-          "q": "Perché si compra nella finestra del gioco?",
-          "a": "Perché WoW Forever rifiuta a un addon l'acquisto, la conferma di una vendita e l'annullamento, quindi Wanderer non li tenta più. I suoi pulsanti ti portano direttamente alla finestra della casa d'aste del gioco, con l'oggetto come collegamento in chat, e niente fallisce in silenzio. Mettere in vendita si fa sempre da Wanderer. /wauction buy retry riprova una volta da Wanderer."
+          "q": "Si può comprare senza lasciare la finestra di Wanderer?",
+          "a": "Sì. Comprare, fare offerte, annullare e confermare una vendita si fanno nella finestra di Wanderer, ogni volta al tuo clic. Se il gioco rifiuta qualcosa, Wanderer lo dice e ti porta alla finestra della casa d'aste del gioco, con l'oggetto come collegamento in chat, fino al tuo prossimo /reload. /wauction buy dice a che punto sei, e /wauction buy retry riprova subito."
         }
       ]
     },
@@ -406,7 +407,7 @@
           "h2": "La mappa può mostrare dove sono i miei obiettivi delle missioni?",
           "paragraphs": [
             "Sì, con Wanderer Quests installato. Nell'Atlante, ogni obiettivo è una zona blu attorno al punto in cui si trovano le creature e gli oggetti, secondo i dati di pfQuest, con un contorno proprio perché le missioni che si sovrappongono restino distinte. Ciò che è fatto scompare, e una missione finita mostra chi la riceve. Ogni creatura o oggetto richiesto ha la sua zona, dove si trova davvero: quattro creature in quattro luoghi fanno quattro zone, e la zona sotto il mouse nomina ciò che c'è.",
-            "Un clic su una zona mette la missione in cima alla tua lista di Wanderer Quests, e i suoi obiettivi si leggono nel pannello laterale. L'Atlante mostra l'area di missione propria del gioco per ogni missione non conclusa della mappa, e quella che segui o scegli risalta in un secondo strato, più marcato. Le zone calcolate dai dati delle missioni sostituiscono solo le missioni che il gioco non colloca su questa mappa, mai entrambe insieme. Passa sopra un'area o cliccala e il gioco dice di quale missione si tratta. Le posizioni vengono da dati pubblici, quindi Forever può aver spostato alcune creature.",
+            "Un clic su una zona mette la missione in cima alla tua lista di Wanderer Quests, e i suoi obiettivi si leggono nel pannello laterale. L'Atlante mostra l'area di missione propria del gioco per ogni missione non conclusa della mappa, e quella che segui o scegli risalta in un secondo strato, più marcato. Le zone calcolate dai dati delle missioni sostituiscono solo le missioni che il gioco non colloca su questa mappa, mai entrambe insieme. L'area ha esattamente la forma che le dà il gioco, isole comprese, e una missione collocata senza area mostra solo il suo segno. Passa sopra un'area o cliccala e il gioco dice di quale missione si tratta. Le posizioni vengono da dati pubblici, quindi Forever può aver spostato alcune creature.",
             "Una missione scelta nell'Atlante apre la sua scheda di Wanderer Quests accanto, tutto ciò che dice, chiede e dà, e il pannello tiene il suo elenco con la missione illuminata d'oro. La missione che segui resta scelta sulla sua mappa finché nient'altro lo è, una casella accanto a ogni missione la segue nei tuoi obiettivi o la lascia, e un clic destro propone di andarci, condividerla o abbandonarla, dopo conferma.",
             "L'elenco Su questa mappa del pannello laterale si legge come il diario: le stesse righe, il livello colorato per difficoltà, obiettivi fatti su totale, Fallita in rosso, una casella per seguire la missione e un'icona su quella da consegnare, in un vero elenco scorrevole. Un clic sceglie la missione e la inquadra, un clic destro apre la sua scheda, Maiusc+clic la mette come collegamento. Una ricerca sopra il diario e questo elenco trova le tue missioni per titolo, obiettivo o zona, senza badare a maiuscole e accenti, ed Esc la cancella."
           ]
@@ -426,7 +427,7 @@
             "Sì, con Wanderer Professions. L'Atlante e la minimappa mostrano le erbe e i filoni dei tuoi mestieri: erbe per un erborista, filoni per un minatore, entrambi per chi ha entrambi, e niente senza nessuno dei due. Passa sopra un luogo per il suo nome e l'abilità richiesta; quelli che il tuo grado non può ancora raccogliere sono in grigio. Un solo interruttore, Mostra i luoghi di raccolta, li spegne per ogni personaggio. Maiusc+clic su un luogo per il suo collegamento di mappa, Ctrl+clic per farne una tappa.",
             "La minimappa non mente su di essi. Ogni luogo ha uno stato: possibile, un piccolo punto pallido; confermato, quando tu o uno dei tuoi personaggi avete raccolto lì, con la vera icona; raccolto, nascosto per un po'; visto vuoto, quando eri proprio davanti e il gioco non offriva nulla, più pallido per qualche minuto. Legge solo ciò che il gioco mostra e non cambia mai un'impostazione del gioco.",
             "Raccogliere insegna alla mappa. Un'erba o un filone raccolti confermano il luogo noto più vicino o ne aggiungono uno nuovo, così i luoghi che solo Forever possiede si scoprono giocando. Ciò che si impara appartiene all'account, perché il mondo è condiviso. La tua freccia resta libera: nessun segno in un cerchio attorno al centro della minimappa, e un luogo a meno di 30 metri svanisce per lasciar vedere il punto di tracciamento del gioco. Si disegnano solo i luoghi più vicini, e la minimappa dice quando ce ne sono altri.",
-            "Nell'Atlante, le zone ricche di luoghi di raccolta prendono un verde tenue, i luoghi confermati si vedono chiaramente e quelli raccolti o vuoti sbiadiscono. Un pulsante Giro di raccolta (o /wmaps tour) traccia un anello tra i luoghi della zona da dove ti trovi, i confermati per primi, come tuo percorso con la sua freccia. Chiede prima di sostituire un percorso che segui, e lo stesso pulsante lo termina. La dimensione del cerchio libero, la distanza di dissolvenza, il numero di luoghi e il tempo di occultamento dopo la raccolta sono nelle impostazioni."
+            "Nell'Atlante, i luoghi confermati si vedono chiaramente e quelli raccolti o vuoti sbiadiscono. Un pulsante Giro di raccolta (o /wmaps tour) traccia un anello tra i luoghi della zona da dove ti trovi, i confermati per primi, come tuo percorso con la sua freccia. Chiede prima di sostituire un percorso che segui, e lo stesso pulsante lo termina. La dimensione del cerchio libero, la distanza di dissolvenza, il numero di luoghi e il tempo di occultamento dopo la raccolta sono nelle impostazioni."
           ]
         },
         {

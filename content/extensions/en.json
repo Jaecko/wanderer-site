@@ -31,7 +31,8 @@
           "h2": "How do I find an item quickly?",
           "paragraphs": [
             "A search by name or by kind lets what does not match step back, and says how many your other characters carry. It also knows levels (>40, 30-40), qualities, BoE, equip slots, ! for without and | for or. The item level shows in the corner of your gear, \"BoE\" on gear that binds when equipped, Wanderer's green arrow marks what is better for the way you play, a small coin marks the junk, and a quest sign the items a quest asks you to carry.",
-            "Over any item, a list says which of your characters carry it, in their bags and in their bank. When your bags are nearly full, the free slots name the cheapest things you carry."
+            "Over any item, a list says which of your characters carry it, in their bags and in their bank. When your bags are nearly full, the free slots name the cheapest things you carry.",
+            "Each quest item says what it is still for: \"?\" for a quest of your journal, \"!\" for a quest you have not taken yet, a green check once its quests are behind you, gathered in their own section, Finished quests. An item you were given to use for a quest stays with them, never sold to a merchant. Quests to come and finished ones need Wanderer Quests."
           ]
         },
         {
@@ -109,7 +110,7 @@
         "description": "Wanderer Auction, a free WoW Forever addon: sell and follow in one window, a fair price offered, never below a merchant, a shopping list."
       },
       "h1": "The auction house in one quiet window, never below a merchant",
-      "lead": "Wanderer Auction is a free extension of Wanderer for World of Warcraft Forever. It brings the game's own auction house into a single Wanderer window, to sell, search, follow your sales and read the prices of the last days, and takes you in one click to the game's window to buy. It adds a shopping list you can open anywhere. One rule above all: you never sell for less than a merchant would give you.",
+      "lead": "Wanderer Auction is a free extension of Wanderer for World of Warcraft Forever. It brings the game's own auction house into a single Wanderer window, to sell, search, buy, follow your sales and read the prices of the last days. It adds a shopping list you can open anywhere. One rule above all: you never sell for less than a merchant would give you.",
       "sections": [
         {
           "id": "sell",
@@ -133,7 +134,7 @@
           "h2": "How do I search and buy?",
           "paragraphs": [
             "Search by name within the game's categories, with rarity, levels, usable items only and your favorites; your last searches wait under the search box. A price shows in green when it is well under its usual price, in red when well over.",
-            "Buying, confirming a sale and canceling are done in the game's Auction House window, because WoW Forever refuses them to an addon. Wanderer's buttons take you straight there, with the item as a link in the chat, and nothing fails silently. Putting an item up for sale is still done from Wanderer. /wauction buy tells where things stand, and /wauction buy retry tries once more from Wanderer."
+            "Choose how many: the total shows under the number, and one button says the price and buys on your click. A question comes only when the price went up meanwhile or is over twice the usual one. Bids are always asked first. Should the game refuse a purchase from Wanderer, its own window takes over until your next /reload, with the item as a link in the chat, and nothing fails silently."
           ]
         },
         {
@@ -150,7 +151,7 @@
           "paragraphs": [
             "Yes, with the Gear tab. It reads the whole auction house at once, which the game allows every 15 minutes, and shows your character's sheet with, for each place, the piece worth buying: the best value or the biggest gain, your choice, for what you play (the same choice as Wanderer's tooltips). A place shows the gain on its icon and the price below, or says why it has none.",
             "Click a place to see the piece, what it replaces, what it costs once a merchant takes back the old one, and the other choices. The pointer over a piece dresses your character in it. You can keep to what you can pay with the gold you carry, or set a price ceiling. A piece with a variant (of the Bear, of the Eagle...) is named with it and has its own price. The results stay after you close the window or reload.",
-            "To buy it, the button gives you the piece as a link in the chat: Shift+click it and the game looks it up in its own auction house window, where you buy it yourself.",
+            "To buy it, the button opens the piece on the Buy tab, its auction already chosen. Once bought, that very piece leaves your sheet.",
             "A character shown in 3D, on the sheet or among the auction house's gear, no longer shows through a window in front of it: it steps away while the window covers it and comes back when it is uncovered."
           ]
         },
@@ -158,7 +159,7 @@
           "id": "follow",
           "h2": "How do I follow my auctions and bids?",
           "paragraphs": [
-            "The Following tab gathers your sales and your bids: cheaper elsewhere, the cheapest, sold and on its way by mail, outbid. Each row takes you to the game's window to cancel, bid again or buy out. Take back the undercut gathers the auctions worth reposting in one card, the deposit lost said first."
+            "The Following tab gathers your sales and your bids: cheaper elsewhere, the cheapest, sold and on its way by mail, outbid. Each row lets you cancel or bid again, asked first, or buy out on a click. Take back the undercut gathers the auctions worth reposting in one card, the deposit lost said first."
           ]
         },
         {
@@ -193,7 +194,7 @@
         },
         {
           "q": "Does Wanderer Auction buy or sell anything by itself?",
-          "a": "No. Every sale needs your gesture, and purchases, bids and cancellations are made by you, in the game's window. At a merchant nothing is bought unless you click +N or turn on buying on arrival, capped per visit."
+          "a": "No. Every sale, purchase, bid and cancellation needs your click. At a merchant nothing is bought unless you click +N or turn on buying on arrival, capped per visit."
         },
         {
           "q": "What if I type a wrong price by mistake?",
@@ -216,8 +217,8 @@
           "a": "The list belongs to each character. The prices you have seen are shared by all of them."
         },
         {
-          "q": "Why do I buy in the game's window?",
-          "a": "Because WoW Forever refuses buying, confirming a sale and canceling to an addon, so Wanderer no longer tries them. Its buttons take you straight to the game's Auction House window, with the item as a link in the chat, and nothing fails silently. Putting an item up for sale is still done from Wanderer. /wauction buy retry tries once more from Wanderer."
+          "q": "Can I buy without leaving Wanderer's window?",
+          "a": "Yes. Buying, bidding, canceling and confirming a sale are done in Wanderer's window, each on your click. If the game refuses one of them, Wanderer says so and takes you to the game's Auction House window, with the item as a link in the chat, until your next /reload. /wauction buy tells where things stand, and /wauction buy retry tries again at once."
         }
       ]
     },
@@ -406,7 +407,7 @@
           "h2": "Can the map show where my quest objectives are?",
           "paragraphs": [
             "Yes, with Wanderer Quests installed. In the Atlas, each objective is a blue zone around where the creatures and objects stand, from pfQuest data, with its own outline so that quests that overlap stay apart. What is done goes away, and a finished quest shows who takes it back. Each creature or object asked has its own zone, where it really stands: four creatures in four places make four zones, and the zone under the mouse names what is there.",
-            "A click on a zone puts the quest in front of your Wanderer Quests list, and its objectives can be read in the side panel. The Atlas shows the game's own quest area for every unfinished quest of the map, and the one you follow or choose stands out in a second, stronger layer. The zones worked out from the quest data only stand in for the quests the game does not place on this map, never both. Hover or click an area and the game says which quest it is. Positions come from public data, so Forever may have moved some creatures.",
+            "A click on a zone puts the quest in front of your Wanderer Quests list, and its objectives can be read in the side panel. The Atlas shows the game's own quest area for every unfinished quest of the map, and the one you follow or choose stands out in a second, stronger layer. The zones worked out from the quest data only stand in for the quests the game does not place on this map, never both. The area has the very shape the game gives it, islands included, and a quest placed without an area shows only its mark. Hover or click an area and the game says which quest it is. Positions come from public data, so Forever may have moved some creatures.",
             "A quest you choose in the Atlas opens its Wanderer Quests sheet beside it, all it says, asks and gives, and the panel keeps its list with the quest lit in gold. The quest you follow stays chosen on its map whenever nothing else is, a box beside each quest follows it in your objectives or lets it go, and a right click offers to go there, share it or abandon it, asked first.",
             "The On this map list of the side panel reads like the journal: the same lines, the level colored by difficulty, objectives done over total, Failed in red, a box to follow the quest and an icon on the one to hand in, in a real scrolling list. A click chooses and frames the quest, a right click opens its sheet, Shift+click links it. A search above the journal and this list finds your quests by title, objective or zone, ignoring capitals and accents, and Escape clears it."
           ]
@@ -426,7 +427,7 @@
             "Yes, with Wanderer Professions. The Atlas and the minimap show the herbs and veins of your trades: herbs for an herbalist, veins for a miner, both for both, and nothing without either trade. Hover a spot for its name and the skill it asks; the ones your rank cannot gather yet are grayed. One switch, Show gathering spots, turns them off for each character. Shift+click a spot for its map link, Ctrl+click to make it a step.",
             "The minimap does not lie about them. Each place has a state: possible, a small pale dot; confirmed, when you or one of your characters gathered there, with the real icon; gathered, hidden for a while; seen empty, when you stood right in front of it and the game offered nothing, paler for a few minutes. It only reads what the game shows and never changes a game setting.",
             "Gathering teaches the map. An herb or a vein you gather confirms the nearest known place or adds a new one, so the places only Forever has are found by playing. What is learned belongs to the account, since the world is shared. Your arrow stays clear: no mark in a circle around the middle of the minimap, and a spot closer than 30 yards fades so the game's own tracking dot shows. Only the nearest spots are drawn, and the minimap says when there are more.",
-            "In the Atlas, zones rich in gathering spots take a soft green, confirmed places show clearly and gathered or empty ones pale. A Gathering tour button (or /wmaps tour) lays a loop through the zone's places from where you stand, the confirmed ones first, as your route with its arrow. It asks before replacing a route you follow, and the same button ends it. The size of the clear circle, the fade distance, the number of spots and the time hidden after gathering are in the settings."
+            "In the Atlas, confirmed places show clearly and gathered or empty ones pale. A Gathering tour button (or /wmaps tour) lays a loop through the zone's places from where you stand, the confirmed ones first, as your route with its arrow. It asks before replacing a route you follow, and the same button ends it. The size of the clear circle, the fade distance, the number of spots and the time hidden after gathering are in the settings."
           ]
         },
         {

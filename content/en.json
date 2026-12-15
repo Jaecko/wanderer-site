@@ -80,8 +80,8 @@
       "h2": "Can my unit frames and health bars look clean in WoW Forever?",
       "paragraphs": [
         "Your frame, your target, your group, your bosses and their cast bars take Wanderer's look: a square portrait with your level and rest, health and power beside it at exactly its height, the cast bar beneath. The game's code, its values and its Edit Mode sizes stay untouched, and three other looks are one choice away.",
-        "If you wish, a soft band shows what your damage over time will still deal, with a skull that fills as it covers what is left, and a deep green band what your heals over time will still heal. In a fight, a monster's health bar says who it is after: green when it is on you, yellow when you are losing it or about to take it, red when it is on someone else. A monster or an ally marked with a raid symbol always shows its health bar over its head.",
-        "A monster that fights nobody of yours, taken by another player, stays grey: the threat colors are only for your fights and your group's."
+        "If you wish, a soft band shows what your damage over time will still deal, with a skull that fills as it covers what is left, and a deep green band what your heals over time will still heal. In a group fight, a small numbered frame over your target (and your focus) shows your share of its threat, and your lead over the next player when you hold it. A monster or an ally marked with a raid symbol always shows its health bar over its head.",
+        "Alone against a monster, the game shows no such frame, since all the threat is yours. A monster taken by another player stays grey: that is the game's own color, not one of Wanderer's."
       ],
       "image": {
         "file": "frames",

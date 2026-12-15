@@ -80,8 +80,8 @@
       "h2": "Können meine Einheitenfenster und Lebensleisten in WoW Forever klar aussehen?",
       "paragraphs": [
         "Dein Fenster, dein Ziel, deine Gruppe, deine Bosse und ihre Zauberleisten bekommen den Stil von Wanderer: ein quadratisches Porträt mit deiner Stufe und deiner Erholung, Gesundheit und Kraft daneben in genau seiner Höhe, die Zauberleiste darunter. Der Code des Spiels, seine Werte und die Größen aus dem Bearbeitungsmodus bleiben unberührt, und drei andere Ansichten sind nur eine Wahl entfernt.",
-        "Auf Wunsch zeigt ein sanftes Band, was deine regelmäßigen Schadenseffekte noch anrichten werden, mit einem Schädel, der sich füllt, wenn sie den Rest abdecken, und ein tiefgrünes Band, was deine regelmäßigen Heilungen noch heilen werden. Im Kampf zeigt die Lebensleiste eines Monsters, wen es angreift: grün, wenn es auf dir ist, gelb, wenn du es verlierst oder gleich ziehst, rot, wenn es auf jemand anderem ist. Ein Monster oder ein Verbündeter mit einer Schlachtzugsmarkierung zeigt seine Lebensleiste immer über dem Kopf.",
-        "Ein Monster, das gegen niemanden von euch kämpft, weil ein anderer Spieler es genommen hat, bleibt grau: Die Bedrohungsfarben gelten nur für deine Kämpfe und die deiner Gruppe."
+        "Auf Wunsch zeigt ein sanftes Band, was deine regelmäßigen Schadenseffekte noch anrichten werden, mit einem Schädel, der sich füllt, wenn sie den Rest abdecken, und ein tiefgrünes Band, was deine regelmäßigen Heilungen noch heilen werden. Im Gruppenkampf zeigt ein kleiner Zahlenrahmen über deinem Ziel (und deinem Fokus) deinen Anteil an seiner Bedrohung und deinen Vorsprung vor dem Nächsten, wenn du sie hältst. Ein Monster oder ein Verbündeter mit einer Schlachtzugsmarkierung zeigt seine Lebensleiste immer über dem Kopf.",
+        "Allein gegen ein Monster zeigt das Spiel diesen Rahmen nicht, denn die ganze Bedrohung liegt bei dir. Ein Monster, das ein anderer Spieler genommen hat, bleibt grau: Das ist die Farbe des Spiels selbst, keine von Wanderer."
       ],
       "image": {
         "file": "frames",

@@ -80,8 +80,8 @@
       "h2": "¿Pueden verse limpios mis marcos de unidad y barras de salud en WoW Forever?",
       "paragraphs": [
         "Tu marco, tu objetivo, tu grupo, tus jefes y sus barras de lanzamiento adoptan el aspecto de Wanderer: un retrato cuadrado con tu nivel y tu descanso, la salud y el poder a su lado exactamente a su altura, la barra de lanzamiento debajo. El código del juego, sus valores y los tamaños del Modo de edición no se tocan, y otros tres aspectos están a una elección.",
-        "Si quieres, una franja suave muestra el daño que tus efectos periódicos aún van a infligir, con una calavera que se llena a medida que cubre lo que queda, y una franja verde oscuro lo que tus sanaciones periódicas aún van a curar. En combate, la barra de vida de un monstruo dice a quién va: verde cuando está sobre ti, amarillo cuando lo pierdes o vas a tomarlo, rojo cuando está sobre otro. Un monstruo o un aliado marcado con un símbolo de banda siempre muestra su barra de vida sobre la cabeza.",
-        "Un monstruo que no lucha contra nadie de los tuyos, porque lo tiene otro jugador, se queda gris: los colores de amenaza son solo para tus combates y los de tu grupo."
+        "Si quieres, una franja suave muestra el daño que tus efectos periódicos aún van a infligir, con una calavera que se llena a medida que cubre lo que queda, y una franja verde oscuro lo que tus sanaciones periódicas aún van a curar. En combate de grupo, un pequeño marco con cifras sobre tu objetivo (y tu foco) muestra tu parte de su amenaza y tu ventaja sobre el siguiente cuando la tienes. Un monstruo o un aliado marcado con un símbolo de banda siempre muestra su barra de vida sobre la cabeza.",
+        "Solo ante un monstruo, el juego no muestra ese marco: toda la amenaza es tuya. Un monstruo que tiene otro jugador se queda gris: es el color del propio juego, no uno de Wanderer."
       ],
       "image": {
         "file": "frames",

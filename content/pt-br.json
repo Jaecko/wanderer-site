@@ -80,8 +80,8 @@
       "h2": "Meus quadros de unidade e barras de vida podem ficar limpos no WoW Forever?",
       "paragraphs": [
         "Seu quadro, seu alvo, seu grupo, os chefes e as barras de lançamento deles ganham o visual do Wanderer: um retrato quadrado com seu nível e seu descanso, vida e poder ao lado, exatamente na mesma altura, a barra de lançamento embaixo. O código do jogo, seus valores e os tamanhos do Modo de Edição ficam intactos, e três outros visuais estão a uma escolha de distância.",
-        "Se quiser, uma faixa suave mostra o que seu dano ao longo do tempo ainda vai causar, com uma caveira que se enche quando ele cobre o que resta, e uma faixa verde escura o que suas curas ao longo do tempo ainda vão curar. Em combate, a barra de vida de um monstro diz quem ele ataca: verde quando está em você, amarelo quando você está perdendo ou vai tomá-lo, vermelho quando está em outro. Um monstro ou aliado marcado com um símbolo de raide sempre mostra a barra de vida sobre a cabeça.",
-        "Um monstro que não luta contra ninguém do seu lado, porque outro jogador o pegou, fica cinza: as cores de ameaça valem só para os seus combates e os do seu grupo."
+        "Se quiser, uma faixa suave mostra o que seu dano ao longo do tempo ainda vai causar, com uma caveira que se enche quando ele cobre o que resta, e uma faixa verde escura o que suas curas ao longo do tempo ainda vão curar. Em combate de grupo, uma pequena moldura com números sobre o alvo (e o foco) mostra a sua parte da ameaça dele e a sua vantagem sobre o seguinte quando você a mantém. Um monstro ou aliado marcado com um símbolo de raide sempre mostra a barra de vida sobre a cabeça.",
+        "Sozinho contra um monstro, o jogo não mostra essa moldura: toda a ameaça é sua. Um monstro que outro jogador pegou fica cinza: é a cor do próprio jogo, não uma cor do Wanderer."
       ],
       "image": {
         "file": "frames",

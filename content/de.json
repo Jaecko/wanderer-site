@@ -68,6 +68,7 @@
       "h2": "Können Quests und Dialoge wie ruhige Filmszenen ablaufen?",
       "paragraphs": [
         "Sprich eine Figur an: Die Oberfläche verblasst, die Kamera kommt näher, und ihre Worte erscheinen Seite für Seite in einem Feld am unteren Bildschirmrand. Elite- und Gruppenquests werden genannt, bevor du annimmst, Belohnungen zeigen ihre Seltenheit, und die, die beim Händler am meisten bringt, trägt eine Münze.",
+        "Die Szene lässt dir die Wahl: Eine Belohnung wählst du in zwei Schritten, und eine zu schnell gedrückte Leertaste bezahlt nie eine Quest, die Gold kostet. Quests, die neu in Forever sind, tragen nach ihrem Titel eine kleine goldene Unendlichkeitsschleife, in den Listen, im Fenster, auf dem Blatt und in den Szenen.",
         "Leertaste geht weiter, 1 bis 9 wählt, das Mausrad blättert zurück zum Gesagten. Bücher, Tafeln und Briefe öffnen sich in einem Lesefenster, das sich deine Seite merkt. Halte Umschalt gedrückt, und du bekommst das Fenster des Spiels, wann immer du willst. Bereits gelesene Antworten erscheinen gedämpft, nie versteckt, und das Feld steht, wo du willst, sein Hintergrund so hell oder dunkel, wie du magst."
       ],
       "image": {
@@ -79,9 +80,9 @@
       "id": "frames",
       "h2": "Können meine Einheitenfenster und Lebensleisten in WoW Forever klar aussehen?",
       "paragraphs": [
-        "Dein Fenster, dein Ziel, deine Gruppe, deine Bosse und ihre Zauberleisten bekommen den Stil von Wanderer: ein quadratisches Porträt mit deiner Stufe und deiner Erholung, Gesundheit und Kraft daneben in genau seiner Höhe, die Zauberleiste darunter. Der Code des Spiels, seine Werte und die Größen aus dem Bearbeitungsmodus bleiben unberührt, und drei andere Ansichten sind nur eine Wahl entfernt.",
+        "Dein Fenster, dein Ziel, deine Gruppe, deine Bosse und ihre Zauberleisten bekommen den Stil von Wanderer: ein quadratisches Porträt mit deiner Stufe und deiner Erholung, Gesundheit und Kraft daneben in genau seiner Höhe, die Zauberleiste darunter. Der Code des Spiels, seine Werte und die Größen aus dem Bearbeitungsmodus bleiben unberührt, und der Stil ist deine Wahl: Tintenlinien, feine Leisten auf den eigenen Rahmen des Spiels, die klassischen Leisten von 2004 oder das Aussehen des Spiels unberührt.",
         "Auf Wunsch zeigt ein sanftes Band, was deine regelmäßigen Schadenseffekte noch anrichten werden, mit einem Schädel, der sich füllt, wenn sie den Rest abdecken, und ein tiefgrünes Band, was deine regelmäßigen Heilungen noch heilen werden. Eine schmale Leiste ganz oben an der Lebensleiste deines Ziels (und deines Fokus) zeigt die Bedrohung den ganzen Kampf über, allein wie in der Gruppe: deinen Anteil gegenüber dem, den das Monster angreift, oder deinen Vorsprung vor dem Nächsten, wenn du es bist. Ein Monster oder ein Verbündeter mit einer Schlachtzugsmarkierung zeigt seine Lebensleiste immer über dem Kopf. Und eine Kreatur, eine Wache oder ein Spieler der Gegenseite im PvP trägt dort das eigene Wappen: So weißt du, bevor du zuschlägst, dass du selbst ins PvP kämst. Deine eigene Seite trägt keines.",
-        "Nur die Bedrohungsleiste bekommt eine Farbe, für einen Tank umgekehrt, und du kannst sie verschieben. Ein Monster, das ein anderer Spieler genommen hat, bleibt grau: Das ist die Farbe des Spiels selbst, keine von Wanderer."
+        "Nur die Bedrohungsleiste bekommt eine Farbe, für einen Tank umgekehrt, und du kannst sie verschieben. Wenn du magst, zeigt eine kleine Liste im Kampf die Monster, die dich auf ihrer Bedrohungsliste haben, jedes mit deinem Anteil gegenüber dem, der sie hält (zunächst aus). Ein Monster, das ein anderer Spieler genommen hat, bleibt grau: Das ist die Farbe des Spiels selbst, keine von Wanderer."
       ],
       "image": {
         "file": "frames",
@@ -93,7 +94,7 @@
       "h2": "Können die Zauber und Stärkungen meiner Klasse unter meinem Rahmen erscheinen?",
       "paragraphs": [
         "Ja. Eine Reihe von Symbolen unter deinem Rahmen zeigt die eigenen Zauber deiner Klasse mit Abklingzeit und Aufladungen, wie auf deinen Aktionsleisten: Gifte und Zerhäckseln, Totems, Siegel und Auren, Rüstungen, Munition, Seelensplitter, Gesundheitssteine, Manasteine und Wasser, Inneres Feuer, Rufe und Haltungen.",
-        "Im Kampf zeigt sie, was dann zählt. In Ruhe zeigt sie nur, was fehlt, endet oder knapp wird, mit orangem Rand und abgedunkeltem Symbol. Sie sagt dir nie, welchen Zauber du wirken sollst, und macht nie ein Geräusch. Ein Funke auf deiner Ressourcenleiste folgt dem Energietick von 2 Sekunden oder der 5-Sekunden-Regel deines Manas. Ein Druide in Bären- oder Katzengestalt behält sein Mana auf einer dritten Leiste im Blick, und die Stimmung des Begleiters eines Jägers steht neben seinem Rahmen, orange, wenn er Futter will. Alles liegt unter Einheitenrahmen, Klassenassistent, standardmäßig an, und die Reihe bleibt dort, wo dein Rahmen steht, wenn ein anderes Rahmen-Addon (ElvUI ...) installiert ist."
+        "Im Kampf zeigt sie, was dann zählt. In Ruhe zeigt sie nur, was fehlt, endet oder knapp wird, mit orangem Rand und abgedunkeltem Symbol. Sie sagt dir nie, welchen Zauber du wirken sollst, und macht nie ein Geräusch. Ein Funke auf deiner Ressourcenleiste folgt dem Energietick von 2 Sekunden oder der 5-Sekunden-Regel deines Manas. Ein Druide in Bären- oder Katzengestalt behält sein Mana auf einer dritten Leiste im Blick, und die Stimmung des Begleiters eines Jägers steht neben seinem Rahmen, orange, wenn er Futter will. Alles liegt unter Einheitenrahmen, Klassenassistent, standardmäßig an, und die Reihe behält ihren Platz, auch wenn ein anderes Addon deinen Rahmen ausblendet."
       ]
     },
     {
@@ -114,8 +115,8 @@
       "id": "comfort",
       "h2": "Ein Addon, um Plunder zu verkaufen, zu reparieren, sofort zu plündern und per Doppelklick zu angeln?",
       "paragraphs": [
-        "Wanderer verkauft bei Händlern deinen Plunder und repariert, plündert sofort mit dem automatischen Plündern des Spiels und lässt dich mit einem Doppel-Rechtsklick angeln, während das Schildchen über dem Schwimmer jeden Fang erzählt. Was du immer wieder kaufst (Pfeile, Wasser, Reagenzien), wird mit einem Klick erneut angeboten, und Lehrer bekommen einen Knopf Alles lernen.",
-        "Kommst du in eine Stadt, fasst ein Hinweis zusammen, was dort auf dich wartet: Reparaturen, neue Zauber, deine Einkaufsliste, deine Post. Alles, was für dich handelt, lässt sich ausschalten, und mit gehaltener Umschalttaste bleibt immer alles von Hand.",
+        "Wanderer verkauft bei Händlern deinen Plunder und repariert, plündert sofort mit dem automatischen Plündern des Spiels und lässt dich mit einem Doppel-Rechtsklick oder mit einer Taste oder Controller-Taste angeln, die auswirft und dann einholt, während das Schildchen über dem Schwimmer jeden Fang erzählt. Was du immer wieder kaufst (Pfeile, Wasser, Reagenzien), wird mit einem Klick erneut angeboten, und Lehrer bekommen einen Knopf Alles lernen.",
+        "Kommst du in eine Stadt, fasst ein Hinweis zusammen, was dort auf dich wartet: Reparaturen, neue Zauber, deine Einkaufsliste, deine Post. Alles, was für dich handelt, lässt sich ausschalten, und mit gehaltener Umschalttaste bleibt immer alles von Hand. Hinweise kommen einer nach dem anderen, die der gleichen Art zu einem vereint: Ein Rechtsklick schließt den gezeigten, und der nächste kommt, und Umschalt mit Rechtsklick bringt diese Art zum Schweigen.",
         "Unter den Reitern eines Händlers sagt eine Zeile, woher deine üblichen Nachkäufe kommen: „Du kaufst oft nach“. Wanderer lernt sie von selbst aus dem, was du stapelweise kaufst und beim Weggehen bei dir trägst. Sie sind nicht deine Einkaufsliste, und der Tooltip erklärt, wie du einen vergessen lässt."
       ]
     },
@@ -124,7 +125,8 @@
       "h2": "Können die Fenster für Händler, Beute und Würfe so ruhig aussehen wie der Rest?",
       "paragraphs": [
         "Ja. Händler öffnen sich in einem Wanderer-Fenster: alle Waren in einer Liste, jede mit ihrem Preis, markiert, was du nicht nutzen kannst oder schon kennst, dazu Rückkauf, Reparaturen und dein Plunder an einem Ort. Beute öffnet sich in einem ruhigen Fenster, das sagt, was jedes Ding wert ist, und Gruppenwürfe sammeln sich in einem Fenster mit Bedarf, Gier und Passen. Jedes behält einen Link zum Fenster des Spiels, und eine Einstellung bringt es dauerhaft zurück.",
-        "Wanderers eigene Fenster gibt es in zwei Stilen: seinem eigenen, ruhig und dunkel, oder dem Design des Spiels, mit seinen Rahmen, Titelleisten, Schaltflächen und Kästchen, eine Wahl in den Einstellungen. Die anderen Fenster des Spiels behalten ihr Aussehen, Wanderers Farben auf ihnen bleiben eine Option entfernt. Der Navigationsmarker des Spiels zeigt den Weg zur verfolgten Quest, und was du aufhebst, steigt am Rand des Bildschirms auf, Geld inbegriffen, sogar aus einem Brief."
+        "Wanderers eigene Fenster gibt es in zwei Stilen: seinem eigenen, ruhig und dunkel, oder dem Design des Spiels, mit seinen Rahmen, Titelleisten, Schaltflächen und Kästchen, eine Wahl in den Einstellungen. Die anderen Fenster des Spiels behalten ihr Aussehen, Wanderers Farben auf ihnen bleiben eine Option entfernt. Der Navigationsmarker des Spiels zeigt den Weg zur verfolgten Quest, und was du aufhebst, steigt am Rand des Bildschirms auf, Geld inbegriffen, sogar aus einem Brief.",
+        "Jedes Fenster von Wanderer und seinen Erweiterungen lässt sich an seiner Ecke in der Größe ändern, mit der Maus oder dem Controller, und jeder Charakter behält seine Größen: Ein Doppelklick auf die Ecke gibt die erste Größe zurück. Der Inhalt folgt: Listen gewinnen Zeilen, weniger wichtige Spalten verschwinden, wenn der Platz knapp wird, und kehren zurück, Karten teilen sich die Breite, und Texte brechen um. Eine Option Fenstergröße macht sie alle auf einmal größer, bis zum 1,6-fachen, nie über deinen Bildschirm hinaus. Ein Strg+Klick auf einen Gegenstandslink probiert ihn an."
       ]
     },
     {
@@ -132,7 +134,7 @@
       "h2": "Kann die Oberfläche zurücktreten, wenn ich reise oder nicht da bin?",
       "paragraphs": [
         "Im Flug verblasst die Oberfläche, die Kamera tritt zurück, und eine Karte nennt dein Ziel. Bist du nicht an der Tastatur, kreist die Kamera langsam um dich, setzt dich ans Feuer oder zieht sich über die Landschaft zurück. Der Fotomodus blendet mit einer Taste alles aus. Stören dich Kamerabewegungen, lässt Ruhige Bewegungen die Kamera, wo du sie hingestellt hast, und nichts gleitet über den Bildschirm.",
-        "Die Minikarte und die Questverfolgung können den ruhigen Stil von Wanderer annehmen, eine schmale Leiste vereint sein Menü und die Symbole deiner Addons, und jedes Fenster des Spiels öffnet sich dort, wo du es gelassen hast, das zuletzt angeklickte vorn. Quests, die Karte und deine Nachrichten bleiben auf dieser Leiste; jedes andere Fenster wartet unter Mehr, einer Karte mit dem Symbol und der Zahl jedes Fensters, wo ein Stern es an die Leiste heftet, für jedes Profil."
+        "Die Minikarte und die Questverfolgung können den ruhigen Stil von Wanderer annehmen, die Karte kann in diesem Stil sogar quadratisch sein (eine Option, zunächst aus), eine schmale Leiste vereint sein Menü und die Symbole deiner Addons, und jedes Fenster des Spiels öffnet sich dort, wo du es gelassen hast, das zuletzt angeklickte vorn. Quests, die Karte und deine Nachrichten bleiben auf dieser Leiste; jedes andere Fenster wartet unter Mehr, einer Karte mit dem Symbol und der Zahl jedes Fensters, wo ein Stern es an die Leiste heftet, für jedes Profil."
       ],
       "image": {
         "file": "travel",
@@ -183,6 +185,7 @@
       "paragraphs": [
         "Ja. Wanderer lässt den Controller-Modus des Spiels unberührt: Fenster, Taschen, Karte und Menüs des Spiels funktionieren wie immer. Auch jedes Fenster von Wanderer lässt sich mit dem Controller bedienen: Das Steuerkreuz springt von Schaltfläche zu Schaltfläche, ein goldener Rahmen zeigt deine Wahl, die untere Taste klickt, die rechte schließt, die obere ist der Rechtsklick, und der rechte Stick scrollt.",
         "Die Trigger wechseln zwischen den offenen Fenstern, die des Spiels eingeschlossen, und schließt du eines, bist du wieder dort, wo du warst. Menüs werden zu Karten, die Touchpad-Taste öffnet die Leiste von Wanderer oben am Bildschirm, von der aus sich die ganze Familie öffnet, und im Kampf gehört jede Taste wieder dem Spiel. Deine Aktionsleisten bleiben sichtbar und blenden sich nur während Gesprächen aus. Einstellungen, die Maus oder Tastatur brauchen, sagen es, und die Wörter auf dem Bildschirm folgen sofort, wenn du zwischen Maus und Controller wechselst.",
+        "Was die Maus durch Ziehen oder Darüberfahren erledigt, hat auch auf dem Controller seinen Weg: die Teile des Bildschirms platzieren, Fenster verschieben und in der Größe ändern, die Schlachtzugsmarkierungen öffnen, Emotes spielen und seinen Tasten Kürzel geben. Der Chat wird Zeile für Zeile gelesen, jede Zeile mit ihren Aktionen, und auf der Bildschirmtastatur von Wanderer beantwortet.",
         "Halte den linken Trigger und drücke Ansicht (Erstellen beim PlayStation-Controller), um die Leiste von Wanderer zu betreten: Das geht jetzt mit jedem Controller, nicht nur mit dem Touchpad."
       ]
     }
@@ -212,7 +215,7 @@
       },
       {
         "q": "Funktioniert es mit ElvUI, Questie oder anderen Addons?",
-        "a": "Ja. Erledigt ein anderes Addon schon eine Aufgabe (ElvUI für Einheitenfenster, Questie, TomTom, Postal, Bagnon und viele mehr), tritt Wanderer bei dieser Aufgabe zurück, und seine Option sagt, wer sie übernimmt."
+        "a": "Ja. Wanderer erledigt seine Arbeit, was auch immer sonst geladen ist. Erledigen zwei Addons dieselbe Aufgabe, siehst du beide, und du schaltest eines in dessen eigenen Optionen aus: Wanderer schaltet nie ein anderes Addon aus und rührt seine Einstellungen nie an. Ein leiser Hinweis pro Charakter sagt dir, wenn es auf eines trifft. Es nutzt auch, was sie wissen: die Markierungen von GatherMate2 und HandyNotes, die Stimme von Spoken, Profile von Total RP 3, Pawn-Gewichtungen, Preise von Auctionator."
       },
       {
         "q": "Funktioniert es mit einem Controller?",
@@ -231,8 +234,8 @@
         "a": "Ja, vollständig, und nichts verlässt dein Spiel: keine Verbindung zu anderen Spielern oder Websites."
       },
       {
-        "q": "Funktioniert es mit GatherMate2, HandyNotes und Questie?",
-        "a": "Ja. Die Symbolschubladen anderer Addons verwalten den Knopf von Wanderer wie jeden anderen, und die Markierungen, die GatherMate2, HandyNotes oder Questie auf die Minikarte zeichnen, bleiben dort."
+        "q": "Funktioniert es mit GatherMate2 und HandyNotes?",
+        "a": "Ja. Die Symbolschubladen anderer Addons verwalten den Knopf von Wanderer auf der Minikarte wie jeden anderen, und der Atlas zeigt die Markierungen von GatherMate2 und HandyNotes."
       }
     ]
   },
@@ -267,7 +270,7 @@
     "languages": "Sprachen",
     "languagesValue": "{count} Sprachen",
     "compatibility": "Funktioniert mit",
-    "compatibilityValue": "ElvUI, Questie, GatherMate2, HandyNotes, Total RP 3",
+    "compatibilityValue": "ElvUI, Plater, GatherMate2, HandyNotes, Total RP 3, Pawn",
     "updated": "Letztes Update",
     "updatedValue": "{date}, Version {version}",
     "platforms": "Herunterladen",
@@ -306,8 +309,8 @@
   },
   "training": {
     "alt": "Logo von Wanderer Training",
-    "tagline": "Was dein Lehrer für dich hat",
-    "summary": "Was deine Lehrer noch für dich haben und was es kostet, berechnet für deine Spielweise, und deine Talente geplant."
+    "tagline": "Deine neuen Ränge, auf deinen Leisten",
+    "summary": "Neue Zauberränge landen von selbst auf deinen Aktionsleisten. Was deine Lehrer noch haben und was es kostet, berechnet für deine Spielweise, und deine Talente geplant."
   },
   "outfits": {
     "alt": "Logo von Wanderer Outfits",
@@ -333,5 +336,62 @@
     "alt": "Logo von Wanderer Adventures: ein Steinportal mit Laterne, ein offenes Buch und Goldmünzen",
     "tagline": "Gruppen und Läufe",
     "summary": "Ein Fenster für die Gruppensuche, Dungeons zuerst, und ein Buch, das sagt, was ein Dungeon oder eine Farmrunde pro Stunde bringt."
+  },
+  "asked": {
+    "kicker": "Schon da",
+    "title": "Was Spieler sich wünschen und Wanderer schon kann",
+    "intro": "Das sind die Dinge, die in Foren und Kommentaren immer wieder gewünscht werden. Jedes davon steckt heute in Wanderer, und jede Karte öffnet ihre Seite.",
+    "items": [
+      {
+        "title": "Neue Zauberränge auf deinen Leisten",
+        "text": "Lerne einen Rang, und die Knöpfe, die den alten trugen, übernehmen ihn, nie im Kampf. Ein Klick macht alles rückgängig.",
+        "link": "training"
+      },
+      {
+        "title": "Ein Controller für jedes Fenster",
+        "text": "Das Steuerkreuz, die Tasten und eine Bildschirmtastatur überall, dazu das Platzieren der Teile des Bildschirms, das Verschieben und Vergrößern von Fenstern, Schlachtzugsmarkierungen, Emotes und der Chat Zeile für Zeile.",
+        "link": "#controller"
+      },
+      {
+        "title": "Wo ein Rezept verkauft wird",
+        "text": "Ein Rezept, das du noch lernen musst, sagt, wo es verkauft wird, und Hingehen legt den Ort auf deine Route oder auf deine Karte.",
+        "link": "professions"
+      },
+      {
+        "title": "Questketten als Baum",
+        "text": "Die Quests eines Ortes als Baum gezeichnet, mit denen, die jede öffnen.",
+        "link": "quests"
+      },
+      {
+        "title": "Questgegenstände für sich",
+        "text": "Questgegenstände werden für sich markiert, und die, die nicht mehr dienen, sammeln sich unter Abgeschlossene Quests.",
+        "link": "bags"
+      },
+      {
+        "title": "Die Bank, Tasche für Tasche",
+        "text": "Deine Bank, geordnet wie deine Taschen, nach Art oder Tasche für Tasche.",
+        "link": "bags"
+      },
+      {
+        "title": "Sammelorte, nichts zu importieren",
+        "text": "Kräuter und Adern auf deinem Atlas und deiner Minikarte, möglich oder bestätigt, gelernt, während du sammelst.",
+        "link": "maps"
+      },
+      {
+        "title": "Ein empfohlener Preis nie unter dem des Händlers",
+        "text": "Empfohlene Preise liegen nie unter dem, was ein Händler gibt, und Lockpreise werden beiseitegelegt.",
+        "link": "auction"
+      },
+      {
+        "title": "Eine Belohnung in zwei Schritten gewählt",
+        "text": "Eine zu schnell gedrückte Leertaste bezahlt nie für dich, und die Antworten, die du schon gelesen hast, bleiben gedämpft.",
+        "link": "#scenes"
+      },
+      {
+        "title": "Der alte oder der neue Stil der Einheitenrahmen",
+        "text": "Tintenlinien, die Leisten von 2004 oder die eigenen Rahmen des Spiels: deine Wahl.",
+        "link": "#frames"
+      }
+    ]
   }
 }

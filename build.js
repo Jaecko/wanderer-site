@@ -684,6 +684,20 @@ function render(page) {
 		<div class="family-grid">${EXTENSIONS.map((ext) => tile(page, ext)).join('')}
 		</div>
 	</section>`;
+	// What players ask for and Wanderer already does: a short list, each point linking to its page.
+	const a = t.asked;
+	const asked = `
+	<section class="family family-asked" id="asked" aria-labelledby="asked-title">
+		<header class="family-head reveal">
+			<p class="numeral">${esc(a.kicker)}</p>
+			<h2 id="asked-title">${esc(a.title)}</h2>
+			<p>${esc(a.intro)}</p>
+			<div class="ornament" aria-hidden="true"><span></span></div>
+		</header>
+		<ul class="asked-grid">${a.items.map((item) => `
+			<li class="ask"><h3><a href="${item.link.startsWith('#') ? item.link : '/' + page.slug + '/' + item.link + '/'}">${esc(item.title)}</a></h3><p>${esc(item.text)}</p></li>`).join('')}
+		</ul>
+	</section>`;
 	const faq = t.faq.items
 		.map((item) => `
 			<details>
@@ -740,6 +754,7 @@ ${masthead(page)}
 	</div>
 ${facts(t)}
 ${family}
+${asked}
 	<header class="core-head reveal" id="wanderer">
 		<p class="numeral">${esc(t.core.kicker)}</p>
 		<h2>${esc(t.core.title)}</h2>

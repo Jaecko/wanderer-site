@@ -456,3 +456,16 @@ main { overflow: hidden; }
 	.hero .ornament { margin: 1.1rem auto; }
 	.hero .lead { font-size: 1.04rem; line-height: 1.6; margin-bottom: 1.4rem; }
 }
+
+/* what players ask for, and Wanderer already does */
+.asked-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); gap: 1.1rem; }
+.ask { position: relative; padding: 1.4rem 1.5rem 1.5rem; border-radius: 2px; background: linear-gradient(180deg, rgba(255, 255, 255, .045), rgba(255, 255, 255, .02)), rgba(7, 11, 20, .6); box-shadow: 0 0 0 1px rgba(255, 255, 255, .08), 0 24px 48px -28px rgba(0, 0, 0, .9); transition: box-shadow .25s var(--ease), transform .25s var(--ease); }
+.ask::before { content: ""; position: absolute; left: 1.5rem; right: 1.5rem; top: 0; height: 1px; background: linear-gradient(90deg, transparent, rgba(255, 209, 0, .35), transparent); }
+.ask:hover, .ask:focus-within { transform: translateY(-2px); box-shadow: 0 0 0 1px rgba(255, 209, 0, .3), 0 28px 56px -26px rgba(227, 191, 111, .25); }
+.ask h3 { font-size: 1.15rem; margin: 0 0 .55rem; }
+.ask h3 a { color: var(--title); text-decoration: none; }
+.ask h3 a::after { content: ""; position: absolute; inset: 0; border-radius: 2px; }
+.ask h3 a:hover { color: #ffe066; }
+.ask h3 a:focus-visible { outline: none; }
+.ask:focus-within { outline: 2px solid var(--gold); outline-offset: 3px; }
+.ask p { margin: 0; font-size: .96em; line-height: 1.6; }

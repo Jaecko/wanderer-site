@@ -68,6 +68,7 @@
       "h2": "Peut-on vivre les quêtes et les dialogues comme des scènes cinématiques ?",
       "paragraphs": [
         "Parlez à un personnage : l'interface s'efface, la caméra se rapproche et ses paroles s'affichent page par page dans un panneau en bas de l'écran. Les quêtes élites et de groupe sont annoncées avant que vous les acceptiez, les récompenses montrent leur rareté, et celle qui se revend le plus cher porte une pièce.",
+        "La scène vous laisse la main : une récompense se choisit en deux temps, et un Espace pressé trop vite ne paie jamais une quête qui coûte de l'or. Les quêtes nouvelles pour Forever portent un petit infini doré après leur titre, dans les listes, la fenêtre, la fiche et les scènes.",
         "Espace pour continuer, 1 à 9 pour choisir, la molette pour revenir à ce qui a été dit. Livres, plaques et lettres s'ouvrent dans une fenêtre de lecture qui retient votre page. Maintenez Maj et vous retrouvez la fenêtre du jeu, quand vous voulez. Les choix déjà lus s'affichent atténués, jamais cachés, et le panneau se place où vous voulez, son fond aussi clair ou sombre que vous le souhaitez."
       ],
       "image": {
@@ -79,9 +80,9 @@
       "id": "frames",
       "h2": "Mes cadres d'unité et barres de vie peuvent-ils être épurés dans WoW Forever ?",
       "paragraphs": [
-        "Votre cadre, votre cible, votre groupe, vos boss et leurs barres d'incantation prennent l'allure de Wanderer : un portrait carré avec votre niveau et votre repos, la vie et la puissance à côté, exactement à sa hauteur, la barre d'incantation dessous. Le code du jeu, ses valeurs et les tailles du mode Édition restent intacts, et trois autres allures sont à un choix de distance.",
+        "Votre cadre, votre cible, votre groupe, vos boss et leurs barres d'incantation prennent l'allure de Wanderer : un portrait carré avec votre niveau et votre repos, la vie et la puissance à côté, exactement à sa hauteur, la barre d'incantation dessous. Le code du jeu, ses valeurs et les tailles du mode Édition restent intacts, et l'allure est à votre choix : traits d'encre, barres fines sur les cadres du jeu, barres classiques de 2004, ou le jeu tel quel.",
         "Si vous le souhaitez, une bande douce montre ce que vos dégâts sur la durée infligeront encore, avec un crâne qui se remplit quand ils couvrent ce qui reste, et une bande vert profond ce que vos soins sur la durée soigneront encore. Une fine barre, tout en haut de la barre de vie de votre cible (et de votre focus), montre la menace pendant tout le combat, seul comme en groupe : votre part par rapport à celui que le monstre vise, ou votre avance sur le suivant quand c'est vous. Un monstre ou un allié marqué d'un symbole de raid montre toujours sa barre de vie au-dessus de sa tête. Et une créature, un garde ou un joueur d'en face en JcJ y porte l'emblème de son camp : vous savez avant de frapper que vous y passeriez aussi. Ceux de votre camp n'en portent pas.",
-        "Seule la barre de menace prend une couleur, à l'inverse pour un tank, et vous pouvez la déplacer. Un monstre pris par un autre joueur reste gris : c'est la couleur du jeu lui-même, pas une couleur de Wanderer."
+        "Seule la barre de menace prend une couleur, à l'inverse pour un tank, et vous pouvez la déplacer. Si vous le souhaitez, une petite liste en combat montre les monstres qui vous ont sur leur liste de menace, avec votre part face à celui qui la tient (coupée au départ). Un monstre pris par un autre joueur reste gris : c'est la couleur du jeu lui-même, pas une couleur de Wanderer."
       ],
       "image": {
         "file": "frames",
@@ -93,7 +94,7 @@
       "h2": "Les sorts et les bonus de ma classe peuvent-ils s'afficher sous mon cadre ?",
       "paragraphs": [
         "Oui. Une rangée d'icônes sous votre cadre montre les sorts propres à votre classe avec leur compte à rebours et leurs charges, comme sur vos barres d'action : poisons et Débiter, totems, sceaux et auras, armures, munitions, fragments d'âme, pierres de soins, gemmes de mana et eau, Feu intérieur, cris et postures.",
-        "En combat, elle montre ce qui compte à ce moment. Au repos, seulement ce qui manque, touche à sa fin ou s'épuise, avec un liseré orange et une icône assombrie. Jamais elle ne vous dit quel sort lancer, jamais un son. Une étincelle sur votre barre de ressource suit le tic d'énergie de 2 secondes, ou la règle des 5 secondes sur votre mana. Un druide en ours ou en félin garde son mana sous les yeux sur une troisième barre, et l'humeur du familier d'un chasseur se place près de son cadre, en orange quand il veut manger. Tout se règle sous Cadres d'unités, Assistant de classe, activé par défaut, et la rangée reste à la place de votre cadre si un autre addon de cadres (ElvUI...) est installé."
+        "En combat, elle montre ce qui compte à ce moment. Au repos, seulement ce qui manque, touche à sa fin ou s'épuise, avec un liseré orange et une icône assombrie. Jamais elle ne vous dit quel sort lancer, jamais un son. Une étincelle sur votre barre de ressource suit le tic d'énergie de 2 secondes, ou la règle des 5 secondes sur votre mana. Un druide en ours ou en félin garde son mana sous les yeux sur une troisième barre, et l'humeur du familier d'un chasseur se place près de son cadre, en orange quand il veut manger. Tout se règle sous Cadres d'unités, Assistant de classe, activé par défaut, et la rangée garde sa place même quand un autre addon cache votre cadre."
       ]
     },
     {
@@ -114,8 +115,8 @@
       "id": "comfort",
       "h2": "Un seul addon pour vendre la camelote, réparer, ramasser le butin et pêcher au double clic ?",
       "paragraphs": [
-        "Wanderer vend votre camelote et répare chez les marchands, ramasse le butin instantanément avec le butin automatique du jeu, et vous laisse pêcher d'un double clic droit, l'étiquette au-dessus du bouchon racontant chaque prise. Ce que vous rachetez toujours (flèches, eau, composants) vous est proposé de nouveau en un clic, et les maîtres reçoivent un bouton Tout apprendre.",
-        "En arrivant dans une ville, une seule notice réunit ce qui vous y attend : réparations, nouveaux sorts, votre liste d'achats, votre courrier. Tout ce qui agit à votre place peut être désactivé, et maintenir Maj garde toujours la main.",
+        "Wanderer vend votre camelote et répare chez les marchands, ramasse le butin instantanément avec le butin automatique du jeu, et vous laisse pêcher d'un double clic droit, ou d'une seule touche ou d'un bouton de manette qui lance puis relève la ligne, l'étiquette au-dessus du bouchon racontant chaque prise. Ce que vous rachetez toujours (flèches, eau, composants) vous est proposé de nouveau en un clic, et les maîtres reçoivent un bouton Tout apprendre.",
+        "En arrivant dans une ville, un seul avis réunit ce qui vous y attend : réparations, nouveaux sorts, votre liste d'achats, votre courrier. Tout ce qui agit à votre place peut être désactivé, et maintenir Maj garde toujours la main. Les avis arrivent un par un, ceux d'un même genre réunis en un seul : un clic droit ferme celui qui est affiché et le suivant vient, et Maj avec un clic droit fait taire ce genre.",
         "Sous les onglets d'un marchand, une ligne dit d'où viennent vos rachats habituels : « Vous rachetez souvent ». Wanderer les apprend tout seul d'après ce que vous achetez par piles et gardez sur vous en partant. Ce n'est pas votre liste d'achats, et l'infobulle explique comment lui en faire oublier un."
       ]
     },
@@ -124,7 +125,8 @@
       "h2": "Les fenêtres du marchand, du butin et des jets peuvent-elles être aussi calmes que le reste ?",
       "paragraphs": [
         "Oui. Les marchands s'ouvrent dans une fenêtre de Wanderer : toutes leurs marchandises dans une seule liste, chacune avec son prix, ce que vous ne pouvez pas utiliser ou connaissez déjà marqué, et le rachat, les réparations et votre camelote au même endroit. Le butin s'ouvre dans une fenêtre calme qui dit ce que vaut chaque chose, et les jets de groupe se rassemblent dans une seule fenêtre avec Besoin, Cupidité et Passer. Chacune garde un lien vers la fenêtre du jeu, et un réglage la rend pour de bon.",
-        "Les fenêtres de Wanderer ont deux allures : la sienne, calme et sombre, ou le design du jeu, avec ses cadres, ses barres de titre, ses boutons et ses cases à cocher, à un choix dans les réglages. Les autres fenêtres du jeu gardent leur allure, et les couleurs de Wanderer sur elles restent à une option. Le repère de navigation du jeu montre le chemin vers la quête suivie, et ce que vous ramassez monte sur le côté de l'écran, argent compris, même celui d'une lettre."
+        "Les fenêtres de Wanderer ont deux allures : la sienne, calme et sombre, ou le design du jeu, avec ses cadres, ses barres de titre, ses boutons et ses cases à cocher, à un choix dans les réglages. Les autres fenêtres du jeu gardent leur allure, et les couleurs de Wanderer sur elles restent à une option. Le repère de navigation du jeu montre le chemin vers la quête suivie, et ce que vous ramassez monte sur le côté de l'écran, argent compris, même celui d'une lettre.",
+        "Chaque fenêtre de Wanderer et de ses extensions se redimensionne par son coin, à la souris ou à la manette, et chaque personnage garde ses tailles : un double clic sur le coin rend la taille de départ. Le contenu suit : les listes gagnent des lignes, les colonnes moins utiles partent quand la place manque et reviennent, les cartes se partagent la largeur et les textes passent à la ligne. Une option Taille des fenêtres les agrandit toutes d'un coup, jusqu'à 1,6 fois, sans jamais dépasser l'écran. Un Ctrl+clic sur un lien d'objet l'essaie."
       ]
     },
     {
@@ -132,7 +134,7 @@
       "h2": "L'interface peut-elle s'effacer pendant que je voyage ou que je m'absente ?",
       "paragraphs": [
         "En vol, l'interface s'estompe, la caméra recule et une carte annonce votre destination. Loin du clavier, la caméra tourne lentement autour de vous, vous assoit près du feu ou s'éloigne au-dessus du paysage. Le mode photo cache tout d'une seule touche. Si les mouvements de caméra vous gênent, Mouvements calmes laisse la caméra où vous l'avez mise et rien ne glisse à l'écran.",
-        "La minicarte et le suivi des quêtes peuvent prendre l'allure discrète de Wanderer, une barre fine réunit son menu et les icônes de vos addons, et chaque fenêtre du jeu s'ouvre là où vous l'avez laissée, la dernière cliquée au premier plan. Quests, la carte et vos messages restent sur cette barre ; chaque autre fenêtre attend dans Plus, une carte avec l'icône et le compte de chacune, où une étoile l'épingle à la barre, pour chaque profil."
+        "La minicarte et le suivi des quêtes peuvent prendre l'allure discrète de Wanderer, la carte pouvant même devenir carrée dans ce style (une option, coupée au départ), une barre fine réunit son menu et les icônes de vos addons, et chaque fenêtre du jeu s'ouvre là où vous l'avez laissée, la dernière cliquée au premier plan. Quests, la carte et vos messages restent sur cette barre ; chaque autre fenêtre attend dans Plus, une carte avec l'icône et le compte de chacune, où une étoile l'épingle à la barre, pour chaque profil."
       ],
       "image": {
         "file": "travel",
@@ -183,6 +185,7 @@
       "paragraphs": [
         "Oui. Wanderer laisse intact le mode manette du jeu : les fenêtres, les sacs, la carte et les menus du jeu fonctionnent comme toujours. Chaque fenêtre de Wanderer se pilote aussi à la manette : la croix passe d'un bouton à l'autre, un cadre doré sur votre choix, le bouton du bas clique, celui de droite ferme, celui du haut fait le clic droit et le stick droit fait défiler.",
         "Les gâchettes passent d'une fenêtre ouverte à l'autre, celles du jeu comprises, et en fermer une vous ramène là où vous étiez. Les menus deviennent des cartes, le bouton du pavé tactile ouvre la barre de Wanderer en haut de l'écran, d'où s'ouvre toute la famille, et en combat chaque bouton revient au jeu. Vos barres d'action restent visibles et ne s'effacent que pendant les conversations. Les réglages qui demandent une souris ou un clavier le disent, et les mots à l'écran suivent aussitôt quand vous passez de la souris à la manette.",
+        "Ce que la souris fait en glissant ou au survol a aussi son chemin à la manette : placer les éléments de l'écran, déplacer et agrandir les fenêtres, ouvrir les marqueurs de raid, jouer des emotes et donner des raccourcis à ses boutons. Le chat se lit ligne par ligne, chaque ligne avec ses actions, et on y répond sur le clavier à l'écran de Wanderer.",
         "Maintenez la gâchette gauche et appuyez sur Vue (Créer sur une manette PlayStation) pour entrer dans la barre de Wanderer : cela marche désormais sur toutes les manettes, pas seulement avec le pavé tactile."
       ]
     }
@@ -200,7 +203,7 @@
       },
       {
         "q": "Peut-on empêcher Wanderer de bouger la caméra ?",
-        "a": "Oui. Activez Mouvements calmes dans les options : la caméra ne bouge plus pour une scène, un vol ou une absence, et rien ne glisse à l'écran. En donjon et en raid, la caméra reste déjà immobile, et la première fois qu'elle bouge, une notice propose de la laisser où elle est."
+        "a": "Oui. Activez Mouvements calmes dans les options : la caméra ne bouge plus pour une scène, un vol ou une absence, et rien ne glisse à l'écran. En donjon et en raid, la caméra reste déjà immobile, et la première fois qu'elle bouge, un avis propose de la laisser où elle est."
       },
       {
         "q": "Est-ce que ça change mes réglages pour toujours ?",
@@ -212,7 +215,7 @@
       },
       {
         "q": "Est-ce compatible avec ElvUI, Questie ou d'autres addons ?",
-        "a": "Oui. Quand un autre addon fait déjà un travail (ElvUI pour les cadres d'unité, Questie, TomTom, Postal, Bagnon et bien d'autres), Wanderer lui laisse ce travail et son option dit qui s'en charge."
+        "a": "Oui. Wanderer fait son travail quels que soient les autres addons chargés. Si deux addons font le même, vous voyez les deux, et vous coupez l'un dans ses propres options : Wanderer n'éteint jamais un autre addon et ne touche jamais à ses réglages. Un avis discret par personnage vous prévient quand il en rencontre un. Il se sert aussi de ce qu'ils savent : les repères de GatherMate2 et de HandyNotes, la voix de Spoken, les fiches de Total RP 3, les échelles de Pawn, les prix d'Auctionator."
       },
       {
         "q": "Est-ce compatible avec une manette ?",
@@ -231,8 +234,8 @@
         "a": "Oui, entièrement, et rien ne sort de votre jeu : aucune communication avec d'autres joueurs ou des sites."
       },
       {
-        "q": "Fonctionne-t-il avec GatherMate2, HandyNotes et Questie ?",
-        "a": "Oui. Les tiroirs d'icônes des autres addons gèrent le bouton de Wanderer comme n'importe quel autre, et les repères que GatherMate2, HandyNotes ou Questie dessinent sur la minicarte y restent."
+        "q": "Est-ce compatible avec GatherMate2 et HandyNotes ?",
+        "a": "Oui. Les tiroirs d'icônes des autres addons gèrent le bouton de minicarte de Wanderer comme n'importe quel autre, et l'Atlas montre les repères de GatherMate2 et de HandyNotes."
       }
     ]
   },
@@ -267,7 +270,7 @@
     "languages": "Langues",
     "languagesValue": "{count} langues",
     "compatibility": "Compatible avec",
-    "compatibilityValue": "ElvUI, Questie, GatherMate2, HandyNotes, Total RP 3",
+    "compatibilityValue": "ElvUI, Plater, GatherMate2, HandyNotes, Total RP 3, Pawn",
     "updated": "Dernière mise à jour",
     "updatedValue": "{date}, version {version}",
     "platforms": "Télécharger",
@@ -306,8 +309,8 @@
   },
   "training": {
     "alt": "Logo de Wanderer Training",
-    "tagline": "Ce que votre maître vous réserve",
-    "summary": "Ce que vos maîtres ont encore pour vous et ce que cela coûtera, compté pour votre façon de jouer, et vos talents planifiés."
+    "tagline": "Vos nouveaux rangs, sur vos barres",
+    "summary": "Les nouveaux rangs de sorts vont seuls sur vos barres d'action. Ce que vos maîtres ont encore pour vous et ce que cela coûte, compté pour votre façon de jouer, et vos talents planifiés."
   },
   "outfits": {
     "alt": "Logo de Wanderer Outfits",
@@ -333,5 +336,62 @@
     "alt": "Logo de Wanderer Adventures : un portail de pierre avec une lanterne, un livre ouvert et des pièces d'or",
     "tagline": "Groupes et sorties",
     "summary": "Une fenêtre de recherche de groupe, donjons d'abord, et un carnet qui dit ce que rapporte à l'heure chaque donjon ou tournée."
+  },
+  "asked": {
+    "kicker": "Déjà là",
+    "title": "Ce que les joueurs réclament, et que Wanderer fait déjà",
+    "intro": "Voici ce qu'on demande sans cesse dans les forums et les commentaires. Chacun existe déjà dans Wanderer, et chaque carte ouvre sa page.",
+    "items": [
+      {
+        "title": "Les nouveaux rangs de sorts sur vos barres",
+        "text": "Apprenez un rang et les boutons qui portaient l'ancien le prennent, jamais en combat. Un clic annule le tout.",
+        "link": "training"
+      },
+      {
+        "title": "La manette dans toutes les fenêtres",
+        "text": "La croix, les boutons et un clavier à l'écran partout, plus placer les éléments de l'écran, déplacer et agrandir les fenêtres, marqueurs de raid, emotes et le chat ligne par ligne.",
+        "link": "#controller"
+      },
+      {
+        "title": "Où se vend une recette",
+        "text": "Une recette à apprendre dit où elle se vend, et Y aller met le lieu sur votre trajet ou votre carte.",
+        "link": "professions"
+      },
+      {
+        "title": "Les chaînes de quêtes en arbre",
+        "text": "Les quêtes d'un lieu dessinées en arbre, avec celles qui ouvrent chacune.",
+        "link": "quests"
+      },
+      {
+        "title": "Les objets de quête à part",
+        "text": "Les objets de quête marqués à part, et ceux qui ne servent plus réunis dans Quêtes terminées.",
+        "link": "bags"
+      },
+      {
+        "title": "La banque, sac par sac",
+        "text": "Votre banque rangée comme vos sacs, par genre ou sac par sac.",
+        "link": "bags"
+      },
+      {
+        "title": "Des lieux de récolte, sans rien importer",
+        "text": "Herbes et filons sur votre atlas et votre minicarte, possibles ou confirmés, appris au fil de vos récoltes.",
+        "link": "maps"
+      },
+      {
+        "title": "Un prix conseillé jamais sous celui du marchand",
+        "text": "Un prix conseillé ne descend jamais sous ce que donne un marchand, et les prix appâts sont écartés.",
+        "link": "auction"
+      },
+      {
+        "title": "Une récompense choisie en deux temps",
+        "text": "Un Espace pressé trop vite ne paie jamais à votre place, et les choix déjà lus restent atténués.",
+        "link": "#scenes"
+      },
+      {
+        "title": "L'ancienne ou la nouvelle allure des cadres d'unité",
+        "text": "Traits d'encre, barres de 2004 ou cadres du jeu : à votre choix.",
+        "link": "#frames"
+      }
+    ]
   }
 }

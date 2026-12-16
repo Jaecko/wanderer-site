@@ -68,6 +68,7 @@
       "h2": "Can quests and dialogues play like quiet cinematic scenes?",
       "paragraphs": [
         "Talk to a character and the interface fades away, the camera comes closer, and their words appear page by page in a panel at the bottom of the screen. Elite and group quests are said before you accept, rewards show their rarity, and the one that sells for the most wears a coin.",
+        "The scene keeps the choice in your hands: a reward is picked in two steps, and a Space pressed too fast never pays for a quest that costs gold. Quests new to Forever wear a small golden infinity after their title, in the lists, the window, the sheet and the scenes.",
         "Space continues, 1 to 9 choose, the wheel goes back to what was said. Books, plaques and letters open in a reading window that remembers your page. Hold Shift and you get the game's own window, whenever you want it. The choices you already read show dimmed, never hidden, and the panel goes where you like, its background as light or as dark as you want."
       ],
       "image": {
@@ -79,9 +80,9 @@
       "id": "frames",
       "h2": "Can my unit frames and health bars look clean in WoW Forever?",
       "paragraphs": [
-        "Your frame, your target, your group, your bosses and their cast bars take Wanderer's look: a square portrait with your level and rest, health and power beside it at exactly its height, the cast bar beneath. The game's code, its values and its Edit Mode sizes stay untouched, and three other looks are one choice away.",
+        "Your frame, your target, your group, your bosses and their cast bars take Wanderer's look: a square portrait with your level and rest, health and power beside it at exactly its height, the cast bar beneath. The game's code, its values and its Edit Mode sizes stay untouched, and the look is your choice: ink lines, fine bars on the game's own frames, the classic bars of 2004, or the game's look untouched.",
         "If you wish, a soft band shows what your damage over time will still deal, with a skull that fills as it covers what is left, and a deep green band what your heals over time will still heal. A thin bar along the very top of your target's health bar (and your focus's) shows the threat all through a fight, alone as in a group: your share against who holds the monster, or your lead over the next when it is you. A monster or an ally marked with a raid symbol always shows its health bar over its head. And a creature, a guard or a player of the other side flagged for PvP carries its crest there, so you know before you strike that it would flag you too. Your own side carries none.",
-        "Only the threat bar takes a color, the other way round for a tank, and you can move it. A monster taken by another player stays grey: that is the game's own color, not one of Wanderer's."
+        "Only the threat bar takes a color, the other way round for a tank, and you can move it. If you wish, a small list in a fight shows the monsters that have you on their threat list, each with your share against the one who holds it (off at first). A monster taken by another player stays grey: that is the game's own color, not one of Wanderer's."
       ],
       "image": {
         "file": "frames",
@@ -93,7 +94,7 @@
       "h2": "Can my class's spells and buffs show under my frame?",
       "paragraphs": [
         "Yes. A row of icons under your frame shows your class's own spells with their countdown and charges, as on your action bars: poisons and Slice and Dice, totems, seals and auras, armors, ammo, soul shards, healthstones, mana gems and water, Inner Fire, shouts and stances.",
-        "In a fight it shows what matters then. At rest it shows only what is missing, ending or running low, with an orange edge and a dimmed icon. It never tells you which spell to cast and never makes a sound. A spark on your power bar follows the 2 second energy tick, or the 5 second rule on your mana. A druid in bear or cat form keeps mana in sight on a third bar, and a hunter's pet mood sits beside its frame, orange when it wants feeding. It all lives under Unit frames, Class assistant, on by default, and it keeps its row where your frame stands when another unit frame addon (ElvUI...) is installed."
+        "In a fight it shows what matters then. At rest it shows only what is missing, ending or running low, with an orange edge and a dimmed icon. It never tells you which spell to cast and never makes a sound. A spark on your power bar follows the 2 second energy tick, or the 5 second rule on your mana. A druid in bear or cat form keeps mana in sight on a third bar, and a hunter's pet mood sits beside its frame, orange when it wants feeding. It all lives under Unit frames, Class assistant, on by default, and it keeps its place even when another addon hides your frame."
       ]
     },
     {
@@ -114,8 +115,8 @@
       "id": "comfort",
       "h2": "One addon to sell junk, repair, loot instantly and fish with a double click?",
       "paragraphs": [
-        "Wanderer sells your junk and repairs at merchants, loots instantly with the game's Auto Loot, and lets you fish with a double right-click, the label over the bobber telling every catch. What you always rebuy, arrows, water, reagents, is offered again in one click, and trainers get a Learn all button.",
-        "Arriving in a town, one notice gathers what waits for you there: repairs, new spells, your shopping list, your mail. Anything that acts for you can be turned off, and holding Shift always keeps things manual.",
+        "Wanderer sells your junk and repairs at merchants, loots instantly with the game's Auto Loot, and lets you fish with a double right-click or with one key or controller button that casts, then reels in, the label over the bobber telling every catch. What you always rebuy, arrows, water, reagents, is offered again in one click, and trainers get a Learn all button.",
+        "Arriving in a town, one notice gathers what waits for you there: repairs, new spells, your shopping list, your mail. Anything that acts for you can be turned off, and holding Shift always keeps things manual. Notices come one at a time, those of the same kind gathered in one: a right click closes the one shown and the next comes, and Shift with a right click silences that kind.",
         "Under a merchant's tabs, a line tells where your usual rebuys come from: \"You often buy again\". Wanderer learns them by itself from what you buy by the stack and carry when you leave. They are not your shopping list, and the tooltip tells how to make it forget one."
       ]
     },
@@ -124,7 +125,8 @@
       "h2": "Can the merchant, loot and roll windows look as calm as the rest?",
       "paragraphs": [
         "Yes. Merchants open in a Wanderer window: all their goods in one list, each with its price, what you cannot use or already know marked, and the buyback, the repairs and your junk in the same place. Loot opens in a calm window that tells what each thing is worth, and group rolls gather in one window with Need, Greed and Pass. Each keeps a link to the game's own window, and a setting brings it back for good.",
-        "Wanderer's own windows come in two looks: its own, calm and dark, or the game's own design, with its frames, title bars, buttons and boxes to tick, one choice in the options. The game's other windows keep their look, and Wanderer's colors on them stay one option away. The game's navigation marker shows the way to the quest you follow, and what you pick up rises at the side of the screen, money included, even from a letter."
+        "Wanderer's own windows come in two looks: its own, calm and dark, or the game's own design, with its frames, title bars, buttons and boxes to tick, one choice in the options. The game's other windows keep their look, and Wanderer's colors on them stay one option away. The game's navigation marker shows the way to the quest you follow, and what you pick up rises at the side of the screen, money included, even from a letter.",
+        "Every window of Wanderer and its extensions is resized by its corner, with the mouse or the controller, and each character keeps its sizes: a double click on the corner gives the first size back. The content follows: lists gain rows, less useful columns leave when room is short and return, cards share the width and texts wrap. A Window size option makes them all larger at once, up to 1.6 times, never past your screen. A Ctrl+click on an item link tries it on."
       ]
     },
     {
@@ -132,7 +134,7 @@
       "h2": "Can the interface step aside while I travel or stay away?",
       "paragraphs": [
         "On a flight the interface fades, the camera steps back and a card names your destination. Away from the keyboard, the camera slowly circles you, sits you by the fire or pulls back over the landscape. Photo mode hides everything with one key. If camera movement bothers you, Calm movements keeps the camera where you put it and lets nothing slide on screen.",
-        "The minimap and the quest tracker can take Wanderer's quiet look, a slim bar gathers its menu and your addons' icons, and every game window opens where you left it, the last one clicked in front. Quests, the map and your messages stay on that bar; every other window waits in More, a card with each one's icon and count, where a star pins it to the bar, for each profile."
+        "The minimap and the quest tracker can take Wanderer's quiet look, the map can even be square in that style (an option, off at first), a slim bar gathers its menu and your addons' icons, and every game window opens where you left it, the last one clicked in front. Quests, the map and your messages stay on that bar; every other window waits in More, a card with each one's icon and count, where a star pins it to the bar, for each profile."
       ],
       "image": {
         "file": "travel",
@@ -183,6 +185,7 @@
       "paragraphs": [
         "Yes. Wanderer leaves the game's own controller mode alone: the game's windows, bags, map and menus keep working as they always have. Every Wanderer window answers the controller too: the cross moves from button to button, a gold frame on your choice, the bottom button clicks, the right one closes, the top one is the right click and the right stick scrolls.",
         "The triggers switch between the open windows, the game's included, and closing one brings you back where you were. Menus become cards, the touchpad button opens Wanderer's bar at the top of the screen, from which the whole family opens, and in a fight every button goes back to the game. Your action bars stay in view and fade only during conversations. Settings that need a mouse or a keyboard say so, and the words on screen follow at once when you switch between the mouse and the controller.",
+        "What the mouse does by dragging or hovering has its way on the controller too: placing the pieces of the screen, moving and resizing windows, opening the raid markers, playing emotes and giving shortcuts to its buttons. The chat is read line by line, each line with its actions, and answered on Wanderer's on-screen keyboard.",
         "Hold the left trigger and press View (Create on a PlayStation controller) to enter Wanderer's bar: it works on every controller now, not only with the touchpad."
       ]
     }
@@ -212,7 +215,7 @@
       },
       {
         "q": "Does it work with ElvUI, Questie or other addons?",
-        "a": "Yes. When another addon already does a job, ElvUI for unit frames, Questie, TomTom, Postal, Bagnon and many more, Wanderer steps aside for that job and its option says who does it."
+        "a": "Yes. Wanderer does its work whatever else is loaded. If two addons do the same job, you see both, and you turn one off in its own options: Wanderer never turns another addon off and never touches its settings. One quiet notice per character tells you when it meets one. It also uses what they know: the marks of GatherMate2 and HandyNotes, Spoken's voice, Total RP 3 profiles, Pawn scales, Auctionator prices."
       },
       {
         "q": "Does it work with a controller?",
@@ -231,8 +234,8 @@
         "a": "Yes, completely, and nothing leaves your game: no communication with other players or websites."
       },
       {
-        "q": "Does it work with GatherMate2, HandyNotes and Questie?",
-        "a": "Yes. The icon drawers of other addons manage Wanderer's minimap button like any other, and the marks that GatherMate2, HandyNotes or Questie draw on the minimap stay on it."
+        "q": "Does it work with GatherMate2 and HandyNotes?",
+        "a": "Yes. The icon drawers of other addons manage Wanderer's minimap button like any other, and the Atlas shows the marks of GatherMate2 and HandyNotes."
       }
     ]
   },
@@ -267,7 +270,7 @@
     "languages": "Languages",
     "languagesValue": "{count} languages",
     "compatibility": "Works with",
-    "compatibilityValue": "ElvUI, Questie, GatherMate2, HandyNotes, Total RP 3",
+    "compatibilityValue": "ElvUI, Plater, GatherMate2, HandyNotes, Total RP 3, Pawn",
     "updated": "Last update",
     "updatedValue": "{date}, version {version}",
     "platforms": "Download",
@@ -306,8 +309,8 @@
   },
   "training": {
     "alt": "Wanderer Training logo",
-    "tagline": "What your trainer holds",
-    "summary": "What your trainers still have for you and what it will cost, counted for the way you play, and your talents planned."
+    "tagline": "Your new ranks, on your bars",
+    "summary": "New spell ranks go on your action bars by themselves. What your trainers hold and what it costs, counted for the way you play, and your talents planned."
   },
   "outfits": {
     "alt": "Wanderer Outfits logo",
@@ -333,5 +336,62 @@
     "alt": "Wanderer Adventures logo: a stone portal with a lantern, an open book and gold coins",
     "tagline": "Groups and runs",
     "summary": "A group finder window, dungeons first, and a run book that tells what each dungeon or farming tour brings per hour."
+  },
+  "asked": {
+    "kicker": "Already here",
+    "title": "What players ask for, and Wanderer already does",
+    "intro": "These are the things asked for again and again in forums and comments. Each one is in Wanderer today, and each card opens its page.",
+    "items": [
+      {
+        "title": "New spell ranks on your bars",
+        "text": "Learn a rank and the buttons that carried the old one take it, never in a fight. One click undoes it all.",
+        "link": "training"
+      },
+      {
+        "title": "A controller for every window",
+        "text": "The cross, the buttons and an on-screen keyboard everywhere, plus placing the pieces of the screen, moving and resizing windows, raid markers, emotes and the chat line by line.",
+        "link": "#controller"
+      },
+      {
+        "title": "Where a recipe is sold",
+        "text": "A recipe to learn says where it is sold, and Go there puts the place on your route or map.",
+        "link": "professions"
+      },
+      {
+        "title": "Quest chains as a tree",
+        "text": "The quests of a place drawn as a tree, with the ones that open each.",
+        "link": "quests"
+      },
+      {
+        "title": "Quest items apart",
+        "text": "Quest items marked apart, and those that no longer serve gathered in Finished quests.",
+        "link": "bags"
+      },
+      {
+        "title": "The bank, bag by bag",
+        "text": "Your bank arranged like your bags, by kind or bag by bag.",
+        "link": "bags"
+      },
+      {
+        "title": "Gathering places, nothing to import",
+        "text": "Herbs and veins on your atlas and minimap, possible or confirmed, learned as you gather.",
+        "link": "maps"
+      },
+      {
+        "title": "An advised price never under the merchant's",
+        "text": "Advised prices never go under what a merchant gives, and lure prices are set aside.",
+        "link": "auction"
+      },
+      {
+        "title": "A reward chosen in two steps",
+        "text": "A hurried Space never pays for you, and the choices already read stay dimmed.",
+        "link": "#scenes"
+      },
+      {
+        "title": "The old or the new look of the unit frames",
+        "text": "Ink lines, the bars of 2004 or the game's own frames: your choice.",
+        "link": "#frames"
+      }
+    ]
   }
 }

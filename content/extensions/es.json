@@ -16,14 +16,14 @@
         "description": "Wanderer Bags, addon gratuito para WoW Forever: bolsas y banco en una ventana, ordenados por tipo, materiales por profesión, nada vendido por error."
       },
       "h1": "Todas tus bolsas y tu banco en una sola ventana tranquila",
-      "lead": "Wanderer Bags es una extensión gratuita de Wanderer para World of Warcraft Forever. Reúne todas las bolsas que llevas en una sola ventana, ordena lo que cargas tal como tú lo piensas, protege lo importante de una venta descuidada y lleva tu banco contigo, incluso lejos del banquero. Las casillas son las del propio juego, y una casilla de verificación te devuelve las bolsas del juego.",
+      "lead": "Wanderer Bags es una extensión gratuita de Wanderer para World of Warcraft Forever. Reúne todas las bolsas que llevas en una sola ventana, ordena lo que cargas tal como tú lo piensas, protege lo importante de una venta descuidada y lleva tu banco contigo, ordenado como tus bolsas, incluso lejos del banquero. Los objetos de misión se marcan aparte, y los que ya no sirven se reúnen en su propia sección. Las casillas son las del propio juego, y una casilla de verificación te devuelve las bolsas del juego.",
       "sections": [
         {
           "id": "window",
           "h2": "¿Cómo ver todas las bolsas en una sola ventana en WoW Forever?",
           "paragraphs": [
             "Instala Wanderer Bags con Wanderer: tus bolsas se abren en una ventana dibujada como todas las de Wanderer. Las casillas son las del propio juego: un clic derecho usa un objeto, arrastrar lo mueve, y las descripciones, los tiempos de reutilización y el brillo de los objetos nuevos son exactamente los que conoces. Con mando, el botón inferior usa un objeto y el superior lo toma en la mano.",
-            "Ordenado por tipo, primero aparece lo que acabas de recoger, luego el equipo, los consumibles, los materiales, las misiones y el resto, la chatarra al final. Carcajes, bolsas de munición, bolsas de almas y bolsas de profesión tienen cada uno su propia casilla libre, y mientras la ventana está abierta cada objeto conserva su sitio: nada se desliza bajo tu ratón. Si lo prefieres, bolsa por bolsa, cada hueco en su sitio. El tamaño de las casillas y cuántas hay por fila los decides tú."
+            "Ordenado por tipo, primero aparece lo que acabas de recoger, luego el equipo, los consumibles, los materiales, las misiones y el resto, la chatarra al final. Carcajes, bolsas de munición, bolsas de almas y bolsas de profesión tienen cada uno su propia casilla libre, y mientras la ventana está abierta cada objeto conserva su sitio: nada se desliza bajo tu ratón. Si lo prefieres, bolsa por bolsa, cada hueco en su sitio, en tus bolsas y en tu banco. El tamaño de las casillas y cuántas hay por fila los decides tú."
           ]
         },
         {
@@ -84,7 +84,7 @@
         },
         {
           "q": "¿Funciona con Bagnon, AdiBags o las bolsas de ElvUI?",
-          "a": "Sí. Cuando otro addon se ocupa de tus bolsas, Wanderer Bags se aparta solo, y tus marcas siguen protegiendo lo que se vende a los mercaderes."
+          "a": "Sí. Wanderer Bags hace su trabajo se cargue lo que se cargue. Si otro addon también abre tus bolsas, ves las dos ventanas, y apagas una en sus propias opciones: Wanderer nunca apaga otro addon ni toca sus ajustes. Tus marcas siguen protegiendo lo que se vende a los mercaderes."
         },
         {
           "q": "¿Wanderer Bags funciona con Auctionator?",
@@ -110,7 +110,7 @@
         "description": "Wanderer Auction, addon gratuito para WoW Forever: vende y sigue en una ventana, precio justo, nunca bajo el mercader, y lista de la compra."
       },
       "h1": "La casa de subastas en una ventana tranquila, nunca por debajo del mercader",
-      "lead": "Wanderer Auction es una extensión gratuita de Wanderer para World of Warcraft Forever. Lleva la casa de subastas del propio juego a una sola ventana de Wanderer, para vender, buscar, comprar, seguir tus ventas y leer los precios de los últimos días. Añade una lista de la compra que puedes abrir en cualquier parte. Una regla por encima de todo: nunca vendes por menos de lo que te daría un mercader.",
+      "lead": "Wanderer Auction es una extensión gratuita de Wanderer para World of Warcraft Forever. Lleva la casa de subastas del propio juego a una sola ventana de Wanderer, para vender, buscar, comprar, seguir tus ventas y leer los precios de los últimos días. Añade una lista de la compra que puedes abrir en cualquier parte. Una regla por encima de todo: nunca vendes por menos de lo que te daría un mercader, y un precio señuelo se aparta.",
       "sections": [
         {
           "id": "sell",
@@ -190,7 +190,7 @@
       "faq": [
         {
           "q": "¿Wanderer Auction sustituye a Auctionator?",
-          "a": "No es su intención. Funciona junto a Auctionator o TradeSkillMaster: cuando uno de ellos está instalado, la ventana del juego se queda hasta que eliges la de Wanderer, y el precio en la descripción se deja a Auctionator."
+          "a": "No es su intención. Wanderer Auction hace su trabajo se cargue lo que se cargue: con Auctionator o TradeSkillMaster instalado, ves las dos ventanas, y Wanderer nunca apaga el otro ni toca sus ajustes. Lee un escaneo completo que pide Auctionator, y usa los precios de Auctionator cuando no tiene los suyos."
         },
         {
           "q": "¿Wanderer Auction compra o vende algo por sí solo?",
@@ -242,7 +242,8 @@
           "h2": "¿Cómo recojo todo el correo de subastas de una vez?",
           "paragraphs": [
             "Cada bloque tiene su propio botón Recoger estas: solo las cartas de la casa de subastas, o solo las cartas de jugadores. Coger el oro coge solo el oro. El botón cuenta a medida que avanza y se detiene con un clic; después, la tarjeta dice lo que se ha recogido. Mayús+clic en una carta la recoge sola; Ctrl+clic en la carta de un jugador se la devuelve, tras una pregunta.",
-            "Las bolsas llenas ya no lo detienen todo: un objeto se une a una pila de su clase cuando puede, se guarda un hueco libre, y el resto espera en su carta mientras el oro sigue llegando. Más allá de cincuenta cartas, cuando el servidor trae las siguientes, un clic continúa. Nunca recoge una carta que tendrías que pagar."
+            "Las bolsas llenas ya no lo detienen todo: un objeto se une a una pila de su clase cuando puede, se guarda un hueco libre, y el resto espera en su carta mientras el oro sigue llegando. Más allá de cincuenta cartas, cuando el servidor trae las siguientes, un clic continúa. Nunca recoge una carta que tendrías que pagar.",
+            "El oro de desconocidos se queda en el buzón. Una recogida en bloque (Recoger todo, un grupo, solo el oro) deja intacta cualquier carta con oro de un jugador que no sea uno de tus personajes, un amigo, un miembro de tu hermandad, alguien de tu grupo o un nombre al que escribiste hace poco. Lleva una etiqueta Desconocido y el informe dice cuántas se quedaron. Recoger una a mano pregunta antes."
           ]
         },
         {
@@ -264,7 +265,7 @@
       "faq": [
         {
           "q": "¿Funciona con Postal?",
-          "a": "Sí. Cuando están Postal o el correo de TradeSkillMaster, los botones de recogida de Wanderer Mail se apartan; la tarjeta y la lista de destinatarios se quedan."
+          "a": "Sí. Wanderer Mail hace su trabajo se cargue lo que se cargue. Con Postal o el correo de TradeSkillMaster ves los dos juegos de botones de recogida, y apagas los que no quieras en sus propias opciones: Wanderer nunca apaga otro addon ni toca sus ajustes."
         },
         {
           "q": "¿Puede borrar o enviar cartas por sí solo?",
@@ -282,14 +283,15 @@
         "description": "Wanderer Quests, addon gratuito para WoW Forever: misiones de clase, mazmorras y zonas en cadenas, una ficha para cada una y una lista tranquila."
       },
       "h1": "Las misiones que el mundo te esconde, en una ventana tranquila",
-      "lead": "Wanderer Quests es una extensión gratuita de Wanderer para World of Warcraft Forever. Todas las misiones de tu clase, de cada mazmorra y banda y de cada zona, cada una con las que llevan a ella, y en qué punto estás con cada una. Haz clic en una y su ficha te dice qué hacer, quién la da, a quién entregarla y qué te aporta. En pantalla, una lista tranquila de las misiones que sigues, en tu propio orden, con una misión destacada. No hace falta ninguna otra base de misiones: todo viene incluido.",
+      "lead": "Wanderer Quests es una extensión gratuita de Wanderer para World of Warcraft Forever. Todas las misiones de tu clase, de cada mazmorra y banda y de cada zona, dibujadas como cadenas en un árbol, cada una con las que llevan a ella, y en qué punto estás con cada una. Haz clic en una y su ficha te dice qué hacer, quién la da, a quién entregarla y qué te aporta. En pantalla, una lista tranquila de las misiones que sigues, en tu propio orden, con una misión destacada. No hace falta ninguna otra base de misiones: todo viene incluido.",
       "sections": [
         {
           "id": "tabs",
           "h2": "¿Qué misiones muestra Wanderer Quests?",
           "paragraphs": [
             "Cinco pestañas: tu clase, por tramos de niveles; mazmorras y bandas, con todas las misiones que conducen a ellas; zonas, con la tuya elegida primero; los libros de las bibliotecas; y tu equipo. Solo lo que es para ti: tu raza, tu clase, tu facción.",
-            "Cada lugar se resume con sus niveles y sus recuentos: disponibles, en tu registro, completadas. Un buscador encuentra cualquier misión por su nombre en todas las pestañas a la vez, y las completadas pueden apartarse."
+            "Cada lugar se resume con sus niveles y sus recuentos: disponibles, en tu registro, completadas. Un buscador encuentra cualquier misión por su nombre en todas las pestañas a la vez, y las completadas pueden apartarse.",
+            "Un pequeño infinito dorado sigue al título de cada misión que el mundo antiguo no tenía, nueva en Forever, en las listas, la ventana, la ficha y las escenas."
           ]
         },
         {
@@ -361,7 +363,7 @@
       "faq": [
         {
           "q": "¿Necesito Questie u otro addon de misiones?",
-          "a": "No. Todo lo que sabe Wanderer Quests viene incluido. Si aun así usas Questie o Kaliel's Tracker, Quests se aparta: sus marcas dejan el mapa a los dadores de Questie, y su lista de misiones seguidas deja la pantalla a su seguimiento."
+          "a": "No. Todo lo que sabe Wanderer Quests viene incluido. Si usas también Questie o Kaliel's Tracker, ves los dos: Wanderer Quests hace su trabajo se cargue lo que se cargue, nunca apaga otro addon y nunca toca sus ajustes. Apaga en sus propias opciones las marcas o la lista que no quieras."
         },
         {
           "q": "¿Conoce las misiones añadidas por WoW Forever?",
@@ -391,7 +393,7 @@
         "description": "Wanderer Maps, addon gratuito para WoW Forever: el Atlas, tus misiones como zonas, notas y ruta, una flecha en pantalla, vuelos y barcos incluidos."
       },
       "h1": "El Atlas: tus misiones, tu ruta y tus notas en un gran mapa",
-      "lead": "Wanderer Maps es una extensión gratuita de Wanderer para World of Warcraft Forever. La tecla del mapa del juego abre el Atlas, un gran mapa en la ventana de Wanderer: tus objetivos de misión como zonas, tus notas y tu ruta por etapas, vuelos, barcos, mazmorras y servicios de la ciudad, y un panel lateral para leer un lugar cada vez. Se recorre como el mapa del juego, el mapa del juego sigue a un clic, y una opción devuelve la tecla. En pantalla, una pequeña flecha te lleva a la etapa que sigues, por un camino que cuenta tus rutas de vuelo, los barcos, los zepelines y el tranvía.",
+      "lead": "Wanderer Maps es una extensión gratuita de Wanderer para World of Warcraft Forever. La tecla del mapa del juego abre el Atlas, un gran mapa en la ventana de Wanderer: tus objetivos de misión como zonas, tus notas y tu ruta por etapas, vuelos, barcos, mazmorras y servicios de la ciudad, y un panel lateral para leer un lugar cada vez. Se recorre como el mapa del juego, el mapa del juego sigue a un clic, y una opción devuelve la tecla. En pantalla, una pequeña flecha te lleva a la etapa que sigues, por un camino que cuenta tus rutas de vuelo, los barcos, los zepelines y el tranvía. Los lugares de recolección no necesitan importación: vienen con Wanderer Professions y con tu propia recolección.",
       "sections": [
         {
           "id": "atlas",
@@ -417,14 +419,15 @@
           "h2": "¿Puede el Atlas mostrar dónde vive una criatura?",
           "paragraphs": [
             "Sí, con Wanderer Bestiary. Bajo tus misiones, En este mapa lista las criaturas que piden allí, cada una con su retrato, y un clic abre su tarjeta junto al Atlas.",
-            "Desde la tarjeta de una criatura, En el atlas dibuja dónde vive en zonas de un rojo suave con un borde nítido. El resto del mapa se aparta mientras tanto, la cruz del panel te devuelve el mapa como lo tenías y un clic en una zona vuelve a abrir la tarjeta. Un jefe o un raro que nunca viste guarda su secreto."
+            "Desde la tarjeta de una criatura, En el atlas dibuja dónde vive en zonas de un rojo suave con un borde nítido. El resto del mapa se aparta mientras tanto, la cruz del panel te devuelve el mapa como lo tenías y un clic en una zona vuelve a abrir la tarjeta. Un jefe o un raro que nunca viste guarda su secreto.",
+            "Una capa Raros de la leyenda, desactivada al principio y con Wanderer Bestiary, marca los raros de la zona, con pequeños puntos para los que van de un lado a otro. Un clic abre la tarjeta, Ctrl+clic añade uno a tu ruta. Ninguna alerta, nada en el minimapa, y los que nunca viste siguen secretos si en el bestiario elegiste la sorpresa."
           ]
         },
         {
           "id": "gathering",
           "h2": "¿Puede el mapa mostrar dónde recolectar hierbas y mineral?",
           "paragraphs": [
-            "Sí, con Wanderer Professions. El Atlas y el minimapa muestran las hierbas y las vetas de tus oficios: hierbas para un herborista, vetas para un minero, ambas para ambos, y nada sin ninguno de los dos. Pasa el cursor por un lugar para ver su nombre y la habilidad que pide; los que tu rango aún no puede recolectar salen en gris. Un solo interruptor, Mostrar lugares de recolección, los apaga en cada personaje. Mayús+clic en un lugar da su enlace de mapa, Ctrl+clic lo convierte en una etapa.",
+            "Sí, con Wanderer Professions, y sin nada que importar. El Atlas y el minimapa muestran las hierbas y las vetas de tus oficios: hierbas para un herborista, vetas para un minero, ambas para ambos, y nada sin ninguno de los dos. Pasa el cursor por un lugar para ver su nombre y la habilidad que pide; los que tu rango aún no puede recolectar salen en gris. Un solo interruptor, Mostrar lugares de recolección, los apaga en cada personaje. Mayús+clic en un lugar da su enlace de mapa, Ctrl+clic lo convierte en una etapa.",
             "El minimapa no miente sobre ellos. Cada lugar tiene un estado: posible, un punto pálido pequeño; confirmado, cuando tú o uno de tus personajes recolectó allí, con el icono real; recolectado, oculto un rato; visto vacío, cuando estabas justo delante y el juego no ofreció nada, más pálido unos minutos. Solo lee lo que el juego muestra y nunca cambia un ajuste del juego.",
             "Recolectar enseña al mapa. Una hierba o una veta recolectada confirma el lugar conocido más cercano o añade uno nuevo, así que los lugares que solo tiene Forever se descubren jugando. Lo aprendido pertenece a la cuenta, porque el mundo es compartido. Tu flecha queda despejada: ninguna marca en un círculo alrededor del centro del minimapa, y un lugar a menos de 30 metros se desvanece para dejar ver el punto de rastreo del juego. Solo se dibujan los lugares más cercanos, y el minimapa avisa cuando hay más.",
             "En el Atlas, los lugares confirmados se ven con claridad y los recolectados o vacíos se palidecen. Un botón Ruta de recolección (o /wmaps tour) traza un circuito por los lugares de la zona desde donde estás, los confirmados primero, como tu ruta con su flecha. Pregunta antes de reemplazar una ruta que sigues, y el mismo botón la termina. El tamaño del círculo despejado, la distancia de desvanecimiento, el número de lugares y el tiempo oculto tras recolectar están en los ajustes."
@@ -432,7 +435,7 @@
         },
         {
           "id": "other-addons",
-          "h2": "¿Funciona con GatherMate2, HandyNotes y Questie?",
+          "h2": "¿Funciona con GatherMate2 y HandyNotes?",
           "paragraphs": [
             "Sí. Sus marcas se quedan en el minimapa, donde esos addons las dibujan. El Atlas muestra además los puntos de recolección de GatherMate2 y las notas de HandyNotes, con todos sus complementos, con sus propios iconos, nombres y textos emergentes, según lo que elegiste en cada uno. Un botón de la leyenda y una opción los apagan, y cuando un mapa tiene demasiados, el panel avisa de que solo se muestran los primeros.",
             "Tu propia ruta y tus notas en el minimapa se colocan como lo hacen la mayoría de los addons de mapa, así que los minimapas cuadrados, el zoom, la rotación, los interiores y los bordes se comportan como esperas."
@@ -453,6 +456,7 @@
           "paragraphs": [
             "Sí. Una pequeña flecha que colocas donde quieras apunta hacia la etapa que sigues, con la distancia en metros: dorada en el buen rumbo, ámbar cuando el punto queda detrás de ti. Cerca de una etapa se marca sola y se sigue la siguiente. El propio marcador flotante del juego y una línea de puntos en el minimapa siguen el mismo punto. También da la hora de llegada y, en una ruta, el tiempo de todo el recorrido.",
             "Cuando no sigues ninguna etapa, la flecha apunta al marcador que el juego guarda en tu mapa: el tuyo, un lugar de Wanderer Quests, un instructor. Un clic derecho sobre ella da la siguiente etapa, un nuevo trazado del camino o la ventana.",
+            "Las coordenadas de una guía también valen: /way 45 62 nombre, o varias líneas pegadas de golpe, añaden esos lugares a tu ruta, y /way solo explica cómo. /wmaps way hace lo mismo aunque otro addon ya tenga /way. Haz clic en la marca de un compañero en el Atlas y la flecha te lleva hasta él, con la distancia, hasta que dejes de seguirlo.",
             "Tras una muerte, la flecha apunta a tu cadáver mientras eres un fantasma, y tu ruta vuelve al resucitar."
           ]
         },
@@ -462,6 +466,7 @@
           "paragraphs": [
             "Sí. Para llegar a una etapa, el camino guiado toma la vía más rápida entre ir a pie, las rutas de vuelo que este personaje ha descubierto, los barcos, zepelines y el tranvía del mundo original, y te lleva tramo a tramo: al maestro de vuelo, vuela a, el barco a.",
             "Si quieres, tu piedra de hogar también cuenta cuando se conoce su posada: si aún se está recargando, su espera se tiene en cuenta, y solo se usa cuando sigue siendo lo más rápido.",
+            "La ruta aprende de tus pasos: el lugar por donde pasas de una zona a la siguiente, a pie o montado, se guarda para todos tus personajes, y el camino guiado pasa entonces por ese paso mientras el rodeo siga siendo razonable.",
             "En el Atlas, arrastra una etapa a lo largo de la ruta para cambiar su lugar, y una marca dorada muestra adónde irá. La etapa que sigues sigue siendo la seguida."
           ]
         },
@@ -497,7 +502,7 @@
         },
         {
           "q": "¿Wanderer Maps sustituye a TomTom?",
-          "a": "Hace un trabajo parecido al estilo de Wanderer. Si TomTom está instalado, se conserva su flecha y la de Maps se aparta, así que nunca chocan. Lo mismo ocurre con las flechas de las guías RestedXP y Zygor."
+          "a": "Hace un trabajo parecido al estilo de Wanderer. Con TomTom instalado ves las dos flechas, y apagas una en sus propias opciones: Wanderer nunca apaga otro addon ni toca sus ajustes. Lo mismo ocurre con las flechas de las guías RestedXP y Zygor."
         },
         {
           "q": "¿Camina o vuela por mí?",
@@ -519,12 +524,21 @@
     },
     "training": {
       "meta": {
-        "title": "Wanderer Training: coste de hechizos por rama (WoW Forever)",
-        "description": "Wanderer Training, addon gratuito para WoW Forever: lo que te falta aprender y su coste, solo lo que pide tu rama, rangos al día, talentos planificados."
+        "title": "Wanderer Training: rangos en tus barras (WoW Forever)",
+        "description": "Wanderer Training, addon gratuito de WoW Forever: los rangos nuevos van solos a tus barras de acción, más costes del instructor y talentos planificados."
       },
-      "h1": "Sabe lo que tu instructor guarda para ti, y lo que costará",
-      "lead": "Wanderer Training es una extensión gratuita de Wanderer para World of Warcraft Forever. Una pestaña de tu libro de hechizos muestra todo lo que tus instructores aún tienen para ti (hechizos de clase, habilidades con armas y tomos de demonio) y, sobre todo, lo que costará: ahora, en tu próximo nivel y hasta el último, con tu oro al lado. Solo cuenta lo que vale la pena comprar según cómo juegas, sin ocultar nunca el resto.",
+      "h1": "Los rangos nuevos en tus barras de acción, solos, y lo que guarda tu instructor",
+      "lead": "Wanderer Training es una extensión gratuita de Wanderer para World of Warcraft Forever. Aprende un rango nuevo y los botones de tus barras que llevaban el antiguo toman el nuevo por sí solos, nunca en combate, y un clic lo deshace. Tus macros que nombran un rango anterior se listan y se actualizan con un clic. Una pestaña de tu libro de hechizos muestra además todo lo que tus instructores aún tienen para ti (hechizos de clase, habilidades con armas y tomos de demonio) y lo que costará: ahora, en tu próximo nivel y hasta el último, con tu oro al lado. Solo cuenta lo que vale la pena comprar según cómo juegas, sin ocultar nunca el resto.",
       "sections": [
+        {
+          "id": "ranks",
+          "h2": "¿Los rangos nuevos de hechizos van solos a mis barras de acción?",
+          "paragraphs": [
+            "Sí. Cuando aprendes un rango nuevo, los botones de tus barras que llevaban uno anterior toman el nuevo, nunca durante un combate y nunca con un objeto en la mano. Todos los rangos aprendidos en una visita al instructor se anuncian en un solo aviso, y un clic los deshace todos. Mantén Mayús para dejarlo pasar, y un rango inferior que pusiste tú en una barra se queda donde está.",
+            "Tus macros no cambian solas, porque muchos jugadores nombran un rango inferior a propósito. Las que nombran un rango anterior se cuentan junto con los botones, y un clic les pone tu mejor rango: nada más cambia en el texto, salvo que pasara de 255 letras.",
+            "Los rangos de antes también se cuentan. Tras aprender, una línea lista los botones y macros que aún usan un rango anterior: Actualizar les pone tu mejor rango con un clic, Deshacer devuelve los antiguos, y un clic derecho en Actualizar conserva un rango a propósito."
+          ]
+        },
         {
           "id": "ledger",
           "h2": "¿Cuánto oro necesito para mis próximos hechizos?",
@@ -559,15 +573,6 @@
           ]
         },
         {
-          "id": "ranks",
-          "h2": "¿Puede actualizar los rangos antiguos en mis barras de acción?",
-          "paragraphs": [
-            "Los rangos nuevos van solos a tus barras cuando los aprendes, nunca en combate, y un clic lo deshace. Un rango inferior que pongas tú en una barra se queda allí.",
-            "Sí. Tras aprender, una línea lista los botones que aún usan un rango anterior: Actualizar les pone tu mejor rango, Deshacer devuelve los antiguos, y un clic derecho conserva un rango a propósito. Nunca durante un combate.",
-            "Tus macros también: una que nombra un rango anterior recibe el mejor con el mismo clic, y nada más cambia en ella. En las filas del instructor, cada rango nuevo muestra lo que aporta, el primer número que cambia en su descripción."
-          ]
-        },
-        {
           "id": "talents",
           "h2": "¿Puedo preparar mis talentos hasta el nivel 60?",
           "paragraphs": [
@@ -584,7 +589,7 @@
         },
         {
           "q": "¿Funciona con Naowh Training?",
-          "a": "Sí. Cuando el panel de Naowh en el instructor está activado, Training le cede el sitio en los instructores de clase y su propia ventana queda a un clic."
+          "a": "Sí. Wanderer Training hace su trabajo se cargue lo que se cargue. Si el panel de Naowh en el instructor también está activado, ves los dos, y apagas uno en sus propias opciones: Wanderer nunca apaga otro addon ni toca sus ajustes. Su propia ventana queda a un clic de la del juego."
         },
         {
           "q": "¿Mis elecciones se comparten entre personajes?",
@@ -637,7 +642,8 @@
           "h2": "¿Puedo guardar todo mi equipo y ponérmelo con un clic?",
           "paragraphs": [
             "Sí. Guardar lo que llevo lo guarda todo con un nombre: tu equipo de mazmorra, tu ropa de viaje. Haz clic, pulsa 1 a 9 sobre la ventana o usa una tecla tuya que abre un selector junto al ratón, en cualquier lugar. Un botón Conjuntos espera en la ficha del personaje.",
-            "Cada conjunto dice de un vistazo si está puesto, qué piezas faltan por ponerse, cuáles esperan en el banco y cuáles faltan. Una pieza que falta nunca detiene el resto. Ponte a mano una pieza mejor y un aviso ofrece ponerla en los conjuntos que llevaban la antigua."
+            "Cada conjunto dice de un vistazo si está puesto, qué piezas faltan por ponerse, cuáles esperan en el banco y cuáles faltan. Una pieza que falta nunca detiene el resto. Ponte a mano una pieza mejor y un aviso ofrece ponerla en los conjuntos que llevaban la antigua.",
+            "Tu equipo también se guarda en un archivo a cada cambio, para un análisis posterior, como un perfil de SimulationCraft pero sin hacer nada: cada pieza con su nivel, encantamiento y sufijo, tu nivel, talentos y estadísticas. Hasta 300 fichas, saliendo primero las más antiguas, nunca durante un combate. El juego escribe el archivo al salir o al recargar."
           ]
         },
         {
@@ -681,7 +687,7 @@
       "faq": [
         {
           "q": "¿Cambiará mi equipo cuando no quiero?",
-          "a": "No. Nada se pone solo hasta que ligas un conjunto a un momento, las opciones de pesca están desactivadas, nada cambia durante un combate y una casilla lo desactiva todo. Con ItemRack o los conjuntos automáticos de Naowh Forever, Outfits se aparta para que dos addons nunca te vistan a la vez."
+          "a": "No. Nada se pone solo hasta que ligas un conjunto a un momento, las opciones de pesca están desactivadas, nada cambia durante un combate y una casilla lo desactiva todo. Si ItemRack o los conjuntos automáticos de Naowh Forever también están activados, los dos pueden actuar: deja tus momentos en uno solo. Wanderer nunca apaga otro addon ni toca sus ajustes."
         },
         {
           "q": "¿Usa el gestor de equipo del juego?",
@@ -703,7 +709,7 @@
         "description": "Wanderer Professions, addon gratuito para WoW Forever: cada receta con su icono, componentes en tarjetas, Favor del mercader y una cola de creación."
       },
       "h1": "Tus recetas en un solo banco de trabajo, con calma",
-      "lead": "Wanderer Professions es una extensión gratuita de Wanderer para World of Warcraft Forever. En lugar de la larga tabla gris del juego, tus recetas están en un solo banco de trabajo: cada receta con su icono, la que eliges en grande, sus componentes como tarjetas y solo las dos o tres creaciones que merecen la pena a continuación. Dice lo que sabe y de dónde lo sabe. La ventana del juego sigue a un clic, y nada se fabrica sin un clic tuyo.",
+      "lead": "Wanderer Professions es una extensión gratuita de Wanderer para World of Warcraft Forever. En lugar de la larga tabla gris del juego, tus recetas están en un solo banco de trabajo: cada receta con su icono, la que eliges en grande, sus componentes como tarjetas y solo las dos o tres creaciones que merecen la pena a continuación. Un plan te lleva hasta la habilidad que quieres, y cada receta por aprender dice dónde se vende. Dice lo que sabe y de dónde lo sabe. La ventana del juego sigue a un clic, y nada se fabrica sin un clic tuyo.",
       "sections": [
         {
           "id": "bench",
@@ -734,7 +740,8 @@
           "id": "next",
           "h2": "¿Qué debo fabricar ahora para subir mi habilidad?",
           "paragraphs": [
-            "Dos o tres creaciones para tus próximos puntos, nunca una ruta: primero los puntos más seguros, luego lo que ya puedes hacer. Un control deslizante muestra los colores y las sugerencias con otra habilidad, y nada cambia en el juego.",
+            "Dos o tres creaciones para tus próximos puntos: primero los puntos más seguros, luego lo que ya puedes hacer. Un control deslizante muestra los colores y las sugerencias con otra habilidad, y nada cambia en el juego.",
+            "Un botón Plan abre una hoja desde tu nivel hasta el que quieres: las creaciones en orden, cuántas de cada una más o menos, los componentes en total (bolsas, banco, lo que falta) y el coste estimado con Wanderer Auction. Una receta por aprender entra solo si abre el camino o baja claramente el coste. Nada se fabrica por ti, y nada se calcula en combate.",
             "El siguiente rango indica la habilidad y el nivel que pide, y se te avisa cuando un instructor puede enseñarlo."
           ]
         },
@@ -743,7 +750,7 @@
           "h2": "¿De dónde vienen las recetas, y son correctas para Forever?",
           "paragraphs": [
             "El juego va primero. Cada receta indica si se vio en el juego, si viene de una base de datos del mundo clásico o si su origen es desconocido. Forever puede haber cambiado una receta: lo que viene de la base de datos lo dice, y nada se adivina.",
-            "Las recetas por aprender indican de dónde vienen, con una forma de ir allí con Wanderer Maps o un marcador en el mapa."
+            "Las recetas por aprender indican de dónde vienen: un instructor con su precio, un mercader, criaturas, la recompensa de una misión. Ir allí añade el lugar a tu ruta, o pone un marcador en el mapa, con Wanderer Maps."
           ]
         },
         {
@@ -775,7 +782,7 @@
           "id": "characters",
           "h2": "¿Cuál de mis personajes puede fabricar esto?",
           "paragraphs": [
-            "Una página reúne las profesiones y los tiempos de reutilización de tus personajes, y «¿quién puede hacer esto?» busca entre todos.",
+            "Una página reúne las profesiones y los tiempos de reutilización de tus personajes. En una receta, También y Conocida por listan a tus otros personajes que la conocen, según lo que cada uno dejó al abrir sus profesiones, y «¿quién puede hacer esto?» busca entre todos.",
             "Artesanos de la hermandad, si quieres: está desactivado por defecto. Una vez activado, preguntas con un clic quién puede hacer una receta, y solo responden los miembros que lo activaron."
           ]
         }
@@ -787,7 +794,7 @@
         },
         {
           "q": "¿Fabrica por mí?",
-          "a": "No. Nada se fabrica sin un clic tuyo, y una cola solo empieza cuando la inicias. Sugiere dos o tres creaciones y nunca planifica una ruta."
+          "a": "No. Nada se fabrica sin un clic tuyo, y una cola solo empieza cuando la inicias. Sugiere dos o tres creaciones, y un plan hasta la habilidad que quieres, pero no fabrica nada por ti."
         },
         {
           "q": "¿Con qué addons funciona?",
@@ -868,7 +875,7 @@
         },
         {
           "q": "¿Funciona con ElvUI, Prat o Chattynator?",
-          "a": "Sí. Cuando uno de ellos viste el chat, el aspecto de Wanderer Chat se aparta y solo conserva lo que no choca. Con WIM, tus susurros siguen siendo de WIM."
+          "a": "Sí. Wanderer Chat hace su trabajo se cargue lo que se cargue. Si ElvUI, Prat o Chattynator también visten el chat, ves los dos aspectos, y apagas uno en sus propias opciones. Con WIM, los dos pueden mostrar tus susurros. Wanderer nunca apaga otro addon ni toca sus ajustes."
         },
         {
           "q": "¿Envía algo por sí solo?",
@@ -977,7 +984,8 @@
           "h2": "¿Cómo encuentro grupo de mazmorra en WoW Forever?",
           "paragraphs": [
             "Abre Adventures con /wadventures, el menú de Wanderer, tu tecla del buscador de grupos (una opción) o un botón en la ventana de grupos del juego. Los lugares de tu nivel van primero, en imágenes grandes, cada uno con su número de grupos y cuántos tienen una plaza libre para tu rol. Las bandas, y las misiones y zonas, tienen su página.",
-            "En el lugar elegido, cada grupo aparece en una tarjeta: sus miembros por clase y rol, la corona del líder, las plazas libres con la tuya rodeada de oro, su idioma, su comentario y los jefes ya derrotados. Un campo de búsqueda encuentra un lugar."
+            "En el lugar elegido, cada grupo aparece en una tarjeta: sus miembros por clase y rol, la corona del líder, las plazas libres con la tuya rodeada de oro, su idioma, su comentario y los jefes ya derrotados. Un campo de búsqueda encuentra un lugar.",
+            "Un botón Filtros junto a los roles abre una tarjeta: un lugar para mi rol, a mi nivel, el rol que buscan los jugadores solos, las clases que ver. La lista dice cuántos quedan ocultos por tus filtros, y Mostrar todo los devuelve. Un grupo cuya clase, nivel o rol el juego no dice nunca se oculta."
           ]
         },
         {
@@ -985,6 +993,7 @@
           "h2": "¿Cómo me uno a un grupo o invito a un jugador?",
           "paragraphs": [
             "Unirse abre un susurro al líder, preparado con tu rol y tu nivel, y lo envías con Intro. Los jugadores que buscan solos aparecen bajo los grupos, con Invitar para sumarlos al tuyo.",
+            "Bajo los grupos de un lugar, los anuncios del chat público que buscan jugadores para él, de los últimos 15 minutos, uno por jugador, cada uno con Escribir (Wanderer Chat reconoce los anuncios y aparta a los vendedores de oro). Mientras tu propio anuncio está publicado y queda un hueco libre, los jugadores que te susurran se reúnen arriba: clase, rol, sus palabras, Responder, Invitar y una cruz para descartar. En un líder, un jugador solo, un anuncio o un candidato, ¿Dónde? pregunta al juego por su zona, con tu clic.",
             "Solo se busca cuando haces clic en Actualizar, nunca en combate, y se indica la antigüedad de los resultados. Tu anuncio se publica desde la misma ventana, con tu rol, al hacer clic; la ventana de grupos del juego sigue a un clic."
           ]
         },

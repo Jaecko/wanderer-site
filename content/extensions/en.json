@@ -16,14 +16,14 @@
         "description": "Wanderer Bags, a free WoW Forever addon: bags and bank in one window, sorted by kind, crafting by profession, items kept safe from selling."
       },
       "h1": "All your bags and your bank in one quiet window",
-      "lead": "Wanderer Bags is a free extension of Wanderer for World of Warcraft Forever. It gathers every bag you carry in a single window, sorts what you carry the way you think about it, keeps what matters safe from a careless sale, and brings your bank along, even far from the banker. The squares are the game's own, and one checkbox gives you the game's bags back.",
+      "lead": "Wanderer Bags is a free extension of Wanderer for World of Warcraft Forever. It gathers every bag you carry in a single window, sorts what you carry the way you think about it, keeps what matters safe from a careless sale, and brings your bank along, arranged like your bags, even far from the banker. Quest items are marked apart, and the ones that no longer serve are gathered in their own section. The squares are the game's own, and one checkbox gives you the game's bags back.",
       "sections": [
         {
           "id": "window",
           "h2": "How do I see all my bags in one window in WoW Forever?",
           "paragraphs": [
             "Install Wanderer Bags with Wanderer: your bags open in one window drawn like every Wanderer window. The squares are the game's own: a right click uses an item, a drag moves it, the tooltips, cooldowns and the glow of new items are exactly as you know them. With a controller, the bottom button uses an item and the top one takes it in hand.",
-            "Sorted by kind, what you just picked up comes first, then gear, consumables, crafting, quests and the rest, the junk at the end. Quivers, ammo pouches, soul bags and profession bags each have their own free square, and while the window is open every item keeps its place, so nothing slides under your mouse. If you prefer, bag by bag, each slot in its place. The size of the squares and the number per row are yours."
+            "Sorted by kind, what you just picked up comes first, then gear, consumables, crafting, quests and the rest, the junk at the end. Quivers, ammo pouches, soul bags and profession bags each have their own free square, and while the window is open every item keeps its place, so nothing slides under your mouse. If you prefer, bag by bag, each slot in its place, in your bags and in your bank. The size of the squares and the number per row are yours."
           ]
         },
         {
@@ -84,7 +84,7 @@
         },
         {
           "q": "Does it work with Bagnon, AdiBags or ElvUI's bags?",
-          "a": "Yes. When another addon has your bags, Wanderer Bags steps aside by itself, and your marks still guard what is sold at merchants."
+          "a": "Yes. Wanderer Bags does its work whatever else is loaded. If another addon opens your bags too, you see both windows, and you turn one off in its own options: Wanderer never turns another addon off and never touches its settings. Your marks still guard what is sold at merchants."
         },
         {
           "q": "Does Wanderer Bags work with Auctionator?",
@@ -110,7 +110,7 @@
         "description": "Wanderer Auction, a free WoW Forever addon: sell and follow in one window, a fair price offered, never below a merchant, a shopping list."
       },
       "h1": "The auction house in one quiet window, never below a merchant",
-      "lead": "Wanderer Auction is a free extension of Wanderer for World of Warcraft Forever. It brings the game's own auction house into a single Wanderer window, to sell, search, buy, follow your sales and read the prices of the last days. It adds a shopping list you can open anywhere. One rule above all: you never sell for less than a merchant would give you.",
+      "lead": "Wanderer Auction is a free extension of Wanderer for World of Warcraft Forever. It brings the game's own auction house into a single Wanderer window, to sell, search, buy, follow your sales and read the prices of the last days. It adds a shopping list you can open anywhere. One rule above all: you never sell for less than a merchant would give you, and a lure price is set aside.",
       "sections": [
         {
           "id": "sell",
@@ -190,7 +190,7 @@
       "faq": [
         {
           "q": "Does Wanderer Auction replace Auctionator?",
-          "a": "It is not meant to. It works beside Auctionator or TradeSkillMaster: when one of them is installed, the game's window stays until you choose Wanderer's, and the tooltip price is left to Auctionator."
+          "a": "It is not meant to. Wanderer Auction does its work whatever else is loaded: with Auctionator or TradeSkillMaster installed, you see both windows, and Wanderer never turns the other off nor touches its settings. It reads a full scan that Auctionator asks for, and uses Auctionator's prices when it has none of its own."
         },
         {
           "q": "Does Wanderer Auction buy or sell anything by itself?",
@@ -242,7 +242,8 @@
           "h2": "How do I take all my auction mail at once?",
           "paragraphs": [
             "Each block has its own Take these button: the auction house's letters only, or the players' letters only. Take the gold takes just the gold. The button counts as it goes and stops with a click; afterwards the card says what was taken. Shift+click on a letter takes it alone; Ctrl+click on a player's letter sends it back, after a question.",
-            "Full bags no longer stop everything: an item joins a stack of its own kind when it can, one free slot is kept, and the rest waits in its letter while the gold still comes. Beyond fifty letters, once the server brings the next ones, one click goes on. A letter you would have to pay for is never taken."
+            "Full bags no longer stop everything: an item joins a stack of its own kind when it can, one free slot is kept, and the rest waits in its letter while the gold still comes. Beyond fifty letters, once the server brings the next ones, one click goes on. A letter you would have to pay for is never taken.",
+            "Gold from strangers stays in the box. A bulk take (Take all, a group, the gold alone) leaves whole any letter with gold from a player who is not one of your characters, a friend, a guildmate, someone in your group or a name you wrote to lately. It wears an Unknown tag and the report says how many stayed. Taking one by hand asks first."
           ]
         },
         {
@@ -264,7 +265,7 @@
       "faq": [
         {
           "q": "Does it work with Postal?",
-          "a": "Yes. When Postal or TradeSkillMaster's mailing is there, Wanderer Mail's take buttons step aside; the card and the recipient list stay."
+          "a": "Yes. Wanderer Mail does its work whatever else is loaded. With Postal or TradeSkillMaster's mailing you see both sets of take buttons, and you turn off the ones you do not want in their own options: Wanderer never turns another addon off and never touches its settings."
         },
         {
           "q": "Can it delete or send letters by itself?",
@@ -282,14 +283,15 @@
         "description": "Wanderer Quests, a free WoW Forever addon: every quest of your class, dungeons and zones in chains, a sheet for each, and a calm list of followed quests."
       },
       "h1": "The quests the world hides from you, in one quiet window",
-      "lead": "Wanderer Quests is a free extension of Wanderer for World of Warcraft Forever. Every quest of your class, of every dungeon and raid and of every zone, each with the quests that lead to it, and where you stand with each. Click one and its sheet tells you what to do, who gives it, who takes it back and what it brings you. On your screen, a calm list of the quests you follow, in your own order, with one quest in front. No other quest database is needed: everything ships with it.",
+      "lead": "Wanderer Quests is a free extension of Wanderer for World of Warcraft Forever. Every quest of your class, of every dungeon and raid and of every zone, drawn as chains in a tree, each with the quests that lead to it, and where you stand with each. Click one and its sheet tells you what to do, who gives it, who takes it back and what it brings you. On your screen, a calm list of the quests you follow, in your own order, with one quest in front. No other quest database is needed: everything ships with it.",
       "sections": [
         {
           "id": "tabs",
           "h2": "Which quests does Wanderer Quests show?",
           "paragraphs": [
             "Five tabs: your class, by bands of levels; dungeons and raids, with every quest that leads to them; zones, the one you stand in chosen first; the libraries' books; and your gear. Only what is for you: your race, your class, your side.",
-            "Each place sums itself up with its levels and its counts: to take, in your log, done. A search box finds any quest by name in every tab at once, and the done ones can step aside."
+            "Each place sums itself up with its levels and its counts: to take, in your log, done. A search box finds any quest by name in every tab at once, and the done ones can step aside.",
+            "A small golden infinity follows the title of every quest that the old world did not have, new to Forever, in the lists, the window, the sheet and the scenes."
           ]
         },
         {
@@ -361,7 +363,7 @@
       "faq": [
         {
           "q": "Do I need Questie or another quest addon?",
-          "a": "No. Everything Wanderer Quests knows comes with it. If you use Questie or Kaliel's Tracker anyway, Quests steps aside: its marks leave the map to Questie's givers, and its list of followed quests leaves the screen to their tracker."
+          "a": "No. Everything Wanderer Quests knows comes with it. If you use Questie or Kaliel's Tracker too, you see both: Wanderer Quests does its work whatever else is loaded, never turns another addon off and never touches its settings. Turn off the marks or the list you do not want in its own options."
         },
         {
           "q": "Does it know the quests added by WoW Forever?",
@@ -391,7 +393,7 @@
         "description": "Wanderer Maps, a free WoW Forever addon: the Atlas, your quests as zones, notes and a route, an arrow on screen, flights and boats counted."
       },
       "h1": "The Atlas: your quests, your route and your notes on one big map",
-      "lead": "Wanderer Maps is a free extension of Wanderer for World of Warcraft Forever. The game's map key opens the Atlas, a big map in Wanderer's window: your quest objectives as zones, your notes and your route of steps, flights, boats, dungeons and town services, and a side panel to read one place at a time. It navigates as the game's map does, the game's map stays one click away, and an option gives the key back. On the screen, a small arrow leads you to the step you follow, by a way that counts your flight paths, the boats, zeppelins and tram.",
+      "lead": "Wanderer Maps is a free extension of Wanderer for World of Warcraft Forever. The game's map key opens the Atlas, a big map in Wanderer's window: your quest objectives as zones, your notes and your route of steps, flights, boats, dungeons and town services, and a side panel to read one place at a time. It navigates as the game's map does, the game's map stays one click away, and an option gives the key back. On the screen, a small arrow leads you to the step you follow, by a way that counts your flight paths, the boats, zeppelins and tram. Gathering spots need no import: they come with Wanderer Professions and with your own gathering.",
       "sections": [
         {
           "id": "atlas",
@@ -417,14 +419,15 @@
           "h2": "Can the Atlas show where a creature lives?",
           "paragraphs": [
             "Yes, with Wanderer Bestiary. Under your quests, On this map lists the creatures they ask for there, each with its portrait, and a click opens its card beside the Atlas.",
-            "From a creature's card, On the atlas draws where it lives as soft red zones with a clear edge. The rest of the map steps aside meanwhile, the panel's cross gives you back the map as you had it, and a click in a zone opens the card again. A boss or a rare you never met keeps its secret."
+            "From a creature's card, On the atlas draws where it lives as soft red zones with a clear edge. The rest of the map steps aside meanwhile, the panel's cross gives you back the map as you had it, and a click in a zone opens the card again. A boss or a rare you never met keeps its secret.",
+            "A Rares layer of the legend, off at first and with Wanderer Bestiary, marks the rares of the zone, with small dots for those that roam. A click opens the card, Ctrl+click adds one to your route. No alert, nothing on the minimap, and the ones you never met stay secret if you chose surprise in the bestiary."
           ]
         },
         {
           "id": "gathering",
           "h2": "Can the map show where to gather herbs and ore?",
           "paragraphs": [
-            "Yes, with Wanderer Professions. The Atlas and the minimap show the herbs and veins of your trades: herbs for an herbalist, veins for a miner, both for both, and nothing without either trade. Hover a spot for its name and the skill it asks; the ones your rank cannot gather yet are grayed. One switch, Show gathering spots, turns them off for each character. Shift+click a spot for its map link, Ctrl+click to make it a step.",
+            "Yes, with Wanderer Professions, and with nothing to import. The Atlas and the minimap show the herbs and veins of your trades: herbs for an herbalist, veins for a miner, both for both, and nothing without either trade. Hover a spot for its name and the skill it asks; the ones your rank cannot gather yet are grayed. One switch, Show gathering spots, turns them off for each character. Shift+click a spot for its map link, Ctrl+click to make it a step.",
             "The minimap does not lie about them. Each place has a state: possible, a small pale dot; confirmed, when you or one of your characters gathered there, with the real icon; gathered, hidden for a while; seen empty, when you stood right in front of it and the game offered nothing, paler for a few minutes. It only reads what the game shows and never changes a game setting.",
             "Gathering teaches the map. An herb or a vein you gather confirms the nearest known place or adds a new one, so the places only Forever has are found by playing. What is learned belongs to the account, since the world is shared. Your arrow stays clear: no mark in a circle around the middle of the minimap, and a spot closer than 30 yards fades so the game's own tracking dot shows. Only the nearest spots are drawn, and the minimap says when there are more.",
             "In the Atlas, confirmed places show clearly and gathered or empty ones pale. A Gathering tour button (or /wmaps tour) lays a loop through the zone's places from where you stand, the confirmed ones first, as your route with its arrow. It asks before replacing a route you follow, and the same button ends it. The size of the clear circle, the fade distance, the number of spots and the time hidden after gathering are in the settings."
@@ -432,7 +435,7 @@
         },
         {
           "id": "other-addons",
-          "h2": "Does it work with GatherMate2, HandyNotes and Questie?",
+          "h2": "Does it work with GatherMate2 and HandyNotes?",
           "paragraphs": [
             "Yes. Their marks stay on the minimap, where those addons draw them. The Atlas also shows the gathering nodes of GatherMate2 and the notes of HandyNotes, with all its plugins, with their own icons, names and tooltips, following what you chose in each. A button of the legend and an option turn them off, and when a map holds too many, the panel says that only the first ones are shown.",
             "Your own route and notes on the minimap are placed the way most map addons do it, so square minimaps, zoom, rotation, indoors and edges behave as you expect."
@@ -453,6 +456,7 @@
           "paragraphs": [
             "Yes. A small arrow you place where you like points toward the step you follow, with the distance in yards: gold on course, amber when the point is behind you. Near a step it ticks itself and the next one is followed. The game's own floating marker and a dotted line on the minimap follow the same point. It also gives the time of arrival and, on a route, the time for all of it.",
             "When no step is followed, the arrow points to the pin the game keeps on your map: yours, a place from Wanderer Quests, a trainer. A right click on it gives the next step, a new plan of the way, or the window.",
+            "Coordinates from a guide work too: /way 45 62 name, or several lines pasted at once, add those places to your route, and /way alone says how. /wmaps way does the same even when another addon already holds /way. Click a companion's mark in the Atlas and the arrow leads you to them, with the distance, until you stop following.",
             "After a death, the arrow points to your corpse while you are a ghost, and your route comes back at resurrection."
           ]
         },
@@ -462,6 +466,7 @@
           "paragraphs": [
             "Yes. To reach a step, the guided way takes the quickest road through your feet, the flight paths this character has found, the boats, zeppelins and tram of the original world, and leads you leg by leg: to the flight master, fly to, the boat to.",
             "If you wish, your hearthstone counts too when its inn is known: still cooling down, its wait is counted, and it is only taken when it still comes first.",
+            "The route learns from your steps: where you cross from one zone to the next, on foot or mounted, is kept for all your characters, and the guided way then goes through that passage while the detour stays reasonable.",
             "In the Atlas, drag a step along the route to change its place, a gold mark showing where it will go. The step you follow stays followed."
           ]
         },
@@ -497,7 +502,7 @@
         },
         {
           "q": "Does Wanderer Maps replace TomTom?",
-          "a": "It does a similar job in Wanderer's style. If TomTom is installed, its arrow is kept and Maps' arrow steps aside, so the two never fight. The same goes for the arrows of the RestedXP and Zygor guides."
+          "a": "It does a similar job in Wanderer's style. With TomTom installed you see both arrows, and you turn one off in its own options: Wanderer never turns another addon off and never touches its settings. The same goes for the arrows of the RestedXP and Zygor guides."
         },
         {
           "q": "Does it walk or fly for me?",
@@ -519,12 +524,21 @@
     },
     "training": {
       "meta": {
-        "title": "Wanderer Training: spell costs for your spec (WoW Forever)",
-        "description": "Wanderer Training, a free WoW Forever addon: what your trainers have left and its cost, only what your spec needs, ranks updated, talents planned."
+        "title": "Wanderer Training: spell ranks on your bars (WoW Forever)",
+        "description": "Wanderer Training, a free WoW Forever addon: new spell ranks go on your action bars by themselves, plus trainer costs and talent plans."
       },
-      "h1": "Know what your trainer holds for you, and what it will cost",
-      "lead": "Wanderer Training is a free extension of Wanderer for World of Warcraft Forever. A tab of your spellbook shows everything your trainers still have for you, class spells, weapon skills and demon tomes, and above all what it will cost: now, at your next level and up to the last one, with your gold beside it. It counts only what is worth buying for the way you play, without ever hiding the rest.",
+      "h1": "New spell ranks on your action bars by themselves, and what your trainer holds",
+      "lead": "Wanderer Training is a free extension of Wanderer for World of Warcraft Forever. Learn a new rank and the buttons of your bars that carried the old one take it by themselves, never in a fight, and one click undoes it. Your macros that name an older rank are listed and updated in one click. A tab of your spellbook also shows everything your trainers still have for you, class spells, weapon skills and demon tomes, and what it will cost: now, at your next level and up to the last one, with your gold beside it. It counts only what is worth buying for the way you play, without ever hiding the rest.",
       "sections": [
+        {
+          "id": "ranks",
+          "h2": "Do new spell ranks go on my action bars by themselves?",
+          "paragraphs": [
+            "Yes. When you learn a new rank, the buttons of your bars that carried an older one take it, never during a fight and never with an item in your hand. All the ranks learned in one visit to the trainer are told in one notice, and one click undoes them all. Hold Shift to let it pass, and a lower rank you placed on a bar yourself stays where it is.",
+            "Your macros do not change by themselves, since many players name a lower rank on purpose. The ones that name an older rank are counted with the buttons, and one click puts your best rank in them: nothing else in the text changes, unless it would grow past 255 letters.",
+            "Ranks from before are counted too. After learning, a line lists the buttons and macros still on an older rank: Update puts your best rank on them in one click, Undo puts the old ones back, and a right click on Update keeps a rank on purpose."
+          ]
+        },
         {
           "id": "ledger",
           "h2": "How much gold do I need for my next spells?",
@@ -559,15 +573,6 @@
           ]
         },
         {
-          "id": "ranks",
-          "h2": "Can it update the old ranks on my action bars?",
-          "paragraphs": [
-            "New ranks go on your bars by themselves when you learn them, never during a fight, and one click undoes it. A lower rank you put on a bar yourself stays there.",
-            "Yes. After learning, a line lists the buttons still using an older rank: Update puts your best rank on them, Undo puts the old ones back, and a right click keeps a rank on purpose. Never during a fight.",
-            "Your macros follow: one that names an older rank gets your best one on the same click, nothing else in it changes. On the trainer's rows, each new rank shows what it brings, the first number that changes in its description."
-          ]
-        },
-        {
           "id": "talents",
           "h2": "Can I plan my talents up to level 60?",
           "paragraphs": [
@@ -584,7 +589,7 @@
         },
         {
           "q": "Does it work with Naowh Training?",
-          "a": "Yes. When Naowh's panel at the trainer is on, Training makes way at class trainers and its own window stays one click away."
+          "a": "Yes. Wanderer Training does its work whatever else is loaded. If Naowh's panel is on at the trainer too, you see both, and you turn one off in its own options: Wanderer never turns another addon off and never touches its settings. Its own window is one click away from the game's."
         },
         {
           "q": "Are my choices shared between characters?",
@@ -637,7 +642,8 @@
           "h2": "Can I save my whole gear and wear it in one click?",
           "paragraphs": [
             "Yes. Keep what I wear saves everything under a name: your dungeon gear, your travel clothes. Click it, press 1 to 9 over the window, or use a key of yours that opens a chooser at the mouse, anywhere. An Outfits button waits on the character sheet.",
-            "Each outfit says at a glance whether it is worn, which pieces are still to put on, which wait in the bank and which are missing. A missing piece never stops the rest. Put a better piece on by hand and a notice offers to put it in the outfits that took the old one."
+            "Each outfit says at a glance whether it is worn, which pieces are still to put on, which wait in the bank and which are missing. A missing piece never stops the rest. Put a better piece on by hand and a notice offers to put it in the outfits that took the old one.",
+            "Your gear is also kept in a file at each change, for an analysis later, like a SimulationCraft profile but without doing anything: each piece with its level, enchantment and suffix, your level, talents and stats. Up to 300 sheets, the oldest leaving first, never during a fight. The game writes the file when you log out or reload."
           ]
         },
         {
@@ -681,7 +687,7 @@
       "faq": [
         {
           "q": "Will it change my gear when I do not want it to?",
-          "a": "No. Nothing goes on by itself until you tie an outfit to a moment, the fishing options are off, nothing changes during a fight, and one checkbox turns it all off. With ItemRack or Naowh Forever's automatic gear sets, Outfits steps aside so two addons never dress you at the same moment."
+          "a": "No. Nothing goes on by itself until you tie an outfit to a moment, the fishing options are off, nothing changes during a fight, and one checkbox turns it all off. If ItemRack or Naowh Forever's automatic gear sets are on too, both can act: keep your moments in only one of them. Wanderer never turns another addon off and never touches its settings."
         },
         {
           "q": "Does it use the game's equipment manager?",
@@ -703,7 +709,7 @@
         "description": "Wanderer Professions, a free WoW Forever addon: every recipe with its icon, reagents as cards, the next crafts worth doing, Merchant's Favor and a queue."
       },
       "h1": "Your recipes on one calm workbench",
-      "lead": "Wanderer Professions is a free extension of Wanderer for World of Warcraft Forever. In place of the game's long grey table, your recipes stand on one workbench: every recipe with its icon, the one you choose shown large, its reagents laid out as cards, and only the two or three crafts worth doing next. It says what it knows and where that comes from. The game's own window stays one click away, and nothing is ever made without a click of yours.",
+      "lead": "Wanderer Professions is a free extension of Wanderer for World of Warcraft Forever. In place of the game's long grey table, your recipes stand on one workbench: every recipe with its icon, the one you choose shown large, its reagents laid out as cards, and only the two or three crafts worth doing next. A plan leads you to the skill you want, and each recipe still to learn says where it is sold. It says what it knows and where that comes from. The game's own window stays one click away, and nothing is ever made without a click of yours.",
       "sections": [
         {
           "id": "bench",
@@ -734,7 +740,8 @@
           "id": "next",
           "h2": "What should I craft next to raise my skill?",
           "paragraphs": [
-            "Two or three crafts for your next points, never a route: the surest points first, then what you can already make. A slider shows the colors and the suggestions at another skill, and nothing changes in the game.",
+            "Two or three crafts for your next points: the surest points first, then what you can already make. A slider shows the colors and the suggestions at another skill, and nothing changes in the game.",
+            "A Plan button opens a sheet from your level to the one you want: the crafts in order, about how many of each, the reagents in all (bags, bank, what is missing) and the estimated cost with Wanderer Auction. A recipe to learn enters it only if it opens the way or clearly lowers the cost. Nothing is made for you, and nothing is worked out in a fight.",
             "The next rank says the skill and level it asks, and you are told when a trainer can teach it."
           ]
         },
@@ -743,7 +750,7 @@
           "h2": "Where do the recipes come from, and are they right for Forever?",
           "paragraphs": [
             "The game comes first. Each recipe says if it was seen in the game, comes from a database of the classic world, or has an unknown source. Forever may have changed a recipe: what comes from the database says so, and nothing is guessed.",
-            "Recipes still to learn say where they come from, with a way to go there with Wanderer Maps or a pin on the map."
+            "Recipes still to learn say where they come from: a trainer with its price, a merchant, creatures, a quest reward. Go there adds the place to your route, or sets a pin on the map, with Wanderer Maps."
           ]
         },
         {
@@ -775,7 +782,7 @@
           "id": "characters",
           "h2": "Which of my characters can make this?",
           "paragraphs": [
-            "One page gathers your characters' professions and cooldowns, and \"who can make this?\" searches across all of them.",
+            "One page gathers your characters' professions and cooldowns. On a recipe, Also and Known by list your other characters that know it, from what each left when it opened its professions, and \"who can make this?\" searches across all of them.",
             "Guild crafters, if you want: this is off by default. Once on, you can ask who can make a recipe with one click, and only members who switched it on answer."
           ]
         }
@@ -787,7 +794,7 @@
         },
         {
           "q": "Does it craft for me?",
-          "a": "No. Nothing is ever made without a click of yours, and a queue only starts when you start it. It suggests two or three crafts and never plans a route."
+          "a": "No. Nothing is ever made without a click of yours, and a queue only starts when you start it. It suggests two or three crafts, and a plan up to the skill you want, but it makes nothing for you."
         },
         {
           "q": "Which addons does it work with?",
@@ -868,7 +875,7 @@
         },
         {
           "q": "Does it work with ElvUI, Prat or Chattynator?",
-          "a": "Yes. When one of them dresses the chat, Wanderer Chat's look steps aside and keeps only what does not clash. With WIM, your whispers stay WIM's."
+          "a": "Yes. Wanderer Chat does its work whatever else is loaded. If ElvUI, Prat or Chattynator dress the chat too, you see both looks, and you turn one off in its own options. With WIM, both can show your whispers. Wanderer never turns another addon off and never touches its settings."
         },
         {
           "q": "Does it send anything by itself?",
@@ -977,7 +984,8 @@
           "h2": "How do I find a dungeon group in WoW Forever?",
           "paragraphs": [
             "Open Adventures with /wadventures, Wanderer's menu, your group finder key (an option) or a button in the game's group window. The places at your level come first, as large pictures, each with its number of groups and how many have a free place for your role. Raids, and quests and zones, have their own page.",
-            "For the place chosen, each group stands on a card: its members by class and role, the leader's crown, the free places with yours ringed in gold, its language, its comment and the bosses already defeated. A search field finds a place."
+            "For the place chosen, each group stands on a card: its members by class and role, the leader's crown, the free places with yours ringed in gold, its language, its comment and the bosses already defeated. A search field finds a place.",
+            "A Filters button beside the roles opens a card: a place for my role, at my level, the role lone players seek, the classes to see. The list says how many are hidden by your filters, and Show all brings them back. A group whose class, level or role the game does not say is never hidden."
           ]
         },
         {
@@ -985,6 +993,7 @@
           "h2": "How do I join a group or invite a player?",
           "paragraphs": [
             "Join opens a private message to the leader, ready with your role and level, and you send it with Enter. The players looking alone are listed under the groups, with Invite to ask them into yours.",
+            "Under the groups of a place, the ads of the public chat that look for players for it, from the last 15 minutes, one per player, each with Write (Wanderer Chat recognises the ads and sets gold sellers aside). While your own listing is up and a place is free, the players who whisper you gather at the top: class, role, their words, Reply, Invite and a cross to dismiss. On a leader, a lone player, an ad or a candidate, Where? asks the game for their zone, on your click.",
             "A search happens only when you click Refresh, never in a fight, and the age of the results is shown. Your own listing is posted from the same window, with your role, on your click; the game's group window stays one click away."
           ]
         },

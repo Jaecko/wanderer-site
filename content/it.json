@@ -68,6 +68,7 @@
       "h2": "Si possono vivere missioni e dialoghi come scene cinematografiche?",
       "paragraphs": [
         "Parla con un personaggio: l'interfaccia sfuma, la telecamera si avvicina e le sue parole compaiono pagina per pagina in un pannello in fondo allo schermo. Le missioni élite e di gruppo vengono annunciate prima che tu le accetti, le ricompense mostrano la loro rarità e quella che si vende meglio porta una moneta.",
+        "La scena lascia la scelta nelle tue mani: una ricompensa si sceglie in due passaggi, e uno Spazio premuto troppo in fretta non paga mai una missione che costa oro. Le missioni nuove di Forever portano un piccolo infinito dorato dopo il titolo, negli elenchi, nella finestra, nella scheda e nelle scene.",
         "Spazio per continuare, da 1 a 9 per scegliere, la rotellina per tornare a ciò che è stato detto. Libri, targhe e lettere si aprono in una finestra di lettura che ricorda la tua pagina. Tieni premuto Maiusc e ritrovi la finestra del gioco, quando vuoi. Le scelte già lette appaiono attenuate, mai nascoste, e il pannello va dove vuoi, con lo sfondo chiaro o scuro quanto preferisci."
       ],
       "image": {
@@ -79,9 +80,9 @@
       "id": "frames",
       "h2": "I miei riquadri e le barre della salute possono essere più puliti in WoW Forever?",
       "paragraphs": [
-        "Il tuo riquadro, il bersaglio, il gruppo, i boss e le loro barre di lancio prendono l'aspetto di Wanderer: un ritratto quadrato con il tuo livello e il riposo, salute e risorsa accanto esattamente alla sua altezza, la barra di lancio sotto. Il codice del gioco, i suoi valori e le dimensioni della Modalità modifica restano intatti, e altri tre aspetti sono a una scelta di distanza.",
+        "Il tuo riquadro, il bersaglio, il gruppo, i boss e le loro barre di lancio prendono l'aspetto di Wanderer: un ritratto quadrato con il tuo livello e il riposo, salute e risorsa accanto esattamente alla sua altezza, la barra di lancio sotto. Il codice del gioco, i suoi valori e le dimensioni della Modalità modifica restano intatti, e l'aspetto lo scegli tu: linee d'inchiostro, barre sottili sui riquadri del gioco, le barre classiche del 2004 o l'aspetto del gioco intatto.",
         "Se vuoi, una banda morbida mostra quanto infliggeranno ancora i tuoi danni periodici, con un teschio che si riempie quando coprono ciò che resta, e una banda verde scuro quanto cureranno ancora le tue cure periodiche. Una barra sottile, proprio in cima alla barra della vita del tuo bersaglio (e del tuo focus), mostra la minaccia per tutto il combattimento, da solo come in gruppo: la tua parte rispetto a chi ha il mostro addosso, o il tuo vantaggio sul successivo quando sei tu. Un mostro o un alleato segnato con un simbolo d'incursione mostra sempre la sua barra della vita sopra la testa. E una creatura, una guardia o un giocatore della fazione avversa in PvP porta lì il suo stemma: così sai, prima di colpire, che ci entreresti anche tu. Chi è della tua fazione non ne porta.",
-        "Solo la barra della minaccia prende un colore, al contrario per un difensore, e puoi spostarla. Un mostro preso da un altro giocatore resta grigio: è il colore del gioco stesso, non uno di Wanderer."
+        "Solo la barra della minaccia prende un colore, al contrario per un difensore, e puoi spostarla. Se vuoi, un piccolo elenco in combattimento mostra i mostri che ti hanno nella loro lista di minaccia, ciascuno con la tua parte rispetto a chi la tiene (spento all'inizio). Un mostro preso da un altro giocatore resta grigio: è il colore del gioco stesso, non uno di Wanderer."
       ],
       "image": {
         "file": "frames",
@@ -93,7 +94,7 @@
       "h2": "Gli incantesimi e i potenziamenti della mia classe possono comparire sotto il mio riquadro?",
       "paragraphs": [
         "Sì. Una fila di icone sotto il tuo riquadro mostra gli incantesimi propri della tua classe con il conto alla rovescia e le cariche, come sulle tue barre delle azioni: veleni e potenziamenti del ladro, totem, sigilli e aure, armature, munizioni, frammenti d'anima, pietre della salute, gemme di mana e acqua, Fuoco interiore, grida e posture.",
-        "In combattimento mostra ciò che conta in quel momento. A riposo mostra solo ciò che manca, sta finendo o si esaurisce, con un bordo arancione e un'icona attenuata. Non ti dice mai quale incantesimo lanciare e non fa mai rumore. Una scintilla sulla tua barra della risorsa segue il tick di energia di 2 secondi, o la regola dei 5 secondi del tuo mana. Un druido in forma di orso o di gatto tiene il mana in vista su una terza barra, e l'umore del compagno di un cacciatore sta accanto al suo riquadro, arancione quando vuole mangiare. Tutto si trova sotto Riquadri delle unità, Assistente di classe, attivo per impostazione predefinita, e la fila resta dove sta il tuo riquadro se è installato un altro addon di riquadri (ElvUI...)."
+        "In combattimento mostra ciò che conta in quel momento. A riposo mostra solo ciò che manca, sta finendo o si esaurisce, con un bordo arancione e un'icona attenuata. Non ti dice mai quale incantesimo lanciare e non fa mai rumore. Una scintilla sulla tua barra della risorsa segue il tick di energia di 2 secondi, o la regola dei 5 secondi del tuo mana. Un druido in forma di orso o di gatto tiene il mana in vista su una terza barra, e l'umore del compagno di un cacciatore sta accanto al suo riquadro, arancione quando vuole mangiare. Tutto si trova sotto Riquadri delle unità, Assistente di classe, attivo per impostazione predefinita, e resta al suo posto anche quando un altro addon nasconde il tuo riquadro."
       ]
     },
     {
@@ -114,8 +115,8 @@
       "id": "comfort",
       "h2": "Un solo addon per vendere la cianfrusaglia, riparare, raccogliere il bottino all'istante e pescare con un doppio clic?",
       "paragraphs": [
-        "Wanderer vende la tua cianfrusaglia e ripara dai mercanti, raccoglie il bottino all'istante con il bottino automatico del gioco e ti fa pescare con un doppio clic destro, mentre l'etichetta sopra il galleggiante racconta ogni pesce preso. Ciò che ricompri sempre (frecce, acqua, reagenti) ti viene riproposto con un clic, e gli istruttori hanno un pulsante Impara tutto.",
-        "Quando arrivi in una città, un solo avviso riunisce ciò che ti aspetta lì: riparazioni, nuovi incantesimi, la tua lista della spesa, la posta. Tutto ciò che agisce per te si può disattivare, e tenere premuto Maiusc lascia sempre tutto nelle tue mani.",
+        "Wanderer vende la tua cianfrusaglia e ripara dai mercanti, raccoglie il bottino all'istante con il bottino automatico del gioco e ti fa pescare con un doppio clic destro o con un solo tasto o pulsante del controller che lancia, poi recupera la lenza, mentre l'etichetta sopra il galleggiante racconta ogni pesce preso. Ciò che ricompri sempre (frecce, acqua, reagenti) ti viene riproposto con un clic, e gli istruttori hanno un pulsante Impara tutto.",
+        "Quando arrivi in una città, un solo avviso riunisce ciò che ti aspetta lì: riparazioni, nuovi incantesimi, la tua lista della spesa, la posta. Tutto ciò che agisce per te si può disattivare, e tenere premuto Maiusc lascia sempre tutto nelle tue mani. Gli avvisi arrivano uno alla volta, quelli dello stesso tipo riuniti in uno: un clic destro chiude quello mostrato e arriva il successivo, e Maiusc con un clic destro zittisce quel tipo.",
         "Sotto le schede di un mercante, una riga dice da dove vengono i tuoi riacquisti abituali: «Ricompri spesso». Wanderer li impara da solo da ciò che compri a pile e porti con te quando te ne vai. Non sono la tua lista della spesa, e il suggerimento spiega come fargliene dimenticare uno."
       ]
     },
@@ -124,7 +125,8 @@
       "h2": "Le finestre del mercante, del bottino e dei tiri possono essere calme come il resto?",
       "paragraphs": [
         "Sì. I mercanti si aprono in una finestra di Wanderer: tutta la loro merce in un'unica lista, ognuna col suo prezzo, segnato ciò che non puoi usare o già conosci, e il riacquisto, le riparazioni e la tua cianfrusaglia nello stesso posto. Il bottino si apre in una finestra calma che dice quanto vale ogni cosa, e i tiri di gruppo si riuniscono in una finestra con Necessità, Avidità e Passo. Ognuna conserva un collegamento alla finestra del gioco, e un'impostazione la riporta per sempre.",
-        "Le finestre di Wanderer hanno due stili: il suo, calmo e scuro, o il design del gioco, con le sue cornici, barre del titolo, pulsanti e caselle, a una scelta nelle opzioni. Le altre finestre del gioco mantengono il loro aspetto, e i colori di Wanderer su di esse restano a un'opzione di distanza. Il segnalino di navigazione del gioco mostra la strada verso la missione seguita, e ciò che raccogli sale sul lato dello schermo, denaro compreso, anche quello di una lettera."
+        "Le finestre di Wanderer hanno due stili: il suo, calmo e scuro, o il design del gioco, con le sue cornici, barre del titolo, pulsanti e caselle, a una scelta nelle opzioni. Le altre finestre del gioco mantengono il loro aspetto, e i colori di Wanderer su di esse restano a un'opzione di distanza. Il segnalino di navigazione del gioco mostra la strada verso la missione seguita, e ciò che raccogli sale sul lato dello schermo, denaro compreso, anche quello di una lettera.",
+        "Ogni finestra di Wanderer e delle sue estensioni si ridimensiona dall'angolo, con il mouse o con il controller, e ogni personaggio conserva le sue dimensioni: un doppio clic sull'angolo restituisce la dimensione iniziale. Il contenuto segue: le liste guadagnano righe, le colonne meno utili spariscono quando manca spazio e poi tornano, le schede si dividono la larghezza e i testi vanno a capo. Un'opzione Dimensione delle finestre le ingrandisce tutte insieme, fino a 1,6 volte, mai oltre lo schermo. Un Ctrl+clic su un collegamento a un oggetto lo prova addosso."
       ]
     },
     {
@@ -132,7 +134,7 @@
       "h2": "L'interfaccia può farsi da parte mentre viaggio o sono assente?",
       "paragraphs": [
         "In volo l'interfaccia sfuma, la telecamera si allontana e una scheda annuncia la tua destinazione. Lontano dalla tastiera, la telecamera ti gira lentamente intorno, ti fa sedere accanto al fuoco o si alza sul paesaggio. La modalità foto nasconde tutto con un solo tasto. Se i movimenti della visuale ti danno fastidio, Movimenti calmi lascia la visuale dove l'hai messa e niente scivola sullo schermo.",
-        "La minimappa e il tracciamento delle missioni possono prendere l'aspetto discreto di Wanderer, una barra sottile riunisce il suo menu e le icone dei tuoi addon, e ogni finestra del gioco si apre dove l'hai lasciata, l'ultima cliccata davanti. Quests, la mappa e i tuoi messaggi restano su quella barra; ogni altra finestra aspetta in Altro, una scheda con l'icona e il conteggio di ciascuna, dove una stella la fissa alla barra, per ogni profilo."
+        "La minimappa e il tracciamento delle missioni possono prendere l'aspetto discreto di Wanderer, la mappa può perfino essere quadrata in quello stile (un'opzione, spenta all'inizio), una barra sottile riunisce il suo menu e le icone dei tuoi addon, e ogni finestra del gioco si apre dove l'hai lasciata, l'ultima cliccata davanti. Quests, la mappa e i tuoi messaggi restano su quella barra; ogni altra finestra aspetta in Altro, una scheda con l'icona e il conteggio di ciascuna, dove una stella la fissa alla barra, per ogni profilo."
       ],
       "image": {
         "file": "travel",
@@ -183,6 +185,7 @@
       "paragraphs": [
         "Sì. Wanderer non tocca la modalità controller del gioco: le finestre, le borse, la mappa e i menu del gioco funzionano come sempre. Anche ogni finestra di Wanderer si usa con il controller: la croce direzionale passa da un pulsante all'altro, con una cornice dorata sulla tua scelta, il tasto in basso clicca, quello a destra chiude, quello in alto fa il clic destro e lo stick destro scorre.",
         "I grilletti passano da una finestra aperta all'altra, comprese quelle del gioco, e chiudendone una torni dov'eri. I menu diventano schede, il tasto del touchpad apre la barra di Wanderer in cima allo schermo, da cui si apre tutta la famiglia, e in combattimento ogni tasto torna al gioco. Le tue barre delle azioni restano visibili e si attenuano solo durante le conversazioni. Le impostazioni che richiedono mouse o tastiera lo dicono, e le parole sullo schermo cambiano subito quando passi dal mouse al controller.",
+        "Ciò che il mouse fa trascinando o passando sopra ha la sua via anche sul controller: sistemare i pezzi dello schermo, spostare e ridimensionare le finestre, aprire i segnali del raid, fare le emote e dare scorciatoie ai suoi pulsanti. La chat si legge riga per riga, ogni riga con le sue azioni, e si risponde sulla tastiera a schermo di Wanderer.",
         "Tieni premuto il grilletto sinistro e premi Vista (Crea su un controller PlayStation) per entrare nella barra di Wanderer: ora funziona con ogni controller, non solo con il touchpad."
       ]
     }
@@ -212,7 +215,7 @@
       },
       {
         "q": "Funziona con ElvUI, Questie o altri addon?",
-        "a": "Sì. Quando un altro addon fa già un lavoro (ElvUI per i riquadri, Questie, TomTom, Postal, Bagnon e molti altri), Wanderer si fa da parte per quel lavoro e la sua opzione dice chi se ne occupa."
+        "a": "Sì. Wanderer fa il suo lavoro qualunque altro addon sia caricato. Se due addon fanno lo stesso lavoro, li vedi entrambi e ne spegni uno nelle sue opzioni: Wanderer non spegne mai un altro addon e non tocca mai le sue impostazioni. Un avviso discreto per personaggio ti dice quando ne incontra uno. Usa anche ciò che sanno: i segni di GatherMate2 e HandyNotes, la voce di Spoken, i profili di Total RP 3, le scale di Pawn, i prezzi di Auctionator."
       },
       {
         "q": "Funziona con il controller?",
@@ -231,8 +234,8 @@
         "a": "Sì, del tutto, e nulla esce dal tuo gioco: nessuna comunicazione con altri giocatori o siti web."
       },
       {
-        "q": "Funziona con GatherMate2, HandyNotes e Questie?",
-        "a": "Sì. I cassetti di icone degli altri addon gestiscono il pulsante di Wanderer come qualsiasi altro, e i segni che GatherMate2, HandyNotes o Questie disegnano sulla minimappa restano lì."
+        "q": "Funziona con GatherMate2 e HandyNotes?",
+        "a": "Sì. I cassetti di icone degli altri addon gestiscono il pulsante sulla minimappa di Wanderer come qualsiasi altro, e l'Atlante mostra i segni di GatherMate2 e HandyNotes."
       }
     ]
   },
@@ -267,7 +270,7 @@
     "languages": "Lingue",
     "languagesValue": "{count} lingue",
     "compatibility": "Compatibile con",
-    "compatibilityValue": "ElvUI, Questie, GatherMate2, HandyNotes, Total RP 3",
+    "compatibilityValue": "ElvUI, Plater, GatherMate2, HandyNotes, Total RP 3, Pawn",
     "updated": "Ultimo aggiornamento",
     "updatedValue": "{date}, versione {version}",
     "platforms": "Scarica",
@@ -306,8 +309,8 @@
   },
   "training": {
     "alt": "Logo di Wanderer Training",
-    "tagline": "Cosa ti riserva l'istruttore",
-    "summary": "Ciò che i tuoi istruttori hanno ancora per te e quanto costerà, contato per come giochi, e i tuoi talenti pianificati."
+    "tagline": "I tuoi nuovi gradi, sulle tue barre",
+    "summary": "I nuovi gradi degli incantesimi vanno da soli sulle tue barre delle azioni. Ciò che i tuoi istruttori hanno e quanto costa, contato per come giochi, e i tuoi talenti pianificati."
   },
   "outfits": {
     "alt": "Logo di Wanderer Outfits",
@@ -333,5 +336,62 @@
     "alt": "Logo di Wanderer Adventures: un portale di pietra con una lanterna, un libro aperto e monete d'oro",
     "tagline": "Gruppi e uscite",
     "summary": "Una finestra per cercare un gruppo, prima le spedizioni, e un registro che dice quanto rende all'ora ogni spedizione o giro di farming."
+  },
+  "asked": {
+    "kicker": "Già qui",
+    "title": "Ciò che i giocatori chiedono, e Wanderer già fa",
+    "intro": "Sono le cose chieste e richieste nei forum e nei commenti. Ognuna è già in Wanderer oggi, e ogni scheda apre la sua pagina.",
+    "items": [
+      {
+        "title": "I nuovi gradi degli incantesimi sulle tue barre",
+        "text": "Impari un grado e i pulsanti che portavano il vecchio lo prendono, mai in combattimento. Un clic annulla tutto.",
+        "link": "training"
+      },
+      {
+        "title": "Un controller per ogni finestra",
+        "text": "La croce direzionale, i tasti e una tastiera a schermo in ogni finestra, più sistemare i pezzi dello schermo, spostare e ridimensionare le finestre, i segnali del raid, le emote e la chat riga per riga.",
+        "link": "#controller"
+      },
+      {
+        "title": "Dove si vende una ricetta",
+        "text": "Una ricetta da imparare dice dove si vende, e Vai lì mette il luogo sul tuo percorso o sulla tua mappa.",
+        "link": "professions"
+      },
+      {
+        "title": "Le catene di missioni ad albero",
+        "text": "Le missioni di un luogo disegnate come un albero, con quelle che aprono ciascuna.",
+        "link": "quests"
+      },
+      {
+        "title": "Gli oggetti di missione a parte",
+        "text": "Gli oggetti di missione segnati a parte, e quelli che non servono più riuniti in Missioni concluse.",
+        "link": "bags"
+      },
+      {
+        "title": "La banca, borsa per borsa",
+        "text": "La tua banca ordinata come le tue borse, per tipo o borsa per borsa.",
+        "link": "bags"
+      },
+      {
+        "title": "I luoghi di raccolta, senza niente da importare",
+        "text": "Erbe e filoni sul tuo atlante e sulla minimappa, possibili o confermati, imparati mentre raccogli.",
+        "link": "maps"
+      },
+      {
+        "title": "Un prezzo consigliato mai sotto quello del mercante",
+        "text": "I prezzi consigliati non scendono mai sotto ciò che dà un mercante, e i prezzi civetta sono messi da parte.",
+        "link": "auction"
+      },
+      {
+        "title": "Una ricompensa scelta in due passaggi",
+        "text": "Uno Spazio premuto troppo in fretta non paga mai al posto tuo, e le scelte già lette restano attenuate.",
+        "link": "#scenes"
+      },
+      {
+        "title": "L'aspetto vecchio o nuovo dei riquadri delle unità",
+        "text": "Linee d'inchiostro, le barre del 2004 o i riquadri del gioco: scegli tu.",
+        "link": "#frames"
+      }
+    ]
   }
 }

@@ -783,6 +783,7 @@
           "h2": "Qual dos meus personagens pode fazer isto?",
           "paragraphs": [
             "Uma página reúne as profissões e os tempos de recarga dos seus personagens. Numa receita, Também e Conhecida por listam seus outros personagens que a conhecem, a partir do que cada um deixou ao abrir suas profissões, e \"quem pode fazer isto?\" busca entre todos.",
+            "Na dica de um item de receita, uma linha diz quais dos seus personagens a conhecem e quais podem aprendê-la, com a habilidade pedida ou os pontos que ainda faltam, conforme o que cada um deixou ao abrir suas profissões.",
             "Artesãos da guilda, se quiser: vem desligado. Uma vez ligado, você pergunta com um clique quem pode fazer uma receita, e só respondem os membros que ligaram isso."
           ]
         }

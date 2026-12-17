@@ -783,6 +783,7 @@
           "h2": "Lequel de mes personnages peut fabriquer ceci ?",
           "paragraphs": [
             "Une page réunit les métiers et les temps de recharge de vos personnages. Sur une recette, Aussi et Connue de listent vos autres personnages qui la connaissent, d'après ce que chacun a laissé en ouvrant ses métiers, et « qui peut faire ceci ? » cherche parmi tous.",
+            "Dans l'infobulle d'un objet recette, une ligne dit lesquels de vos personnages la connaissent et lesquels peuvent l'apprendre, avec la compétence demandée ou les points qui manquent encore, d'après ce que chacun a laissé en ouvrant ses métiers.",
             "Les artisans de la guilde, si vous le souhaitez : c'est désactivé par défaut. Une fois activé, vous demandez d'un clic qui peut faire une recette, et seuls les membres qui l'ont activé répondent."
           ]
         }

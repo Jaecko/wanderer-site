@@ -783,6 +783,7 @@
           "h2": "Quale dei miei personaggi può creare questo?",
           "paragraphs": [
             "Una pagina riunisce le professioni e i tempi di recupero dei tuoi personaggi. Su una ricetta, Anche e Conosciuta da elencano gli altri tuoi personaggi che la conoscono, da ciò che ognuno ha lasciato aprendo le sue professioni, e «chi può crearlo?» cerca fra tutti.",
+            "Nella descrizione di un oggetto ricetta, una riga dice quali dei tuoi personaggi la conoscono e quali possono impararla, con l'abilità richiesta o i punti che ancora mancano, in base a ciò che ognuno ha lasciato aprendo le sue professioni.",
             "Artigiani di gilda, se vuoi: è disattivato in partenza. Una volta attivo, chiedi con un clic chi può fare una ricetta, e rispondono solo i membri che lo hanno attivato."
           ]
         }

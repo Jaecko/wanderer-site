@@ -783,6 +783,7 @@
           "h2": "Welcher meiner Charaktere kann das herstellen?",
           "paragraphs": [
             "Eine Seite versammelt die Berufe und Abklingzeiten deiner Charaktere. Bei einem Rezept listen Auch und Bekannt von deine anderen Charaktere auf, die es kennen, nach dem, was jeder beim Öffnen seiner Berufe hinterlassen hat, und „Wer kann das herstellen?“ sucht bei allen.",
+            "Im Tooltip eines Rezeptgegenstands sagt eine Zeile, welche deiner Charaktere das Rezept kennen und welche es lernen können, mit der verlangten Fertigkeit oder den noch fehlenden Punkten, nach dem, was jeder beim Öffnen seiner Berufe hinterlassen hat.",
             "Handwerker der Gilde, wenn du möchtest: Das ist standardmäßig aus. Eingeschaltet fragst du mit einem Klick, wer ein Rezept herstellen kann, und nur Mitglieder, die es eingeschaltet haben, antworten."
           ]
         }

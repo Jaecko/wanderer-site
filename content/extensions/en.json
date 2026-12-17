@@ -783,6 +783,7 @@
           "h2": "Which of my characters can make this?",
           "paragraphs": [
             "One page gathers your characters' professions and cooldowns. On a recipe, Also and Known by list your other characters that know it, from what each left when it opened its professions, and \"who can make this?\" searches across all of them.",
+            "On the tooltip of a recipe item, a line tells which of your characters know it and which can learn it, with the skill it asks or the points still missing, from what each left when it opened its professions.",
             "Guild crafters, if you want: this is off by default. Once on, you can ask who can make a recipe with one click, and only members who switched it on answer."
           ]
         }

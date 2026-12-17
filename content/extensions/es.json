@@ -783,6 +783,7 @@
           "h2": "¿Cuál de mis personajes puede fabricar esto?",
           "paragraphs": [
             "Una página reúne las profesiones y los tiempos de reutilización de tus personajes. En una receta, También y Conocida por listan a tus otros personajes que la conocen, según lo que cada uno dejó al abrir sus profesiones, y «¿quién puede hacer esto?» busca entre todos.",
+            "En la descripción emergente de un objeto de receta, una línea dice cuáles de tus personajes la conocen y cuáles pueden aprenderla, con la habilidad que pide o los puntos que aún faltan, según lo que cada uno dejó al abrir sus profesiones.",
             "Artesanos de la hermandad, si quieres: está desactivado por defecto. Una vez activado, preguntas con un clic quién puede hacer una receta, y solo responden los miembros que lo activaron."
           ]
         }

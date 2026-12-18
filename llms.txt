@@ -2,7 +2,7 @@
 
 > Wanderer is a free family of addons for World of Warcraft Forever. Names leave the heads of everyone around you, a label tells you who someone is when you look at them, conversations become quiet scenes, and the small comforts you would install a dozen addons for are gathered in one. Free, translated into 10 languages, in active development.
 
-Wanderer is a free addon for World of Warcraft Forever, version 1.4.215 (2026-12-18), translated into 10 languages, made by Jaekco.
+Wanderer is a free addon for World of Warcraft Forever, version 1.4.216 (2026-12-18), translated into 10 languages, made by Jaekco.
 
 ## What it does
 
@@ -271,24 +271,24 @@ Wanderer Adventures is a free extension of Wanderer for World of Warcraft Foreve
 
 Page: https://wanderer-addon.com/en/adventures/. Download: https://www.curseforge.com/wow/addons/wanderer-adventures.
 
-### Wanderer Guild
+### Wanderer Guilds
 
-Wanderer Guild is a free extension of Wanderer for World of Warcraft Forever. It replaces the game's guild window for reading: who is online and where, who has been away and since when, notes in full, and a log of the guild kept on your computer. The game's own window stays one click away for what the game keeps to itself, like writing notes and the message of the day.
+Wanderer Guilds is a free extension of Wanderer for World of Warcraft Forever. It replaces the game's guild window for reading: who is online and where, who has been away and since when, notes in full, and a log of the guild kept on your computer. The game's own window stays one click away for what the game keeps to itself, like writing notes and the message of the day.
 
 - Who is online in my guild, and where? Online members come first, by rank, each with their place. The others follow by last visit, with the spot where the game last saw them: away 9 days, Tanaris, in orange after a week and in red after a month. The whole public note sits under the name, and a +N beside a main character counts their alts. The list does not jump under your mouse. While the pointer is over it, its order waits and the data updates in place; it sorts again when you leave. The game's list climbs back to the top each time someone logs in, this one never does. A search field finds names, notes, places, classes, ranks or a range of levels such as 40-50. Filters pick a rank, a class, or a dungeon or raid, to see only the members who can come. Sorting and filters are kept for each character.
 - What can I see and do from a member's card? A click opens the card: name in class color, level, where they are or when they were last seen, rank, arrival date and the other characters of the same player, read from the notes or linked by you. The public note, the officer note (if your rank reads it) and your own private note sit together. From the card you whisper (the line is prepared, you press Enter), invite to your group and, with the right rank, write notes and promote or demote one rank per click. Where the game refuses an action to addons, the card says so once and offers the game's window.
 - Can my guild have a log that lasts? Yes. Arrivals, departures, ranks, levels and the message of the day are kept on your computer, for each guild, up to 600 entries. A departure is written only when two readings in a row confirm it, so there are no false goodbyes, and the first reading of a guild writes nothing. At the top, what changed since you last closed the window. The Guild page shows the message of the day and the information in full, the numbers by rank, the next calendar events and the hours when the guild plays: for each hour of the day, how many are online on average, with the busiest one marked on a 24-hour bar.
 - Can guild members share their details, and is it safe? Sharing is off at first. Once you turn it on, it works only between members who have the addon, through addon messages: nothing is written in any chat channel. Everyone sends only their own sheet, and a sheet is accepted only from its owner. You choose what goes: your main and characters, gear, dungeon keys and raid access, dungeon quests, known recipes, the guild bank you see at the vault. A member's character sheet shows them in 3D beside the window, with gear piece by piece, talents, roles, resistances, professions and reputations, which helps to hand out loot in a raid. The raid tab lists who wants to raid, their roles and the hours they can, from a weekly grid that you fill in only if you wish. The remote guild bank shows the last view a member shared, searched by name, with the game's tooltips, and only to members whose rank is equal or higher than the one who saw it.
-- What does Wanderer Guild offer officers? An Officers tab, visible only with a rank that can promote, remove or read officer notes. It lists the players absent for 14, 30, 60 or 90 days, each player once with all their characters counted, and the members who may deserve a promotion. Nothing is done by itself. A private blacklist, with your reason, stays on your computer and is never sent or shared: a discreet notice if one of them joins the guild or whispers you, and the guild invitation refuses them. Invitations and rank changes go through the game's own commands, on a real click.
+- What does Wanderer Guilds offer officers? An Officers tab, visible only with a rank that can promote, remove or read officer notes. It lists the players absent for 14, 30, 60 or 90 days, each player once with all their characters counted, and the members who may deserve a promotion. Nothing is done by itself. A private blacklist, with your reason, stays on your computer and is never sent or shared: a discreet notice if one of them joins the guild or whispers you, and the guild invitation refuses them. Invitations and rank changes go through the game's own commands, on a real click.
 
-#### Questions about Wanderer Guild
+#### Questions about Wanderer Guilds
 
-- Does Wanderer Guild replace the game's guild window? For reading, yes. The game's window stays one click away, and a small button above it opens Wanderer's. Writing notes and the message of the day, removing a member and rank rights stay in the game's window.
+- Does Wanderer Guilds replace the game's guild window? For reading, yes. The game's window stays one click away, and a small button above it opens Wanderer's. Writing notes and the message of the day, removing a member and rank rights stay in the game's window.
 - Does it send anything to other players without my knowing? No. Sharing is off at first, and then it uses only addon messages between members who have the addon, with the parts you choose. The log and the blacklist never leave your computer.
 - Does it work with the other Wanderer extensions? Yes, and none is required. Chat shares its private note, Mail and Wanderer's close look show the alts, Adventures shows the members online at a dungeon's levels, Professions shows the guild's crafters and Quests shares dungeon quests.
 - Can I play with a controller? Yes, like every Wanderer window. The whole window is crossed with the d-pad, and a member's menu opens from the top button.
 
-Page: https://wanderer-addon.com/en/guild/. Coming soon on CurseForge.
+Page: https://wanderer-addon.com/en/guild/. Download: https://www.curseforge.com/wow/addons/wanderer-guilds.
 
 ## Questions about Wanderer
 

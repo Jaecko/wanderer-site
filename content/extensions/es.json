@@ -1043,11 +1043,11 @@
     },
     "guild": {
       "meta": {
-        "title": "Wanderer Guild: una ventana de hermandad tranquila para WoW Forever",
-        "description": "Wanderer Guild, addon gratuito para WoW Forever: quién está conectado y dónde, quién falta y desde cuándo, notas completas y un registro de la hermandad en tu ordenador."
+        "title": "Wanderer Guilds: una ventana de hermandad tranquila para WoW Forever",
+        "description": "Wanderer Guilds, addon gratuito para WoW Forever: quién está conectado y dónde, quién falta y desde cuándo, notas completas y un registro de la hermandad en tu ordenador."
       },
       "h1": "Una ventana de hermandad que no se mueve y que recuerda",
-      "lead": "Wanderer Guild es una extensión gratuita de Wanderer para World of Warcraft Forever. Sustituye la ventana de hermandad del juego para consultar: quién está conectado y dónde, quién falta y desde cuándo, las notas completas y un registro de la hermandad guardado en tu ordenador. La ventana del juego sigue a un clic para lo que el juego se reserva, como escribir las notas y el mensaje del día.",
+      "lead": "Wanderer Guilds es una extensión gratuita de Wanderer para World of Warcraft Forever. Sustituye la ventana de hermandad del juego para consultar: quién está conectado y dónde, quién falta y desde cuándo, las notas completas y un registro de la hermandad guardado en tu ordenador. La ventana del juego sigue a un clic para lo que el juego se reserva, como escribir las notas y el mensaje del día.",
       "sections": [
         {
           "id": "window",
@@ -1085,7 +1085,7 @@
         },
         {
           "id": "officers",
-          "h2": "¿Qué ofrece Wanderer Guild a los oficiales?",
+          "h2": "¿Qué ofrece Wanderer Guilds a los oficiales?",
           "paragraphs": [
             "Una pestaña Oficiales, visible solo con un rango que pueda ascender, expulsar o leer las notas de oficial. Lista a los jugadores ausentes desde hace 14, 30, 60 o 90 días, cada jugador una vez con todos sus personajes contados, y a los miembros que quizá merezcan un ascenso. Nada se hace solo.",
             "Una lista negra privada, con tu motivo, se queda en tu ordenador y nunca se envía ni se comparte: un aviso discreto si uno de ellos entra en la hermandad o te susurra, y la invitación de hermandad lo rechaza. Las invitaciones y los cambios de rango pasan por los comandos del juego, con un clic real."
@@ -1094,7 +1094,7 @@
       ],
       "faq": [
         {
-          "q": "¿Wanderer Guild sustituye la ventana de hermandad del juego?",
+          "q": "¿Wanderer Guilds sustituye la ventana de hermandad del juego?",
           "a": "Para consultar, sí. La ventana del juego sigue a un clic y un pequeño botón sobre ella abre la de Wanderer. Escribir notas y el mensaje del día, expulsar a un miembro y los derechos de rango siguen en la ventana del juego."
         },
         {

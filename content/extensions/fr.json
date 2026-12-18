@@ -1043,11 +1043,11 @@
     },
     "guild": {
       "meta": {
-        "title": "Wanderer Guild : une fenêtre de guilde calme pour WoW Forever",
-        "description": "Wanderer Guild, addon gratuit pour WoW Forever : qui est en ligne et où, qui est absent et depuis quand, les notes entières, un journal de guilde sur votre ordinateur."
+        "title": "Wanderer Guilds : une fenêtre de guilde calme pour WoW Forever",
+        "description": "Wanderer Guilds, addon gratuit pour WoW Forever : qui est en ligne et où, qui est absent et depuis quand, les notes entières, un journal de guilde sur votre ordinateur."
       },
       "h1": "Une fenêtre de guilde qui ne bouge pas, et qui se souvient",
-      "lead": "Wanderer Guild est une extension gratuite de Wanderer pour World of Warcraft Forever. Elle remplace la fenêtre de guilde du jeu pour la consultation : qui est en ligne et où, qui est absent et depuis quand, les notes en entier, et un journal de la guilde tenu sur votre ordinateur. La fenêtre du jeu reste à un clic pour ce que le jeu garde pour lui, comme écrire les notes et le message du jour.",
+      "lead": "Wanderer Guilds est une extension gratuite de Wanderer pour World of Warcraft Forever. Elle remplace la fenêtre de guilde du jeu pour la consultation : qui est en ligne et où, qui est absent et depuis quand, les notes en entier, et un journal de la guilde tenu sur votre ordinateur. La fenêtre du jeu reste à un clic pour ce que le jeu garde pour lui, comme écrire les notes et le message du jour.",
       "sections": [
         {
           "id": "window",
@@ -1085,7 +1085,7 @@
         },
         {
           "id": "officers",
-          "h2": "Que propose Wanderer Guild aux officiers ?",
+          "h2": "Que propose Wanderer Guilds aux officiers ?",
           "paragraphs": [
             "Un onglet Officiers, visible seulement avec un rang qui peut promouvoir, renvoyer ou lire les notes d'officier. Il liste les joueurs absents depuis 14, 30, 60 ou 90 jours, chaque joueur une fois avec tous ses personnages comptés, et les membres qui méritent peut-être une promotion. Rien ne se fait tout seul.",
             "Une liste noire privée, avec votre raison, reste sur votre ordinateur et n'est jamais envoyée ni partagée : un avis discret si l'un d'eux rejoint la guilde ou vous chuchote, et l'invitation de guilde le refuse. Les invitations et les changements de rang passent par les commandes du jeu, sur un vrai clic."
@@ -1094,7 +1094,7 @@
       ],
       "faq": [
         {
-          "q": "Wanderer Guild remplace-t-il la fenêtre de guilde du jeu ?",
+          "q": "Wanderer Guilds remplace-t-il la fenêtre de guilde du jeu ?",
           "a": "Pour la consultation, oui. La fenêtre du jeu reste à un clic, et un petit bouton au-dessus d'elle ouvre celle de Wanderer. Écrire les notes et le message du jour, renvoyer un membre et les droits des rangs restent dans la fenêtre du jeu."
         },
         {

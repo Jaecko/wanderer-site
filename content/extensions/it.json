@@ -1043,11 +1043,11 @@
     },
     "guild": {
       "meta": {
-        "title": "Wanderer Guild: una finestra di gilda tranquilla per WoW Forever",
-        "description": "Wanderer Guild, addon gratuito per WoW Forever: chi è online e dove, chi è assente e da quando, note intere e un registro della gilda conservato sul tuo computer."
+        "title": "Wanderer Guilds: una finestra di gilda tranquilla per WoW Forever",
+        "description": "Wanderer Guilds, addon gratuito per WoW Forever: chi è online e dove, chi è assente e da quando, note intere e un registro della gilda conservato sul tuo computer."
       },
       "h1": "Una finestra di gilda che sta ferma e che ricorda",
-      "lead": "Wanderer Guild è un'estensione gratuita di Wanderer per World of Warcraft Forever. Sostituisce la finestra di gilda del gioco per la consultazione: chi è online e dove, chi è assente e da quando, le note per intero e un registro della gilda tenuto sul tuo computer. La finestra del gioco resta a un clic per ciò che il gioco tiene per sé, come scrivere le note e il messaggio del giorno.",
+      "lead": "Wanderer Guilds è un'estensione gratuita di Wanderer per World of Warcraft Forever. Sostituisce la finestra di gilda del gioco per la consultazione: chi è online e dove, chi è assente e da quando, le note per intero e un registro della gilda tenuto sul tuo computer. La finestra del gioco resta a un clic per ciò che il gioco tiene per sé, come scrivere le note e il messaggio del giorno.",
       "sections": [
         {
           "id": "window",
@@ -1085,7 +1085,7 @@
         },
         {
           "id": "officers",
-          "h2": "Cosa offre Wanderer Guild agli ufficiali?",
+          "h2": "Cosa offre Wanderer Guilds agli ufficiali?",
           "paragraphs": [
             "Una scheda Ufficiali, visibile solo con un grado che può promuovere, espellere o leggere le note degli ufficiali. Elenca i giocatori assenti da 14, 30, 60 o 90 giorni, ogni giocatore una volta con tutti i suoi personaggi contati, e i membri che forse meritano una promozione. Nulla avviene da solo.",
             "Una lista nera privata, con il tuo motivo, resta sul tuo computer e non viene mai inviata né condivisa: un avviso discreto se uno di loro entra in gilda o ti sussurra, e l'invito di gilda lo rifiuta. Inviti e cambi di grado passano per i comandi del gioco, con un vero clic."
@@ -1094,7 +1094,7 @@
       ],
       "faq": [
         {
-          "q": "Wanderer Guild sostituisce la finestra di gilda del gioco?",
+          "q": "Wanderer Guilds sostituisce la finestra di gilda del gioco?",
           "a": "Per la consultazione, sì. La finestra del gioco resta a un clic e un piccolo pulsante sopra di essa apre quella di Wanderer. Scrivere note e messaggio del giorno, espellere un membro e i diritti dei gradi restano nella finestra del gioco."
         },
         {

@@ -63,7 +63,7 @@
     "min": 500
   },
   "unreleased": [],
-  "comingSoon": ["guild"],
+  "comingSoon": [],
   "removed": [
     "campfire"
   ],

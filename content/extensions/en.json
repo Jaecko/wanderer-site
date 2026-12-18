@@ -1043,11 +1043,11 @@
     },
     "guild": {
       "meta": {
-        "title": "Wanderer Guild: a calm guild window for WoW Forever",
-        "description": "Wanderer Guild, a free WoW Forever addon: see who is online and where, who has been away and since when, full notes, and a guild log kept on your computer."
+        "title": "Wanderer Guilds: a calm guild window for WoW Forever",
+        "description": "Wanderer Guilds, a free WoW Forever addon: see who is online and where, who has been away and since when, full notes, and a guild log kept on your computer."
       },
       "h1": "A guild window that stays put, and remembers",
-      "lead": "Wanderer Guild is a free extension of Wanderer for World of Warcraft Forever. It replaces the game's guild window for reading: who is online and where, who has been away and since when, notes in full, and a log of the guild kept on your computer. The game's own window stays one click away for what the game keeps to itself, like writing notes and the message of the day.",
+      "lead": "Wanderer Guilds is a free extension of Wanderer for World of Warcraft Forever. It replaces the game's guild window for reading: who is online and where, who has been away and since when, notes in full, and a log of the guild kept on your computer. The game's own window stays one click away for what the game keeps to itself, like writing notes and the message of the day.",
       "sections": [
         {
           "id": "window",
@@ -1085,7 +1085,7 @@
         },
         {
           "id": "officers",
-          "h2": "What does Wanderer Guild offer officers?",
+          "h2": "What does Wanderer Guilds offer officers?",
           "paragraphs": [
             "An Officers tab, visible only with a rank that can promote, remove or read officer notes. It lists the players absent for 14, 30, 60 or 90 days, each player once with all their characters counted, and the members who may deserve a promotion. Nothing is done by itself.",
             "A private blacklist, with your reason, stays on your computer and is never sent or shared: a discreet notice if one of them joins the guild or whispers you, and the guild invitation refuses them. Invitations and rank changes go through the game's own commands, on a real click."
@@ -1094,7 +1094,7 @@
       ],
       "faq": [
         {
-          "q": "Does Wanderer Guild replace the game's guild window?",
+          "q": "Does Wanderer Guilds replace the game's guild window?",
           "a": "For reading, yes. The game's window stays one click away, and a small button above it opens Wanderer's. Writing notes and the message of the day, removing a member and rank rights stay in the game's window."
         },
         {

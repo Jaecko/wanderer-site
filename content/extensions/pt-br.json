@@ -1043,11 +1043,11 @@
     },
     "guild": {
       "meta": {
-        "title": "Wanderer Guild: uma janela de guilda tranquila para WoW Forever",
-        "description": "Wanderer Guild, addon gratuito para WoW Forever: quem está online e onde, quem está ausente e desde quando, notas completas e um registro da guilda no seu computador."
+        "title": "Wanderer Guilds: uma janela de guilda tranquila para WoW Forever",
+        "description": "Wanderer Guilds, addon gratuito para WoW Forever: quem está online e onde, quem está ausente e desde quando, notas completas e um registro da guilda no seu computador."
       },
       "h1": "Uma janela de guilda que fica no lugar e que lembra",
-      "lead": "Wanderer Guild é uma extensão gratuita do Wanderer para World of Warcraft Forever. Ela substitui a janela de guilda do jogo para consulta: quem está online e onde, quem está ausente e desde quando, as notas inteiras e um registro da guilda guardado no seu computador. A janela do jogo continua a um clique para o que o jogo guarda para si, como escrever as notas e a mensagem do dia.",
+      "lead": "Wanderer Guilds é uma extensão gratuita do Wanderer para World of Warcraft Forever. Ela substitui a janela de guilda do jogo para consulta: quem está online e onde, quem está ausente e desde quando, as notas inteiras e um registro da guilda guardado no seu computador. A janela do jogo continua a um clique para o que o jogo guarda para si, como escrever as notas e a mensagem do dia.",
       "sections": [
         {
           "id": "window",
@@ -1085,7 +1085,7 @@
         },
         {
           "id": "officers",
-          "h2": "O que o Wanderer Guild oferece aos oficiais?",
+          "h2": "O que o Wanderer Guilds oferece aos oficiais?",
           "paragraphs": [
             "Uma aba Oficiais, visível só com uma patente que possa promover, expulsar ou ler as notas de oficial. Ela lista os jogadores ausentes há 14, 30, 60 ou 90 dias, cada jogador uma vez com todos os seus personagens contados, e os membros que talvez mereçam uma promoção. Nada acontece sozinho.",
             "Uma lista negra privada, com o seu motivo, fica no seu computador e nunca é enviada nem compartilhada: um aviso discreto se um deles entrar na guilda ou sussurrar para você, e o convite de guilda o recusa. Convites e mudanças de patente passam pelos comandos do próprio jogo, com um clique de verdade."
@@ -1094,7 +1094,7 @@
       ],
       "faq": [
         {
-          "q": "O Wanderer Guild substitui a janela de guilda do jogo?",
+          "q": "O Wanderer Guilds substitui a janela de guilda do jogo?",
           "a": "Para consulta, sim. A janela do jogo continua a um clique, e um pequeno botão acima dela abre a do Wanderer. Escrever notas e a mensagem do dia, expulsar um membro e os direitos das patentes continuam na janela do jogo."
         },
         {

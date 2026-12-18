@@ -1043,11 +1043,11 @@
     },
     "guild": {
       "meta": {
-        "title": "Wanderer Guild: ein ruhiges Gildenfenster für WoW Forever",
-        "description": "Wanderer Guild, ein kostenloses Addon für WoW Forever: wer online ist und wo, wer seit wann fehlt, vollständige Notizen und ein Gildenprotokoll auf deinem Computer."
+        "title": "Wanderer Guilds: ein ruhiges Gildenfenster für WoW Forever",
+        "description": "Wanderer Guilds, ein kostenloses Addon für WoW Forever: wer online ist und wo, wer seit wann fehlt, vollständige Notizen und ein Gildenprotokoll auf deinem Computer."
       },
       "h1": "Ein Gildenfenster, das stillhält und sich erinnert",
-      "lead": "Wanderer Guild ist eine kostenlose Erweiterung von Wanderer für World of Warcraft Forever. Sie ersetzt das Gildenfenster des Spiels zum Nachschauen: wer online ist und wo, wer seit wann fehlt, Notizen in voller Länge und ein Protokoll der Gilde auf deinem Computer. Das Fenster des Spiels bleibt einen Klick entfernt für das, was das Spiel für sich behält, etwa Notizen und die Nachricht des Tages zu schreiben.",
+      "lead": "Wanderer Guilds ist eine kostenlose Erweiterung von Wanderer für World of Warcraft Forever. Sie ersetzt das Gildenfenster des Spiels zum Nachschauen: wer online ist und wo, wer seit wann fehlt, Notizen in voller Länge und ein Protokoll der Gilde auf deinem Computer. Das Fenster des Spiels bleibt einen Klick entfernt für das, was das Spiel für sich behält, etwa Notizen und die Nachricht des Tages zu schreiben.",
       "sections": [
         {
           "id": "window",
@@ -1085,7 +1085,7 @@
         },
         {
           "id": "officers",
-          "h2": "Was bietet Wanderer Guild den Offizieren?",
+          "h2": "Was bietet Wanderer Guilds den Offizieren?",
           "paragraphs": [
             "Ein Reiter Offiziere, sichtbar nur mit einem Rang, der befördern, entfernen oder Offiziersnotizen lesen darf. Er listet Spieler, die seit 14, 30, 60 oder 90 Tagen fehlen, jeden Spieler einmal mit allen seinen Charakteren, und Mitglieder, die vielleicht eine Beförderung verdienen. Nichts geschieht von selbst.",
             "Eine private Schwarze Liste mit deinem Grund bleibt auf deinem Computer und wird nie gesendet oder geteilt: ein dezenter Hinweis, wenn einer von ihnen der Gilde beitritt oder dich anflüstert, und die Gildeneinladung lehnt ihn ab. Einladungen und Rangänderungen laufen über die Befehle des Spiels, auf einen echten Klick."
@@ -1094,7 +1094,7 @@
       ],
       "faq": [
         {
-          "q": "Ersetzt Wanderer Guild das Gildenfenster des Spiels?",
+          "q": "Ersetzt Wanderer Guilds das Gildenfenster des Spiels?",
           "a": "Zum Nachschauen ja. Das Fenster des Spiels bleibt einen Klick entfernt, und ein kleiner Knopf darüber öffnet das von Wanderer. Notizen und die Nachricht des Tages schreiben, Mitglieder entfernen und Rangrechte bleiben im Fenster des Spiels."
         },
         {

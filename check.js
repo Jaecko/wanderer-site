@@ -32,7 +32,7 @@ else ok('none in ' + textFiles.length + ' files');
 
 // 2. Every page: one h1, headings in order, alt texts, size, structured data.
 // Every language's page, and its extensions' pages (no video there: a breadcrumb instead).
-const SUBS = [null, 'bags', 'auction', 'mail', 'quests', 'maps', 'training', 'outfits', 'professions', 'chat', 'bestiary', 'adventures'];
+const SUBS = [null, 'bags', 'auction', 'mail', 'quests', 'maps', 'training', 'outfits', 'professions', 'chat', 'bestiary', 'adventures', 'guild'];
 const pages = SUBS.flatMap((sub) => config.languages.map((slug) => ({
 	slug, sub, name: slug + (sub ? '/' + sub : ''), url: SITE + '/' + slug + '/' + (sub ? sub + '/' : ''),
 	file: path.join(DIST, slug, ...(sub ? [sub] : []), 'index.html'),

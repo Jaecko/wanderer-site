@@ -26,7 +26,7 @@ const decode = (s) => s.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/
 
 const titles = {}, descriptions = {};
 // Every language's page, then its extensions' pages (the same checks, but the video and the facts).
-const PAGES = [null, 'bags', 'auction', 'mail', 'quests', 'maps', 'training', 'outfits', 'professions', 'chat', 'bestiary', 'adventures'].flatMap((sub) => config.languages.map((language) => [language, sub]));
+const PAGES = [null, 'bags', 'auction', 'mail', 'quests', 'maps', 'training', 'outfits', 'professions', 'chat', 'bestiary', 'adventures', 'guild'].flatMap((sub) => config.languages.map((language) => [language, sub]));
 for (const [language, sub] of PAGES) {
 	const slug = language + (sub ? '/' + sub : '');
 	const html = read(slug + '/index.html');

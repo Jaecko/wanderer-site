@@ -1040,6 +1040,76 @@
           "a": "Oui, comme dans toutes les fenêtres de Wanderer. Il parle les dix langues du jeu."
         }
       ]
+    },
+    "guild": {
+      "meta": {
+        "title": "Wanderer Guild : une fenêtre de guilde calme pour WoW Forever",
+        "description": "Wanderer Guild, addon gratuit pour WoW Forever : qui est en ligne et où, qui est absent et depuis quand, les notes entières, un journal de guilde sur votre ordinateur."
+      },
+      "h1": "Une fenêtre de guilde qui ne bouge pas, et qui se souvient",
+      "lead": "Wanderer Guild est une extension gratuite de Wanderer pour World of Warcraft Forever. Elle remplace la fenêtre de guilde du jeu pour la consultation : qui est en ligne et où, qui est absent et depuis quand, les notes en entier, et un journal de la guilde tenu sur votre ordinateur. La fenêtre du jeu reste à un clic pour ce que le jeu garde pour lui, comme écrire les notes et le message du jour.",
+      "sections": [
+        {
+          "id": "window",
+          "h2": "Qui est en ligne dans ma guilde, et où ?",
+          "paragraphs": [
+            "Les membres en ligne viennent d'abord, rangés par rang, chacun avec son lieu. Les autres suivent par dernière venue, avec l'endroit où le jeu les a vus en dernier : absent depuis 9 jours, Tanaris, en orange après une semaine et en rouge après un mois. La note publique entière se lit sous le nom, et un +N à côté d'un personnage principal compte ses rerolles.",
+            "La liste ne bouge pas sous la souris. Tant que le pointeur est dessus, son ordre attend et les données se mettent à jour à leur place ; elle se trie à nouveau quand vous sortez. Celle du jeu remonte en haut à chaque connexion, celle-ci jamais.",
+            "Un champ de recherche trouve les noms, notes, lieux, classes, rangs ou une tranche de niveaux comme 40-50. Les filtres choisissent un rang, une classe, ou un donjon ou un raid, pour ne voir que les membres qui peuvent venir. Le tri et les filtres sont gardés pour chaque personnage."
+          ]
+        },
+        {
+          "id": "member",
+          "h2": "Que voir et que faire depuis la fiche d'un membre ?",
+          "paragraphs": [
+            "Un clic ouvre la fiche : nom à la couleur de sa classe, niveau, où il se trouve ou quand on l'a vu pour la dernière fois, rang, date d'arrivée et autres personnages du même joueur, lus dans les notes ou reliés par vous. La note publique, la note d'officier (si votre rang la lit) et votre note privée sont réunies.",
+            "Depuis la fiche, vous chuchotez (la ligne est préparée, vous validez par Entrée), invitez dans votre groupe et, avec le bon rang, écrivez les notes et montez ou descendez d'un rang par clic. Quand le jeu refuse une action aux addons, la fiche le dit une fois et propose la fenêtre du jeu."
+          ]
+        },
+        {
+          "id": "log",
+          "h2": "Ma guilde peut-elle avoir un journal qui dure ?",
+          "paragraphs": [
+            "Oui. Arrivées, départs, rangs, niveaux et message du jour sont gardés sur votre ordinateur, pour chaque guilde, jusqu'à 600 entrées. Un départ n'est écrit que si deux lectures de suite le confirment : pas de faux adieux, et la première lecture d'une guilde n'écrit rien. En tête, ce qui a changé depuis la dernière fois que vous avez fermé la fenêtre.",
+            "La page de la guilde montre le message du jour et les informations en entier, les chiffres par rang, les prochains événements du calendrier et les heures où la guilde joue : pour chaque heure du jour, combien sont en ligne en moyenne, la plus fréquentée marquée sur une barre de 24 heures."
+          ]
+        },
+        {
+          "id": "share",
+          "h2": "Les membres peuvent-ils partager leur fiche, et sans risque ?",
+          "paragraphs": [
+            "Le partage est coupé au départ. Une fois activé, il ne joue qu'entre membres qui ont l'addon, par messages d'addon : rien n'est écrit dans aucun canal du chat. Chacun n'envoie que sa propre fiche, et une fiche n'est acceptée que de son propriétaire. Vous choisissez ce qui part : votre principal et vos personnages, l'équipement, les clés de donjon et accès de raid, les quêtes de donjon, les recettes connues, la banque de guilde que vous voyez au coffre.",
+            "La fiche de personnage d'un membre le montre en 3D à côté de la fenêtre, avec son équipement pièce par pièce, ses talents, rôles, résistances, métiers et réputations, de quoi attribuer le butin en raid. L'onglet des raids dit qui veut en faire, leurs rôles et leurs heures, d'après une grille de la semaine que vous remplissez seulement si vous le souhaitez.",
+            "La banque de guilde à distance montre la dernière vue partagée par un membre, cherchée par nom, avec les infobulles du jeu, et seulement aux membres d'un rang égal ou supérieur à celui qui l'a vue."
+          ]
+        },
+        {
+          "id": "officers",
+          "h2": "Que propose Wanderer Guild aux officiers ?",
+          "paragraphs": [
+            "Un onglet Officiers, visible seulement avec un rang qui peut promouvoir, renvoyer ou lire les notes d'officier. Il liste les joueurs absents depuis 14, 30, 60 ou 90 jours, chaque joueur une fois avec tous ses personnages comptés, et les membres qui méritent peut-être une promotion. Rien ne se fait tout seul.",
+            "Une liste noire privée, avec votre raison, reste sur votre ordinateur et n'est jamais envoyée ni partagée : un avis discret si l'un d'eux rejoint la guilde ou vous chuchote, et l'invitation de guilde le refuse. Les invitations et les changements de rang passent par les commandes du jeu, sur un vrai clic."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Wanderer Guild remplace-t-il la fenêtre de guilde du jeu ?",
+          "a": "Pour la consultation, oui. La fenêtre du jeu reste à un clic, et un petit bouton au-dessus d'elle ouvre celle de Wanderer. Écrire les notes et le message du jour, renvoyer un membre et les droits des rangs restent dans la fenêtre du jeu."
+        },
+        {
+          "q": "Envoie-t-il quelque chose aux autres joueurs à mon insu ?",
+          "a": "Non. Le partage est coupé au départ, puis il n'utilise que des messages d'addon entre membres qui ont l'addon, avec les parties que vous choisissez. Le journal et la liste noire ne quittent jamais votre ordinateur."
+        },
+        {
+          "q": "Fonctionne-t-il avec les autres extensions de Wanderer ?",
+          "a": "Oui, et aucune n'est nécessaire. Chat partage sa note privée, Mail et le regard attentif de Wanderer montrent les rerolles, Adventures montre les membres en ligne aux niveaux d'un donjon, Professions montre les artisans de la guilde et Quests partage les quêtes de donjon."
+        },
+        {
+          "q": "Peut-on jouer à la manette ?",
+          "a": "Oui, comme toute fenêtre de Wanderer. Toute la fenêtre se parcourt à la croix, et le menu d'un membre s'ouvre par le bouton du haut."
+        }
+      ]
     }
   }
 }

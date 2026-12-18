@@ -28,7 +28,9 @@
     "bestiaryCurseforge": "https://www.curseforge.com/wow/addons/wanderer-bestiary",
     "bestiaryGithub": "https://github.com/Jaecko/wanderer-bestiary",
     "adventuresCurseforge": "https://www.curseforge.com/wow/addons/wanderer-adventures",
-    "adventuresGithub": "https://github.com/Jaecko/wanderer-adventures"
+    "adventuresGithub": "https://github.com/Jaecko/wanderer-adventures",
+    "guildCurseforge": "https://www.curseforge.com/wow/addons/wanderer-guilds",
+    "guildGithub": "https://github.com/Jaecko/wanderer-guilds"
   },
   "video": {
     "id": "iptaXzImWI4",
@@ -55,13 +57,13 @@
   },
   "addonGit": "C:/Users/jacks/.wanderer-tools/wanderer.git",
   "addonToc": "C:/Users/jacks/.wanderer-tools/stage/Wanderer/Wanderer.toc",
-  "version": "0.43.0",
+  "version": "1.4.206",
   "downloads": {
     "enabled": false,
     "min": 500
   },
   "unreleased": [],
-  "comingSoon": [],
+  "comingSoon": ["guild"],
   "removed": [
     "campfire"
   ],

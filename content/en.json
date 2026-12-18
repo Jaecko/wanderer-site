@@ -5,7 +5,7 @@
   "nativeName": "English",
   "meta": {
     "title": "Wanderer: immersion and comfort addons for WoW Forever",
-    "description": "Free WoW Forever addons: names hidden above heads, a label on hover, quests as quiet scenes, clean unit frames, and eleven extensions."
+    "description": "Free WoW Forever addons: names hidden above heads, a label on hover, quests as quiet scenes, clean unit frames, and twelve extensions."
   },
   "ui": {
     "skip": "Skip to content",
@@ -126,7 +126,8 @@
       "paragraphs": [
         "Yes. Merchants open in a Wanderer window: all their goods in one list, each with its price, what you cannot use or already know marked, and the buyback, the repairs and your junk in the same place. Loot opens in a calm window that tells what each thing is worth, and group rolls gather in one window with Need, Greed and Pass. Each keeps a link to the game's own window, and a setting brings it back for good.",
         "Wanderer's own windows come in two looks: its own, calm and dark, or the game's own design, with its frames, title bars, buttons and boxes to tick, one choice in the options. The game's other windows keep their look, and Wanderer's colors on them stay one option away. The game's navigation marker shows the way to the quest you follow, and what you pick up rises at the side of the screen, money included, even from a letter.",
-        "Every window of Wanderer and its extensions is resized by its corner, with the mouse or the controller, and each character keeps its sizes: a double click on the corner gives the first size back. The content follows: lists gain rows, less useful columns leave when room is short and return, cards share the width and texts wrap. A Window size option makes them all larger at once, up to 1.6 times, never past your screen. A Ctrl+click on an item link tries it on."
+        "Every window of Wanderer and its extensions is resized by its corner, with the mouse or the controller, and each character keeps its sizes: a double click on the corner gives the first size back. The content follows: lists gain rows, less useful columns leave when room is short and return, cards share the width and texts wrap. A Window size option makes them all larger at once, up to 1.6 times, never past your screen. A Ctrl+click on an item link tries it on.",
+        "Windows open in combat as soon as the game allows it. Dungeon and raid loot rolls keep a history: who chose what, the rolls, the winner and each player's piece."
       ]
     },
     {
@@ -134,7 +135,8 @@
       "h2": "Can the interface step aside while I travel or stay away?",
       "paragraphs": [
         "On a flight the interface fades, the camera steps back and a card names your destination. Away from the keyboard, the camera slowly circles you, sits you by the fire or pulls back over the landscape. Photo mode hides everything with one key. If camera movement bothers you, Calm movements keeps the camera where you put it and lets nothing slide on screen.",
-        "The minimap and the quest tracker can take Wanderer's quiet look, the map can even be square in that style (an option, off at first), a slim bar gathers its menu and your addons' icons, and every game window opens where you left it, the last one clicked in front. Quests, the map and your messages stay on that bar; every other window waits in More, a card with each one's icon and count, where a star pins it to the bar, for each profile."
+        "The minimap and the quest tracker can take Wanderer's quiet look, the map can even be square in that style (an option, off at first), a slim bar gathers its menu and your addons' icons, and every game window opens where you left it, the last one clicked in front. Quests, the map and your messages stay on that bar; every other window waits in More, a card with each one's icon and count, where a star pins it to the bar, for each profile.",
+        "An option gives the flight a cinematic view, a longer look at the landscape while you travel."
       ],
       "image": {
         "file": "travel",
@@ -147,7 +149,8 @@
       "paragraphs": [
         "Hold a key over an enemy and the eight raid markers open around the cursor, without changing your target. Your blessings that fade on you or your group are said to be cast again, and a monster that nobody has hit yet is pointed out.",
         "Requests can be answered for you if you wish, groups from friends, summons, resurrections, but never a resurrection in a raid. Hold Shift and every request waits for your own answer. Everything stays information: no rotation help, no decision made in a fight.",
-        "In the game's group finder, a small button under the filters chooses the languages you search: the game's, all of them, or your own selection, then refreshes the list. The choice is kept for each character, and nothing is translated."
+        "In the game's group finder, a small button under the filters chooses the languages you search: the game's, all of them, or your own selection, then refreshes the list. The choice is kept for each character, and nothing is translated.",
+        "A small button under the minimap changes layer. It works with the Layer-Swap and AutoLayer networks played on Forever, and accepts only an invitation that comes from another layer."
       ],
       "image": {
         "file": "group",
@@ -227,7 +230,7 @@
       },
       {
         "q": "What are Wanderer's extensions?",
-        "a": "Eleven free addons that add to Wanderer: Bags, Auction, Mail, Quests, Maps, Training, Outfits, Professions, Chat, Bestiary and Adventures. Take only the ones you want: each needs Wanderer, which works on its own without them, and each has its page on wanderer-addon.com."
+        "a": "Twelve free addons that add to Wanderer: Bags, Auction, Mail, Quests, Maps, Training, Outfits, Professions, Chat, Bestiary, Adventures and Guild. Take only the ones you want: each needs Wanderer, which works on its own without them, and each has its page on wanderer-addon.com."
       },
       {
         "q": "Is Wanderer free?",
@@ -279,7 +282,7 @@
   },
   "extensions": {
     "kicker": "The family",
-    "title": "Eleven companions for the road",
+    "title": "Twelve companions for the road",
     "intro": "Free addons that share Wanderer's look, its profiles and its settings window. Take only the ones you want: Wanderer works on its own, and the CurseForge app installs it with them."
   },
   "bags": {
@@ -393,5 +396,10 @@
         "link": "#frames"
       }
     ]
+  },
+  "guild": {
+    "alt": "Wanderer Guild",
+    "tagline": "The guild",
+    "summary": "A guild window that stays put: who is online and where, who has been away and since when, a log that lasts, and optional sharing between members."
   }
 }

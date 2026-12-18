@@ -5,7 +5,7 @@
   "nativeName": "Italiano",
   "meta": {
     "title": "Wanderer: addon di immersione e comodità per WoW Forever",
-    "description": "Addon gratuiti per WoW Forever: nomi nascosti sopra le teste, etichetta al passaggio del mouse, missioni come scene, riquadri puliti e undici estensioni."
+    "description": "Addon gratuiti per WoW Forever: nomi nascosti sopra le teste, etichetta al passaggio del mouse, missioni come scene, riquadri puliti e dodici estensioni."
   },
   "ui": {
     "skip": "Vai al contenuto",
@@ -126,7 +126,8 @@
       "paragraphs": [
         "Sì. I mercanti si aprono in una finestra di Wanderer: tutta la loro merce in un'unica lista, ognuna col suo prezzo, segnato ciò che non puoi usare o già conosci, e il riacquisto, le riparazioni e la tua cianfrusaglia nello stesso posto. Il bottino si apre in una finestra calma che dice quanto vale ogni cosa, e i tiri di gruppo si riuniscono in una finestra con Necessità, Avidità e Passo. Ognuna conserva un collegamento alla finestra del gioco, e un'impostazione la riporta per sempre.",
         "Le finestre di Wanderer hanno due stili: il suo, calmo e scuro, o il design del gioco, con le sue cornici, barre del titolo, pulsanti e caselle, a una scelta nelle opzioni. Le altre finestre del gioco mantengono il loro aspetto, e i colori di Wanderer su di esse restano a un'opzione di distanza. Il segnalino di navigazione del gioco mostra la strada verso la missione seguita, e ciò che raccogli sale sul lato dello schermo, denaro compreso, anche quello di una lettera.",
-        "Ogni finestra di Wanderer e delle sue estensioni si ridimensiona dall'angolo, con il mouse o con il controller, e ogni personaggio conserva le sue dimensioni: un doppio clic sull'angolo restituisce la dimensione iniziale. Il contenuto segue: le liste guadagnano righe, le colonne meno utili spariscono quando manca spazio e poi tornano, le schede si dividono la larghezza e i testi vanno a capo. Un'opzione Dimensione delle finestre le ingrandisce tutte insieme, fino a 1,6 volte, mai oltre lo schermo. Un Ctrl+clic su un collegamento a un oggetto lo prova addosso."
+        "Ogni finestra di Wanderer e delle sue estensioni si ridimensiona dall'angolo, con il mouse o con il controller, e ogni personaggio conserva le sue dimensioni: un doppio clic sull'angolo restituisce la dimensione iniziale. Il contenuto segue: le liste guadagnano righe, le colonne meno utili spariscono quando manca spazio e poi tornano, le schede si dividono la larghezza e i testi vanno a capo. Un'opzione Dimensione delle finestre le ingrandisce tutte insieme, fino a 1,6 volte, mai oltre lo schermo. Un Ctrl+clic su un collegamento a un oggetto lo prova addosso.",
+        "Le finestre si aprono in combattimento appena il gioco lo permette. I tiri del bottino in spedizioni e incursioni conservano uno storico: chi ha scelto cosa, i tiri, il vincitore e il pezzo di ciascuno."
       ]
     },
     {
@@ -134,7 +135,8 @@
       "h2": "L'interfaccia può farsi da parte mentre viaggio o sono assente?",
       "paragraphs": [
         "In volo l'interfaccia sfuma, la telecamera si allontana e una scheda annuncia la tua destinazione. Lontano dalla tastiera, la telecamera ti gira lentamente intorno, ti fa sedere accanto al fuoco o si alza sul paesaggio. La modalità foto nasconde tutto con un solo tasto. Se i movimenti della visuale ti danno fastidio, Movimenti calmi lascia la visuale dove l'hai messa e niente scivola sullo schermo.",
-        "La minimappa e il tracciamento delle missioni possono prendere l'aspetto discreto di Wanderer, la mappa può perfino essere quadrata in quello stile (un'opzione, spenta all'inizio), una barra sottile riunisce il suo menu e le icone dei tuoi addon, e ogni finestra del gioco si apre dove l'hai lasciata, l'ultima cliccata davanti. Quests, la mappa e i tuoi messaggi restano su quella barra; ogni altra finestra aspetta in Altro, una scheda con l'icona e il conteggio di ciascuna, dove una stella la fissa alla barra, per ogni profilo."
+        "La minimappa e il tracciamento delle missioni possono prendere l'aspetto discreto di Wanderer, la mappa può perfino essere quadrata in quello stile (un'opzione, spenta all'inizio), una barra sottile riunisce il suo menu e le icone dei tuoi addon, e ogni finestra del gioco si apre dove l'hai lasciata, l'ultima cliccata davanti. Quests, la mappa e i tuoi messaggi restano su quella barra; ogni altra finestra aspetta in Altro, una scheda con l'icona e il conteggio di ciascuna, dove una stella la fissa alla barra, per ogni profilo.",
+        "Un'opzione dà al volo una vista cinematografica, per guardare il paesaggio più a lungo durante il viaggio."
       ],
       "image": {
         "file": "travel",
@@ -147,7 +149,8 @@
       "paragraphs": [
         "Tieni premuto un tasto su un nemico e gli otto segnalini d'incursione si aprono attorno al cursore, senza cambiare il tuo bersaglio. Le tue benedizioni che svaniscono su di te o sul gruppo vengono ricordate, e viene indicato un mostro che nessuno ha ancora colpito.",
         "Se vuoi, alcune richieste ricevono risposta per te (inviti di gruppo dagli amici, evocazioni, resurrezioni), ma mai una resurrezione in incursione. Tieni premuto Maiusc e ogni richiesta aspetta la tua risposta. Tutto resta informazione: nessun aiuto alla rotazione, nessuna decisione presa in combattimento.",
-        "Nella ricerca dei gruppi del gioco, un piccolo pulsante sotto i filtri sceglie le lingue della ricerca: quelle del gioco, tutte o la tua selezione, poi aggiorna l'elenco. La scelta resta per ogni personaggio e nulla viene tradotto."
+        "Nella ricerca dei gruppi del gioco, un piccolo pulsante sotto i filtri sceglie le lingue della ricerca: quelle del gioco, tutte o la tua selezione, poi aggiorna l'elenco. La scelta resta per ogni personaggio e nulla viene tradotto.",
+        "Un piccolo pulsante sotto la minimappa cambia layer. Funziona con le reti Layer-Swap e AutoLayer usate su Forever e accetta solo un invito che arrivi da un altro layer."
       ],
       "image": {
         "file": "group",
@@ -227,7 +230,7 @@
       },
       {
         "q": "Quali sono le estensioni di Wanderer?",
-        "a": "Undici addon gratuiti che completano Wanderer: Bags, Auction, Mail, Quests, Maps, Training, Outfits, Professions, Chat, Bestiary e Adventures. Prendi solo quelli che vuoi: ognuno richiede Wanderer, che funziona da solo anche senza di loro, e ognuno ha la sua pagina su wanderer-addon.com."
+        "a": "Dodici addon gratuiti che completano Wanderer: Bags, Auction, Mail, Quests, Maps, Training, Outfits, Professions, Chat, Bestiary, Adventures e Guild. Prendi solo quelli che vuoi: ognuno richiede Wanderer, che funziona da solo anche senza di loro, e ognuno ha la sua pagina su wanderer-addon.com."
       },
       {
         "q": "Wanderer è gratuito?",
@@ -279,7 +282,7 @@
   },
   "extensions": {
     "kicker": "La famiglia",
-    "title": "Undici compagni di viaggio",
+    "title": "Dodici compagni di viaggio",
     "intro": "Addon gratuiti che condividono l'aspetto di Wanderer, i suoi profili e la sua finestra delle impostazioni. Prendi solo quelli che vuoi: Wanderer funziona anche da solo, e l'app di CurseForge lo installa con loro."
   },
   "bags": {
@@ -393,5 +396,10 @@
         "link": "#frames"
       }
     ]
+  },
+  "guild": {
+    "alt": "Wanderer Guild",
+    "tagline": "La gilda",
+    "summary": "Una finestra di gilda che sta ferma: chi è online e dove, chi è assente e da quando, un registro che dura e una condivisione facoltativa tra membri."
   }
 }

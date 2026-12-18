@@ -1040,6 +1040,76 @@
           "a": "Sim, como em todas as janelas do Wanderer. Ele fala os dez idiomas do jogo."
         }
       ]
+    },
+    "guild": {
+      "meta": {
+        "title": "Wanderer Guild: uma janela de guilda tranquila para WoW Forever",
+        "description": "Wanderer Guild, addon gratuito para WoW Forever: quem está online e onde, quem está ausente e desde quando, notas completas e um registro da guilda no seu computador."
+      },
+      "h1": "Uma janela de guilda que fica no lugar e que lembra",
+      "lead": "Wanderer Guild é uma extensão gratuita do Wanderer para World of Warcraft Forever. Ela substitui a janela de guilda do jogo para consulta: quem está online e onde, quem está ausente e desde quando, as notas inteiras e um registro da guilda guardado no seu computador. A janela do jogo continua a um clique para o que o jogo guarda para si, como escrever as notas e a mensagem do dia.",
+      "sections": [
+        {
+          "id": "window",
+          "h2": "Quem está online na minha guilda, e onde?",
+          "paragraphs": [
+            "Os membros online vêm primeiro, por patente, cada um com seu lugar. Os outros seguem pela última visita, com o ponto onde o jogo os viu pela última vez: ausente há 9 dias, Tanaris, em laranja depois de uma semana e em vermelho depois de um mês. A nota pública inteira fica sob o nome, e um +N ao lado de um personagem principal conta seus alts.",
+            "A lista não pula sob o mouse. Enquanto o ponteiro está sobre ela, a ordem espera e os dados se atualizam no lugar; ela se reordena quando você sai. A do jogo volta ao topo a cada login, esta nunca.",
+            "Um campo de busca encontra nomes, notas, lugares, classes, patentes ou uma faixa de níveis como 40-50. Os filtros escolhem uma patente, uma classe, ou uma masmorra ou raide, para ver só os membros que podem vir. A ordem e os filtros são guardados para cada personagem."
+          ]
+        },
+        {
+          "id": "member",
+          "h2": "O que posso ver e fazer na ficha de um membro?",
+          "paragraphs": [
+            "Um clique abre a ficha: nome na cor da classe, nível, onde está ou quando foi visto pela última vez, patente, data de chegada e os outros personagens do mesmo jogador, lidos das notas ou ligados por você. A nota pública, a de oficial (se a sua patente a lê) e a sua nota privada ficam juntas.",
+            "Da ficha você sussurra (a linha é preparada e você envia com Enter), convida para o seu grupo e, com a patente certa, escreve notas e promove ou rebaixa uma patente por clique. Onde o jogo recusa uma ação aos addons, a ficha avisa uma vez e oferece a janela do jogo."
+          ]
+        },
+        {
+          "id": "log",
+          "h2": "Minha guilda pode ter um registro que dura?",
+          "paragraphs": [
+            "Sim. Chegadas, saídas, patentes, níveis e a mensagem do dia ficam guardados no seu computador, para cada guilda, até 600 entradas. Uma saída só é escrita quando duas leituras seguidas a confirmam, então não há falsas despedidas, e a primeira leitura de uma guilda não escreve nada. No topo, o que mudou desde a última vez que você fechou a janela.",
+            "A página da guilda mostra a mensagem do dia e as informações inteiras, os números por patente, os próximos eventos do calendário e as horas em que a guilda joga: para cada hora do dia, quantos estão online em média, com a mais movimentada marcada em uma barra de 24 horas."
+          ]
+        },
+        {
+          "id": "share",
+          "h2": "Os membros podem compartilhar seus dados, e é seguro?",
+          "paragraphs": [
+            "O compartilhamento começa desligado. Depois de ligado, só funciona entre membros que têm o addon, por mensagens de addon: nada é escrito em nenhum canal de chat. Cada um envia apenas a própria ficha, e uma ficha só é aceita do seu dono. Você escolhe o que vai: seu principal e seus personagens, equipamento, chaves de masmorra e acessos de raide, missões de masmorra, receitas conhecidas, o banco da guilda que você vê no cofre.",
+            "A ficha de personagem de um membro o mostra em 3D ao lado da janela, com o equipamento peça por peça, talentos, papéis, resistências, profissões e reputações, útil para distribuir o saque no raide. A aba de raides diz quem quer fazê-los, seus papéis e seus horários, a partir de uma grade semanal que você preenche só se quiser.",
+            "O banco da guilda à distância mostra a última visão que um membro compartilhou, com busca por nome e as dicas do jogo, e só para membros de patente igual ou superior à de quem a viu."
+          ]
+        },
+        {
+          "id": "officers",
+          "h2": "O que o Wanderer Guild oferece aos oficiais?",
+          "paragraphs": [
+            "Uma aba Oficiais, visível só com uma patente que possa promover, expulsar ou ler as notas de oficial. Ela lista os jogadores ausentes há 14, 30, 60 ou 90 dias, cada jogador uma vez com todos os seus personagens contados, e os membros que talvez mereçam uma promoção. Nada acontece sozinho.",
+            "Uma lista negra privada, com o seu motivo, fica no seu computador e nunca é enviada nem compartilhada: um aviso discreto se um deles entrar na guilda ou sussurrar para você, e o convite de guilda o recusa. Convites e mudanças de patente passam pelos comandos do próprio jogo, com um clique de verdade."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "O Wanderer Guild substitui a janela de guilda do jogo?",
+          "a": "Para consulta, sim. A janela do jogo continua a um clique, e um pequeno botão acima dela abre a do Wanderer. Escrever notas e a mensagem do dia, expulsar um membro e os direitos das patentes continuam na janela do jogo."
+        },
+        {
+          "q": "Ele envia algo a outros jogadores sem eu saber?",
+          "a": "Não. O compartilhamento começa desligado e depois usa só mensagens de addon entre membros que têm o addon, com as partes que você escolhe. O registro e a lista negra nunca saem do seu computador."
+        },
+        {
+          "q": "Funciona com as outras extensões do Wanderer?",
+          "a": "Sim, e nenhuma é obrigatória. O Chat compartilha sua nota privada, o Mail e o olhar atento do Wanderer mostram os alts, o Adventures mostra os membros online nos níveis de uma masmorra, o Professions mostra os artesãos da guilda e o Quests compartilha as missões de masmorra."
+        },
+        {
+          "q": "Posso jogar com controle?",
+          "a": "Sim, como toda janela do Wanderer. A janela inteira se percorre com o direcional, e o menu de um membro abre pelo botão superior."
+        }
+      ]
     }
   }
 }

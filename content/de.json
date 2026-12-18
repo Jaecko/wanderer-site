@@ -5,7 +5,7 @@
   "nativeName": "Deutsch",
   "meta": {
     "title": "Wanderer: Immersion und Komfort für WoW Forever",
-    "description": "Kostenlose Addons für WoW Forever: Namen über Köpfen verborgen, Schildchen beim Überfahren, Quests als Szenen, klare Einheitenfenster, 11 Erweiterungen."
+    "description": "Kostenlose Addons für WoW Forever: Namen über Köpfen verborgen, Schildchen beim Überfahren, Quests als Szenen, klare Einheitenfenster, 12 Erweiterungen."
   },
   "ui": {
     "skip": "Zum Inhalt",
@@ -126,7 +126,8 @@
       "paragraphs": [
         "Ja. Händler öffnen sich in einem Wanderer-Fenster: alle Waren in einer Liste, jede mit ihrem Preis, markiert, was du nicht nutzen kannst oder schon kennst, dazu Rückkauf, Reparaturen und dein Plunder an einem Ort. Beute öffnet sich in einem ruhigen Fenster, das sagt, was jedes Ding wert ist, und Gruppenwürfe sammeln sich in einem Fenster mit Bedarf, Gier und Passen. Jedes behält einen Link zum Fenster des Spiels, und eine Einstellung bringt es dauerhaft zurück.",
         "Wanderers eigene Fenster gibt es in zwei Stilen: seinem eigenen, ruhig und dunkel, oder dem Design des Spiels, mit seinen Rahmen, Titelleisten, Schaltflächen und Kästchen, eine Wahl in den Einstellungen. Die anderen Fenster des Spiels behalten ihr Aussehen, Wanderers Farben auf ihnen bleiben eine Option entfernt. Der Navigationsmarker des Spiels zeigt den Weg zur verfolgten Quest, und was du aufhebst, steigt am Rand des Bildschirms auf, Geld inbegriffen, sogar aus einem Brief.",
-        "Jedes Fenster von Wanderer und seinen Erweiterungen lässt sich an seiner Ecke in der Größe ändern, mit der Maus oder dem Controller, und jeder Charakter behält seine Größen: Ein Doppelklick auf die Ecke gibt die erste Größe zurück. Der Inhalt folgt: Listen gewinnen Zeilen, weniger wichtige Spalten verschwinden, wenn der Platz knapp wird, und kehren zurück, Karten teilen sich die Breite, und Texte brechen um. Eine Option Fenstergröße macht sie alle auf einmal größer, bis zum 1,6-fachen, nie über deinen Bildschirm hinaus. Ein Strg+Klick auf einen Gegenstandslink probiert ihn an."
+        "Jedes Fenster von Wanderer und seinen Erweiterungen lässt sich an seiner Ecke in der Größe ändern, mit der Maus oder dem Controller, und jeder Charakter behält seine Größen: Ein Doppelklick auf die Ecke gibt die erste Größe zurück. Der Inhalt folgt: Listen gewinnen Zeilen, weniger wichtige Spalten verschwinden, wenn der Platz knapp wird, und kehren zurück, Karten teilen sich die Breite, und Texte brechen um. Eine Option Fenstergröße macht sie alle auf einmal größer, bis zum 1,6-fachen, nie über deinen Bildschirm hinaus. Ein Strg+Klick auf einen Gegenstandslink probiert ihn an.",
+        "Fenster öffnen sich im Kampf, sobald das Spiel es erlaubt. Beutewürfe in Dungeons und Schlachtzügen behalten einen Verlauf: wer was gewählt hat, die Würfe, der Gewinner und das Teil jedes Spielers."
       ]
     },
     {
@@ -134,7 +135,8 @@
       "h2": "Kann die Oberfläche zurücktreten, wenn ich reise oder nicht da bin?",
       "paragraphs": [
         "Im Flug verblasst die Oberfläche, die Kamera tritt zurück, und eine Karte nennt dein Ziel. Bist du nicht an der Tastatur, kreist die Kamera langsam um dich, setzt dich ans Feuer oder zieht sich über die Landschaft zurück. Der Fotomodus blendet mit einer Taste alles aus. Stören dich Kamerabewegungen, lässt Ruhige Bewegungen die Kamera, wo du sie hingestellt hast, und nichts gleitet über den Bildschirm.",
-        "Die Minikarte und die Questverfolgung können den ruhigen Stil von Wanderer annehmen, die Karte kann in diesem Stil sogar quadratisch sein (eine Option, zunächst aus), eine schmale Leiste vereint sein Menü und die Symbole deiner Addons, und jedes Fenster des Spiels öffnet sich dort, wo du es gelassen hast, das zuletzt angeklickte vorn. Quests, die Karte und deine Nachrichten bleiben auf dieser Leiste; jedes andere Fenster wartet unter Mehr, einer Karte mit dem Symbol und der Zahl jedes Fensters, wo ein Stern es an die Leiste heftet, für jedes Profil."
+        "Die Minikarte und die Questverfolgung können den ruhigen Stil von Wanderer annehmen, die Karte kann in diesem Stil sogar quadratisch sein (eine Option, zunächst aus), eine schmale Leiste vereint sein Menü und die Symbole deiner Addons, und jedes Fenster des Spiels öffnet sich dort, wo du es gelassen hast, das zuletzt angeklickte vorn. Quests, die Karte und deine Nachrichten bleiben auf dieser Leiste; jedes andere Fenster wartet unter Mehr, einer Karte mit dem Symbol und der Zahl jedes Fensters, wo ein Stern es an die Leiste heftet, für jedes Profil.",
+        "Eine Option gibt dem Flug eine filmische Ansicht, einen längeren Blick auf die Landschaft während der Reise."
       ],
       "image": {
         "file": "travel",
@@ -147,7 +149,8 @@
       "paragraphs": [
         "Halte eine Taste über einem Feind, und die acht Schlachtzugsmarkierungen öffnen sich um den Mauszeiger, ohne dein Ziel zu wechseln. Segen, die auf dir oder deiner Gruppe auslaufen, werden zum Erneuern gemeldet, und ein Monster, das noch niemand getroffen hat, wird angezeigt.",
         "Anfragen können auf Wunsch für dich beantwortet werden (Gruppeneinladungen von Freunden, Beschwörungen, Wiederbelebungen), eine Wiederbelebung im Schlachtzug aber nie. Mit gehaltener Umschalttaste wartet jede Anfrage auf deine eigene Antwort. Alles bleibt Information: keine Rotationshilfe, keine Entscheidung im Kampf.",
-        "In der Gruppensuche des Spiels wählt ein kleiner Knopf unter den Filtern die Sprachen der Suche: die des Spiels, alle oder deine Auswahl, und aktualisiert dann die Liste. Die Wahl wird für jeden Charakter gemerkt, übersetzt wird nichts."
+        "In der Gruppensuche des Spiels wählt ein kleiner Knopf unter den Filtern die Sprachen der Suche: die des Spiels, alle oder deine Auswahl, und aktualisiert dann die Liste. Die Wahl wird für jeden Charakter gemerkt, übersetzt wird nichts.",
+        "Ein kleiner Knopf unter der Minikarte wechselt die Ebene. Er arbeitet mit den auf Forever gespielten Netzwerken Layer-Swap und AutoLayer zusammen und nimmt nur eine Einladung an, die von einer anderen Ebene kommt."
       ],
       "image": {
         "file": "group",
@@ -227,7 +230,7 @@
       },
       {
         "q": "Was sind die Erweiterungen von Wanderer?",
-        "a": "Elf kostenlose Addons, die Wanderer ergänzen: Bags, Auction, Mail, Quests, Maps, Training, Outfits, Professions, Chat, Bestiary und Adventures. Nimm nur, was du willst: Jedes benötigt Wanderer, das ohne sie allein funktioniert, und jedes hat seine eigene Seite auf wanderer-addon.com."
+        "a": "Zwölf kostenlose Addons, die Wanderer ergänzen: Bags, Auction, Mail, Quests, Maps, Training, Outfits, Professions, Chat, Bestiary, Adventures und Guild. Nimm nur, was du willst: Jedes benötigt Wanderer, das ohne sie allein funktioniert, und jedes hat seine eigene Seite auf wanderer-addon.com."
       },
       {
         "q": "Ist Wanderer kostenlos?",
@@ -279,7 +282,7 @@
   },
   "extensions": {
     "kicker": "Die Familie",
-    "title": "Elf Begleiter für unterwegs",
+    "title": "Zwölf Begleiter für unterwegs",
     "intro": "Kostenlose Addons, die den Stil, die Profile und das Einstellungsfenster von Wanderer teilen. Nimm nur, was du willst: Wanderer läuft auch allein, und die CurseForge-App installiert es mit ihnen."
   },
   "bags": {
@@ -393,5 +396,10 @@
         "link": "#frames"
       }
     ]
+  },
+  "guild": {
+    "alt": "Wanderer Guild",
+    "tagline": "Die Gilde",
+    "summary": "Ein Gildenfenster, das stillhält: wer online ist und wo, wer seit wann fehlt, ein Protokoll, das bleibt, und optionaler Austausch unter Mitgliedern."
   }
 }

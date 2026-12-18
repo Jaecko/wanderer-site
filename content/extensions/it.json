@@ -1040,6 +1040,76 @@
           "a": "Sì, come in tutte le finestre di Wanderer. Parla le dieci lingue del gioco."
         }
       ]
+    },
+    "guild": {
+      "meta": {
+        "title": "Wanderer Guild: una finestra di gilda tranquilla per WoW Forever",
+        "description": "Wanderer Guild, addon gratuito per WoW Forever: chi è online e dove, chi è assente e da quando, note intere e un registro della gilda conservato sul tuo computer."
+      },
+      "h1": "Una finestra di gilda che sta ferma e che ricorda",
+      "lead": "Wanderer Guild è un'estensione gratuita di Wanderer per World of Warcraft Forever. Sostituisce la finestra di gilda del gioco per la consultazione: chi è online e dove, chi è assente e da quando, le note per intero e un registro della gilda tenuto sul tuo computer. La finestra del gioco resta a un clic per ciò che il gioco tiene per sé, come scrivere le note e il messaggio del giorno.",
+      "sections": [
+        {
+          "id": "window",
+          "h2": "Chi è online nella mia gilda, e dove?",
+          "paragraphs": [
+            "I membri online vengono per primi, per grado, ognuno con il suo luogo. Gli altri seguono per ultima visita, con il posto in cui il gioco li ha visti l'ultima volta: assente da 9 giorni, Tanaris, in arancione dopo una settimana e in rosso dopo un mese. La nota pubblica intera sta sotto il nome, e un +N accanto a un personaggio principale conta i suoi alter.",
+            "L'elenco non salta sotto il mouse. Finché il puntatore è sopra, il suo ordine aspetta e i dati si aggiornano al loro posto; si riordina quando esci. Quello del gioco torna in cima a ogni accesso, questo mai.",
+            "Un campo di ricerca trova nomi, note, luoghi, classi, gradi o una fascia di livelli come 40-50. I filtri scelgono un grado, una classe, o una spedizione o un'incursione, per vedere solo i membri che possono venire. Ordine e filtri sono conservati per ogni personaggio."
+          ]
+        },
+        {
+          "id": "member",
+          "h2": "Cosa posso vedere e fare dalla scheda di un membro?",
+          "paragraphs": [
+            "Un clic apre la scheda: nome nel colore della classe, livello, dove si trova o quando è stato visto l'ultima volta, grado, data di arrivo e gli altri personaggi dello stesso giocatore, letti dalle note o collegati da te. La nota pubblica, quella degli ufficiali (se il tuo grado la legge) e la tua nota privata stanno insieme.",
+            "Dalla scheda sussurri (la riga è preparata, la invii con Invio), inviti nel tuo gruppo e, con il grado giusto, scrivi le note e promuovi o degradi di un grado per clic. Dove il gioco rifiuta un'azione agli addon, la scheda lo dice una volta e propone la finestra del gioco."
+          ]
+        },
+        {
+          "id": "log",
+          "h2": "La mia gilda può avere un registro che dura?",
+          "paragraphs": [
+            "Sì. Arrivi, partenze, gradi, livelli e messaggio del giorno sono conservati sul tuo computer, per ogni gilda, fino a 600 voci. Una partenza viene scritta solo se due letture di seguito la confermano, quindi niente falsi addii, e la prima lettura di una gilda non scrive nulla. In cima, ciò che è cambiato dall'ultima volta che hai chiuso la finestra.",
+            "La pagina della gilda mostra il messaggio del giorno e le informazioni per intero, i numeri per grado, i prossimi eventi del calendario e le ore in cui la gilda gioca: per ogni ora del giorno, quanti sono online in media, con la più affollata segnata su una barra di 24 ore."
+          ]
+        },
+        {
+          "id": "share",
+          "h2": "I membri possono condividere i propri dati, ed è sicuro?",
+          "paragraphs": [
+            "La condivisione è spenta all'inizio. Una volta attivata, funziona solo tra membri che hanno l'addon, tramite messaggi di addon: non si scrive nulla in nessun canale della chat. Ognuno invia solo la propria scheda, e una scheda è accettata solo dal suo proprietario. Scegli tu cosa parte: il tuo principale e i tuoi personaggi, l'equipaggiamento, le chiavi delle spedizioni e gli accessi alle incursioni, le missioni di spedizione, le ricette note, la banca di gilda che vedi al forziere.",
+            "La scheda del personaggio di un membro lo mostra in 3D accanto alla finestra, con l'equipaggiamento pezzo per pezzo, talenti, ruoli, resistenze, professioni e reputazioni, utile per assegnare il bottino in incursione. La scheda delle incursioni dice chi vuole farle, i loro ruoli e i loro orari, da una griglia settimanale che compili solo se vuoi.",
+            "La banca di gilda a distanza mostra l'ultima vista condivisa da un membro, con ricerca per nome e i tooltip del gioco, e solo ai membri di grado uguale o superiore a quello di chi l'ha vista."
+          ]
+        },
+        {
+          "id": "officers",
+          "h2": "Cosa offre Wanderer Guild agli ufficiali?",
+          "paragraphs": [
+            "Una scheda Ufficiali, visibile solo con un grado che può promuovere, espellere o leggere le note degli ufficiali. Elenca i giocatori assenti da 14, 30, 60 o 90 giorni, ogni giocatore una volta con tutti i suoi personaggi contati, e i membri che forse meritano una promozione. Nulla avviene da solo.",
+            "Una lista nera privata, con il tuo motivo, resta sul tuo computer e non viene mai inviata né condivisa: un avviso discreto se uno di loro entra in gilda o ti sussurra, e l'invito di gilda lo rifiuta. Inviti e cambi di grado passano per i comandi del gioco, con un vero clic."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Wanderer Guild sostituisce la finestra di gilda del gioco?",
+          "a": "Per la consultazione, sì. La finestra del gioco resta a un clic e un piccolo pulsante sopra di essa apre quella di Wanderer. Scrivere note e messaggio del giorno, espellere un membro e i diritti dei gradi restano nella finestra del gioco."
+        },
+        {
+          "q": "Invia qualcosa ad altri giocatori a mia insaputa?",
+          "a": "No. La condivisione è spenta all'inizio e poi usa solo messaggi di addon tra membri che hanno l'addon, con le parti che scegli. Il registro e la lista nera non lasciano mai il tuo computer."
+        },
+        {
+          "q": "Funziona con le altre estensioni di Wanderer?",
+          "a": "Sì, e nessuna è obbligatoria. Chat condivide la sua nota privata, Mail e lo sguardo attento di Wanderer mostrano gli alter, Adventures mostra i membri online ai livelli di una spedizione, Professions mostra gli artigiani della gilda e Quests condivide le missioni di spedizione."
+        },
+        {
+          "q": "Posso giocare con il controller?",
+          "a": "Sì, come ogni finestra di Wanderer. Tutta la finestra si percorre con la croce direzionale e il menu di un membro si apre con il pulsante superiore."
+        }
+      ]
     }
   }
 }

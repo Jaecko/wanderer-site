@@ -1040,6 +1040,76 @@
           "a": "Sí, como en todas las ventanas de Wanderer. Habla los diez idiomas del juego."
         }
       ]
+    },
+    "guild": {
+      "meta": {
+        "title": "Wanderer Guild: una ventana de hermandad tranquila para WoW Forever",
+        "description": "Wanderer Guild, addon gratuito para WoW Forever: quién está conectado y dónde, quién falta y desde cuándo, notas completas y un registro de la hermandad en tu ordenador."
+      },
+      "h1": "Una ventana de hermandad que no se mueve y que recuerda",
+      "lead": "Wanderer Guild es una extensión gratuita de Wanderer para World of Warcraft Forever. Sustituye la ventana de hermandad del juego para consultar: quién está conectado y dónde, quién falta y desde cuándo, las notas completas y un registro de la hermandad guardado en tu ordenador. La ventana del juego sigue a un clic para lo que el juego se reserva, como escribir las notas y el mensaje del día.",
+      "sections": [
+        {
+          "id": "window",
+          "h2": "¿Quién está conectado en mi hermandad, y dónde?",
+          "paragraphs": [
+            "Los miembros conectados van primero, por rango, cada uno con su lugar. Los demás siguen por última visita, con el sitio donde el juego los vio por última vez: ausente hace 9 días, Tanaris, en naranja tras una semana y en rojo tras un mes. La nota pública entera aparece bajo el nombre, y un +N junto a un personaje principal cuenta sus alters.",
+            "La lista no salta bajo el ratón. Mientras el puntero está encima, su orden espera y los datos se actualizan en su sitio; se ordena de nuevo al salir. La del juego vuelve arriba cada vez que alguien se conecta; esta, nunca.",
+            "Un campo de búsqueda encuentra nombres, notas, lugares, clases, rangos o un tramo de niveles como 40-50. Los filtros eligen un rango, una clase, o una mazmorra o banda, para ver solo a los miembros que pueden venir. El orden y los filtros se guardan para cada personaje."
+          ]
+        },
+        {
+          "id": "member",
+          "h2": "¿Qué puedo ver y hacer desde la ficha de un miembro?",
+          "paragraphs": [
+            "Un clic abre la ficha: nombre con el color de su clase, nivel, dónde está o cuándo se le vio por última vez, rango, fecha de llegada y los otros personajes del mismo jugador, leídos de las notas o enlazados por ti. La nota pública, la de oficial (si tu rango la lee) y tu nota privada están juntas.",
+            "Desde la ficha susurras (la línea queda preparada y la envías con Intro), invitas a tu grupo y, con el rango adecuado, escribes notas y asciendes o degradas un rango por clic. Donde el juego niega una acción a los addons, la ficha lo dice una vez y ofrece la ventana del juego."
+          ]
+        },
+        {
+          "id": "log",
+          "h2": "¿Puede mi hermandad tener un registro que perdure?",
+          "paragraphs": [
+            "Sí. Llegadas, salidas, rangos, niveles y mensaje del día se guardan en tu ordenador, para cada hermandad, hasta 600 entradas. Una salida solo se escribe si dos lecturas seguidas la confirman, así que no hay despedidas falsas, y la primera lectura de una hermandad no escribe nada. Arriba, lo que cambió desde la última vez que cerraste la ventana.",
+            "La página de la hermandad muestra el mensaje del día y la información completos, las cifras por rango, los próximos eventos del calendario y las horas en que la hermandad juega: para cada hora del día, cuántos hay conectados de media, con la más concurrida marcada en una barra de 24 horas."
+          ]
+        },
+        {
+          "id": "share",
+          "h2": "¿Pueden los miembros compartir sus datos, y es seguro?",
+          "paragraphs": [
+            "El intercambio está desactivado al principio. Una vez activado, solo funciona entre miembros que tienen el addon, mediante mensajes de addon: no se escribe nada en ningún canal de chat. Cada uno envía solo su propia ficha, y una ficha solo se acepta de su dueño. Tú eliges qué sale: tu principal y tus personajes, el equipo, las llaves de mazmorra y accesos de banda, las misiones de mazmorra, las recetas conocidas, el banco de hermandad que ves en la cámara.",
+            "La ficha de personaje de un miembro lo muestra en 3D junto a la ventana, con su equipo pieza a pieza, talentos, roles, resistencias, profesiones y reputaciones, útil para repartir el botín en banda. La pestaña de bandas dice quién quiere hacerlas, sus roles y sus horas, según una cuadrícula semanal que rellenas solo si quieres.",
+            "El banco de hermandad a distancia muestra la última vista que un miembro compartió, con búsqueda por nombre y los tooltips del juego, y solo a los miembros de rango igual o superior al de quien la vio."
+          ]
+        },
+        {
+          "id": "officers",
+          "h2": "¿Qué ofrece Wanderer Guild a los oficiales?",
+          "paragraphs": [
+            "Una pestaña Oficiales, visible solo con un rango que pueda ascender, expulsar o leer las notas de oficial. Lista a los jugadores ausentes desde hace 14, 30, 60 o 90 días, cada jugador una vez con todos sus personajes contados, y a los miembros que quizá merezcan un ascenso. Nada se hace solo.",
+            "Una lista negra privada, con tu motivo, se queda en tu ordenador y nunca se envía ni se comparte: un aviso discreto si uno de ellos entra en la hermandad o te susurra, y la invitación de hermandad lo rechaza. Las invitaciones y los cambios de rango pasan por los comandos del juego, con un clic real."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Wanderer Guild sustituye la ventana de hermandad del juego?",
+          "a": "Para consultar, sí. La ventana del juego sigue a un clic y un pequeño botón sobre ella abre la de Wanderer. Escribir notas y el mensaje del día, expulsar a un miembro y los derechos de rango siguen en la ventana del juego."
+        },
+        {
+          "q": "¿Envía algo a otros jugadores sin que yo lo sepa?",
+          "a": "No. El intercambio está desactivado al principio y luego solo usa mensajes de addon entre miembros que tienen el addon, con las partes que eliges. El registro y la lista negra nunca salen de tu ordenador."
+        },
+        {
+          "q": "¿Funciona con las otras extensiones de Wanderer?",
+          "a": "Sí, y ninguna es obligatoria. Chat comparte su nota privada, Mail y la mirada atenta de Wanderer muestran los alters, Adventures muestra los miembros conectados en los niveles de una mazmorra, Professions muestra los artesanos de la hermandad y Quests comparte las misiones de mazmorra."
+        },
+        {
+          "q": "¿Puedo jugar con mando?",
+          "a": "Sí, como cualquier ventana de Wanderer. Toda la ventana se recorre con la cruceta y el menú de un miembro se abre con el botón superior."
+        }
+      ]
     }
   }
 }

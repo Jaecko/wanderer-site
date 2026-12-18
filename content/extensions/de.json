@@ -1040,6 +1040,76 @@
           "a": "Ja, wie in jedem Fenster von Wanderer. Es spricht die zehn Sprachen des Spiels."
         }
       ]
+    },
+    "guild": {
+      "meta": {
+        "title": "Wanderer Guild: ein ruhiges Gildenfenster für WoW Forever",
+        "description": "Wanderer Guild, ein kostenloses Addon für WoW Forever: wer online ist und wo, wer seit wann fehlt, vollständige Notizen und ein Gildenprotokoll auf deinem Computer."
+      },
+      "h1": "Ein Gildenfenster, das stillhält und sich erinnert",
+      "lead": "Wanderer Guild ist eine kostenlose Erweiterung von Wanderer für World of Warcraft Forever. Sie ersetzt das Gildenfenster des Spiels zum Nachschauen: wer online ist und wo, wer seit wann fehlt, Notizen in voller Länge und ein Protokoll der Gilde auf deinem Computer. Das Fenster des Spiels bleibt einen Klick entfernt für das, was das Spiel für sich behält, etwa Notizen und die Nachricht des Tages zu schreiben.",
+      "sections": [
+        {
+          "id": "window",
+          "h2": "Wer ist in meiner Gilde online, und wo?",
+          "paragraphs": [
+            "Online-Mitglieder stehen zuerst, nach Rang geordnet, jeweils mit ihrem Ort. Die anderen folgen nach dem letzten Besuch, mit dem Ort, an dem das Spiel sie zuletzt sah: seit 9 Tagen weg, Tanaris, orange nach einer Woche und rot nach einem Monat. Die ganze öffentliche Notiz steht unter dem Namen, und ein +N neben einem Hauptcharakter zählt seine Zweitcharaktere.",
+            "Die Liste springt nicht unter der Maus. Solange der Zeiger darüber steht, wartet ihre Reihenfolge und die Daten aktualisieren sich an Ort und Stelle; beim Verlassen sortiert sie sich neu. Die Liste des Spiels springt bei jeder Anmeldung nach oben, diese nie.",
+            "Ein Suchfeld findet Namen, Notizen, Orte, Klassen, Ränge oder eine Stufenspanne wie 40-50. Filter wählen einen Rang, eine Klasse oder einen Dungeon oder Schlachtzug, um nur die Mitglieder zu sehen, die kommen können. Sortierung und Filter bleiben für jeden Charakter erhalten."
+          ]
+        },
+        {
+          "id": "member",
+          "h2": "Was sehe und tue ich auf der Karte eines Mitglieds?",
+          "paragraphs": [
+            "Ein Klick öffnet die Karte: Name in Klassenfarbe, Stufe, wo es ist oder wann es zuletzt gesehen wurde, Rang, Beitrittsdatum und die weiteren Charaktere desselben Spielers, aus den Notizen gelesen oder von dir verknüpft. Öffentliche Notiz, Offiziersnotiz (wenn dein Rang sie liest) und deine private Notiz stehen zusammen.",
+            "Von der Karte aus flüsterst du (die Zeile ist vorbereitet, du bestätigst mit Enter), lädst in deine Gruppe ein und schreibst mit dem passenden Rang Notizen und beförderst oder degradierst um einen Rang pro Klick. Wo das Spiel Addons eine Aktion verweigert, sagt die Karte es einmal und bietet das Fenster des Spiels an."
+          ]
+        },
+        {
+          "id": "log",
+          "h2": "Kann meine Gilde ein Protokoll haben, das bleibt?",
+          "paragraphs": [
+            "Ja. Beitritte, Abgänge, Ränge, Stufen und die Nachricht des Tages werden auf deinem Computer gespeichert, für jede Gilde, bis zu 600 Einträge. Ein Abgang wird nur geschrieben, wenn zwei Lesungen hintereinander ihn bestätigen, es gibt also keine falschen Abschiede, und die erste Lesung einer Gilde schreibt nichts. Oben steht, was sich seit dem letzten Schließen des Fensters geändert hat.",
+            "Die Gildenseite zeigt die Nachricht des Tages und die Informationen vollständig, die Zahlen je Rang, die nächsten Kalenderereignisse und die Zeiten, zu denen die Gilde spielt: für jede Stunde des Tages, wie viele im Schnitt online sind, die belebteste auf einer 24-Stunden-Leiste markiert."
+          ]
+        },
+        {
+          "id": "share",
+          "h2": "Können Gildenmitglieder ihre Angaben teilen, und ist das sicher?",
+          "paragraphs": [
+            "Das Teilen ist anfangs aus. Einmal eingeschaltet, funktioniert es nur zwischen Mitgliedern, die das Addon haben, über Addon-Nachrichten: in keinem Chatkanal wird etwas geschrieben. Jeder sendet nur sein eigenes Blatt, und ein Blatt wird nur von seinem Besitzer angenommen. Du wählst, was geht: dein Hauptcharakter und deine Charaktere, Ausrüstung, Dungeonschlüssel und Schlachtzugzugänge, Dungeonquests, bekannte Rezepte, die Gildenbank, die du am Tresor siehst.",
+            "Das Charakterblatt eines Mitglieds zeigt es in 3D neben dem Fenster, mit Ausrüstung Teil für Teil, Talenten, Rollen, Widerständen, Berufen und Rufen, was beim Verteilen der Beute im Schlachtzug hilft. Der Reiter für Schlachtzüge listet, wer mitziehen will, ihre Rollen und ihre Zeiten, aus einem Wochenraster, das du nur ausfüllst, wenn du willst.",
+            "Die Gildenbank aus der Ferne zeigt die letzte von einem Mitglied geteilte Ansicht, nach Namen durchsuchbar, mit den Tooltips des Spiels, und nur Mitgliedern, deren Rang gleich oder höher ist als der des Betrachters."
+          ]
+        },
+        {
+          "id": "officers",
+          "h2": "Was bietet Wanderer Guild den Offizieren?",
+          "paragraphs": [
+            "Ein Reiter Offiziere, sichtbar nur mit einem Rang, der befördern, entfernen oder Offiziersnotizen lesen darf. Er listet Spieler, die seit 14, 30, 60 oder 90 Tagen fehlen, jeden Spieler einmal mit allen seinen Charakteren, und Mitglieder, die vielleicht eine Beförderung verdienen. Nichts geschieht von selbst.",
+            "Eine private Schwarze Liste mit deinem Grund bleibt auf deinem Computer und wird nie gesendet oder geteilt: ein dezenter Hinweis, wenn einer von ihnen der Gilde beitritt oder dich anflüstert, und die Gildeneinladung lehnt ihn ab. Einladungen und Rangänderungen laufen über die Befehle des Spiels, auf einen echten Klick."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Ersetzt Wanderer Guild das Gildenfenster des Spiels?",
+          "a": "Zum Nachschauen ja. Das Fenster des Spiels bleibt einen Klick entfernt, und ein kleiner Knopf darüber öffnet das von Wanderer. Notizen und die Nachricht des Tages schreiben, Mitglieder entfernen und Rangrechte bleiben im Fenster des Spiels."
+        },
+        {
+          "q": "Sendet es ohne mein Wissen etwas an andere Spieler?",
+          "a": "Nein. Das Teilen ist anfangs aus und nutzt dann nur Addon-Nachrichten zwischen Mitgliedern, die das Addon haben, mit den Teilen, die du wählst. Protokoll und Schwarze Liste verlassen deinen Computer nie."
+        },
+        {
+          "q": "Funktioniert es mit den anderen Wanderer-Erweiterungen?",
+          "a": "Ja, und keine ist nötig. Chat teilt seine private Notiz, Mail und der aufmerksame Blick von Wanderer zeigen die Zweitcharaktere, Adventures zeigt die Mitglieder online auf den Stufen eines Dungeons, Professions zeigt die Handwerker der Gilde und Quests teilt Dungeonquests."
+        },
+        {
+          "q": "Kann ich mit einem Controller spielen?",
+          "a": "Ja, wie jedes Wanderer-Fenster. Das ganze Fenster lässt sich mit dem Steuerkreuz durchlaufen, und das Menü eines Mitglieds öffnet der obere Knopf."
+        }
+      ]
     }
   }
 }

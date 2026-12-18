@@ -82,7 +82,7 @@ function load(slug) {
 const EXTENSIONS = [
 	['bags', 'Wanderer Bags'], ['auction', 'Wanderer Auction'], ['mail', 'Wanderer Mail'],
 	['quests', 'Wanderer Quests'], ['maps', 'Wanderer Maps'], ['training', 'Wanderer Training'],
-	['outfits', 'Wanderer Outfits'], ['professions', 'Wanderer Professions'], ['chat', 'Wanderer Chat'], ['bestiary', 'Wanderer Bestiary'], ['adventures', 'Wanderer Adventures'],
+	['outfits', 'Wanderer Outfits'], ['professions', 'Wanderer Professions'], ['chat', 'Wanderer Chat'], ['bestiary', 'Wanderer Bestiary'], ['adventures', 'Wanderer Adventures'], ['guild', 'Wanderer Guild'],
 ].map(([key, name]) => ({ key, name, places: [[key + 'Curseforge', 'CurseForge']], github: key + 'Github',
 	soon: (config.comingSoon || []).includes(key) })) // (not on CurseForge yet: its page says so, no download button)
 	.filter((ext) => !(config.unreleased || []).includes(ext.key)); // (an extension left out entirely: no page, no card)

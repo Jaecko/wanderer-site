@@ -136,7 +136,7 @@
       "paragraphs": [
         "En vuelo la interfaz se desvanece, la cámara se aleja y una tarjeta nombra tu destino. Lejos del teclado, la cámara gira despacio a tu alrededor, te sienta junto al fuego o se aleja sobre el paisaje. El modo foto lo oculta todo con una sola tecla. Si los movimientos de cámara te molestan, Movimientos tranquilos deja la cámara donde la pusiste y nada se desliza en la pantalla.",
         "El minimapa y el seguimiento de misiones pueden adoptar el aspecto discreto de Wanderer, el mapa incluso puede ser cuadrado en ese estilo (una opción, desactivada al principio), una barra fina reúne su menú y los iconos de tus addons, y cada ventana del juego se abre donde la dejaste, la última pulsada delante. Quests, el mapa y tus mensajes se quedan en esa barra; cada otra ventana espera en Más, una tarjeta con el icono y la cuenta de cada una, donde una estrella la fija en la barra, para cada perfil.",
-        "Una opción da al vuelo una vista cinematográfica, para mirar el paisaje más tiempo durante el trayecto."
+        "Durante un vuelo, un pequeño botón de cámara inicia una vista cinematográfica: la cámara se desliza despacio alrededor de tu personaje para contemplar el paisaje y vuelve a su sitio antes del aterrizaje."
       ],
       "image": {
         "file": "travel",

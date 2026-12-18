@@ -136,7 +136,7 @@
       "paragraphs": [
         "In volo l'interfaccia sfuma, la telecamera si allontana e una scheda annuncia la tua destinazione. Lontano dalla tastiera, la telecamera ti gira lentamente intorno, ti fa sedere accanto al fuoco o si alza sul paesaggio. La modalità foto nasconde tutto con un solo tasto. Se i movimenti della visuale ti danno fastidio, Movimenti calmi lascia la visuale dove l'hai messa e niente scivola sullo schermo.",
         "La minimappa e il tracciamento delle missioni possono prendere l'aspetto discreto di Wanderer, la mappa può perfino essere quadrata in quello stile (un'opzione, spenta all'inizio), una barra sottile riunisce il suo menu e le icone dei tuoi addon, e ogni finestra del gioco si apre dove l'hai lasciata, l'ultima cliccata davanti. Quests, la mappa e i tuoi messaggi restano su quella barra; ogni altra finestra aspetta in Altro, una scheda con l'icona e il conteggio di ciascuna, dove una stella la fissa alla barra, per ogni profilo.",
-        "Un'opzione dà al volo una vista cinematografica, per guardare il paesaggio più a lungo durante il viaggio."
+        "Durante un volo, un piccolo pulsante della telecamera avvia una vista cinematografica: la telecamera scivola lentamente intorno al tuo personaggio per contemplare il paesaggio, poi torna al suo posto prima dell'atterraggio."
       ],
       "image": {
         "file": "travel",

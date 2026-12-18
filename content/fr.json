@@ -136,7 +136,7 @@
       "paragraphs": [
         "En vol, l'interface s'estompe, la caméra recule et une carte annonce votre destination. Loin du clavier, la caméra tourne lentement autour de vous, vous assoit près du feu ou s'éloigne au-dessus du paysage. Le mode photo cache tout d'une seule touche. Si les mouvements de caméra vous gênent, Mouvements calmes laisse la caméra où vous l'avez mise et rien ne glisse à l'écran.",
         "La minicarte et le suivi des quêtes peuvent prendre l'allure discrète de Wanderer, la carte pouvant même devenir carrée dans ce style (une option, coupée au départ), une barre fine réunit son menu et les icônes de vos addons, et chaque fenêtre du jeu s'ouvre là où vous l'avez laissée, la dernière cliquée au premier plan. Quests, la carte et vos messages restent sur cette barre ; chaque autre fenêtre attend dans Plus, une carte avec l'icône et le compte de chacune, où une étoile l'épingle à la barre, pour chaque profil.",
-        "Une option donne au vol une vue cinématique, pour regarder le paysage plus longtemps pendant le trajet."
+        "Pendant un vol, un petit bouton caméra lance une vue cinématique : la caméra glisse lentement autour de votre personnage pour contempler le paysage, puis revient à sa place avant l'atterrissage."
       ],
       "image": {
         "file": "travel",

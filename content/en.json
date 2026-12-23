@@ -93,7 +93,7 @@
       "id": "assistant",
       "h2": "Can my class's spells and buffs show under my frame?",
       "paragraphs": [
-        "Yes. A row of icons under your frame shows your class's own spells with their countdown and charges, as on your action bars: poisons and Slice and Dice, totems, seals and auras, armors, ammo, soul shards, healthstones, mana gems and water, Inner Fire, shouts and stances.",
+        "Yes. A row of icons under your frame shows your class's own spells with their countdown and charges, as on your action bars: poisons and Slice and Dice, Lightning Shield and weapon imbues, seals and auras, armors, ammo, soul shards, healthstones, mana gems and water, Inner Fire, shouts and stances. A shaman's totems stay in the game's own buttons under the frame.",
         "In a fight it shows what matters then. At rest it shows only what is missing, ending or running low, with an orange edge and a dimmed icon. It never tells you which spell to cast and never makes a sound. A spark on your power bar follows the 2 second energy tick, or the 5 second rule on your mana. A druid in bear or cat form keeps mana in sight on a third bar, and a hunter's pet mood sits beside its frame, orange when it wants feeding. It all lives under Unit frames, Class assistant, on by default, and it keeps its place even when another addon hides your frame."
       ]
     },
@@ -112,11 +112,20 @@
       }
     },
     {
+      "id": "keep",
+      "h2": "What should I keep, and what can I sell or destroy?",
+      "paragraphs": [
+        "At the foot of an item's tooltip, Wanderer gives one verdict: to keep, with what it is still for (your quest, your spells, a profession, your pet, another of your characters), or no use left for you, with why. An item with no known use gets no verdict, and items new to WoW Forever are never called useless; they wear a blue ring.",
+        "When your bags are full, a card lists what could go, the least useful first, and nothing leaves without your click. Sell by hand an item still of use and a notice lets you buy it back; before you destroy one, it warns you."
+      ]
+    },
+    {
       "id": "comfort",
       "h2": "One addon to sell junk, repair, loot instantly and fish with a double click?",
       "paragraphs": [
         "Wanderer sells your junk and repairs at merchants, loots instantly with the game's Auto Loot, and lets you fish with a double right-click or with one key or controller button that casts, then reels in, the label over the bobber telling every catch. What you always rebuy, arrows, water, reagents, is offered again in one click, and trainers get a Learn all button.",
         "Arriving in a town, one notice gathers what waits for you there: repairs, new spells, your shopping list, your mail. Anything that acts for you can be turned off, and holding Shift always keeps things manual. Notices come one at a time, those of the same kind gathered in one: a right click closes the one shown and the next comes, and Shift with a right click silences that kind.",
+        "The herb, the vein, the quest object or the chest ahead of you is marked: twinkling stars, a halo, rings, a column of light, rising sparks or the game's icon alone, in a color per kind. It turns bright in reach, dim too far, grey when your skill is too low.",
         "Under a merchant's tabs, a line tells where your usual rebuys come from: \"You often buy again\". Wanderer learns them by itself from what you buy by the stack and carry when you leave. They are not your shopping list, and the tooltip tells how to make it forget one."
       ]
     },
@@ -163,12 +172,20 @@
       "paragraphs": [
         "The welcome guides you step by step, each step named at its side, or keeps the advised settings in one click. A welcome by the fire offers six ways to play, the newcomer, the wanderer, the storyteller, the seasoned adventurer, the delver, the artisan, and sets what fits for this character only, with undo. Every setting is pre-set, and every setting can be changed.",
         "One settings window holds the whole family, with a search, a What you changed page and profiles per character and per kind of place. Six styles dress the label and the tooltips alike. Turn Wanderer off and every game setting it changed is given back.",
-        "A Picture page in the settings gathers the game's picture settings, hidden ones included: view distance, grass, shadows, water, weather, colors and sharpness, the farthest camera zoom and HDR, with four presets, Low, Medium, High and Extra. The welcome offers the same choice in a Picture step, where yours are kept unless you pick another. Your choices belong to this character, each one can be put back to your own value, and nothing is written in a fight."
+        "A Picture page in the settings gathers the game's picture settings, hidden ones included: view distance, grass, shadows, water, weather, colors and sharpness, the farthest camera zoom and HDR, with four presets, Low, Medium, High and Extra. The welcome offers the same choice in a Picture step, where yours are kept unless you pick another. Your choices belong to this character, each one can be put back to your own value, and nothing is written in a fight.",
+        "Live previews beside the settings show what a choice changes, for the label, tooltips, unit frames, action bars, conversations and loot. When a change needs the interface reloaded, Wanderer offers to do it."
       ],
       "image": {
         "file": "options-styles",
         "alt": "Wanderer options in the game's settings, showing the predefined styles and the live label preview"
       }
+    },
+    {
+      "id": "level",
+      "h2": "What did my new level bring me?",
+      "paragraphs": [
+        "At each new level, once out of a fight, a card shows your portrait, your characteristics from their old value to the new one, the health, mana and talent points gained, and the time the past level took. With Wanderer Training, it adds what waits at your trainer. It leaves by itself, and /wanderer level shows it again."
+      ]
     },
     {
       "id": "characters",
@@ -234,7 +251,7 @@
       },
       {
         "q": "Is Wanderer free?",
-        "a": "Yes, completely, and nothing leaves your game: no communication with other players or websites."
+        "a": "Yes, completely. Nothing is sent to any website. Messages to other players leave only for features you use or turn on, such as the layer button or the guild features of the extensions."
       },
       {
         "q": "Does it work with GatherMate2 and HandyNotes?",
@@ -298,7 +315,7 @@
   "mail": {
     "alt": "Wanderer Mail logo",
     "tagline": "The mailbox",
-    "summary": "A card that sums up your mailbox, the letters you choose taken in one click, and your alts in the recipient list."
+    "summary": "A clear mailbox window: letters sorted at a glance, taken in one click, and your alts suggested when you write."
   },
   "quests": {
     "alt": "Wanderer Quests logo: an old quest book with a golden compass rose glowing on its cover, a map pin beside it",
@@ -338,7 +355,7 @@
   "adventures": {
     "alt": "Wanderer Adventures logo: a stone portal with a lantern, an open book and gold coins",
     "tagline": "Groups and runs",
-    "summary": "A group finder window, dungeons first, and a run book that tells what each dungeon or farming tour brings per hour."
+    "summary": "A group finder window, dungeons first, the loot of each boss, and a book that tells what your runs and sessions bring in."
   },
   "asked": {
     "kicker": "Already here",

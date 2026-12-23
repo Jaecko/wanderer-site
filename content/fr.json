@@ -93,7 +93,7 @@
       "id": "assistant",
       "h2": "Les sorts et les bonus de ma classe peuvent-ils s'afficher sous mon cadre ?",
       "paragraphs": [
-        "Oui. Une rangée d'icônes sous votre cadre montre les sorts propres à votre classe avec leur compte à rebours et leurs charges, comme sur vos barres d'action : poisons et Débiter, totems, sceaux et auras, armures, munitions, fragments d'âme, pierres de soins, gemmes de mana et eau, Feu intérieur, cris et postures.",
+        "Oui. Une rangée d'icônes sous votre cadre montre les sorts propres à votre classe avec leur compte à rebours et leurs charges, comme sur vos barres d'action : poisons et Débiter, Bouclier de foudre et enchantements d'arme, sceaux et auras, armures, munitions, fragments d'âme, pierres de soins, gemmes de mana et eau, Feu intérieur, cris et postures. Les totems d'un chaman restent dans les boutons du jeu sous le cadre.",
         "En combat, elle montre ce qui compte à ce moment. Au repos, seulement ce qui manque, touche à sa fin ou s'épuise, avec un liseré orange et une icône assombrie. Jamais elle ne vous dit quel sort lancer, jamais un son. Une étincelle sur votre barre de ressource suit le tic d'énergie de 2 secondes, ou la règle des 5 secondes sur votre mana. Un druide en ours ou en félin garde son mana sous les yeux sur une troisième barre, et l'humeur du familier d'un chasseur se place près de son cadre, en orange quand il veut manger. Tout se règle sous Cadres d'unités, Assistant de classe, activé par défaut, et la rangée garde sa place même quand un autre addon cache votre cadre."
       ]
     },
@@ -112,11 +112,20 @@
       }
     },
     {
+      "id": "keep",
+      "h2": "Que garder, et que vendre ou détruire ?",
+      "paragraphs": [
+        "Au pied de l'infobulle d'un objet, Wanderer donne un verdict : à garder, avec ce à quoi il sert encore (votre quête, vos sorts, un métier, votre familier, un autre de vos personnages), ou plus utile pour vous, avec pourquoi. Un objet sans usage connu n'a pas de verdict, et un objet nouveau dans WoW Forever n'est jamais dit inutile ; il porte un anneau bleu.",
+        "Quand vos sacs sont pleins, une carte liste ce qui peut partir, le moins utile d'abord, et rien ne part sans votre clic. Vendez à la main un objet encore utile : un avis permet de le racheter ; avant que vous en détruisiez un, il vous prévient."
+      ]
+    },
+    {
       "id": "comfort",
       "h2": "Un seul addon pour vendre la camelote, réparer, ramasser le butin et pêcher au double clic ?",
       "paragraphs": [
         "Wanderer vend votre camelote et répare chez les marchands, ramasse le butin instantanément avec le butin automatique du jeu, et vous laisse pêcher d'un double clic droit, ou d'une seule touche ou d'un bouton de manette qui lance puis relève la ligne, l'étiquette au-dessus du bouchon racontant chaque prise. Ce que vous rachetez toujours (flèches, eau, composants) vous est proposé de nouveau en un clic, et les maîtres reçoivent un bouton Tout apprendre.",
         "En arrivant dans une ville, un seul avis réunit ce qui vous y attend : réparations, nouveaux sorts, votre liste d'achats, votre courrier. Tout ce qui agit à votre place peut être désactivé, et maintenir Maj garde toujours la main. Les avis arrivent un par un, ceux d'un même genre réunis en un seul : un clic droit ferme celui qui est affiché et le suivant vient, et Maj avec un clic droit fait taire ce genre.",
+        "L'herbe, le filon, l'objet de quête ou le coffre devant vous est signalé : étoiles qui scintillent, halo, anneaux, colonne de lumière, étincelles ou l'icône du jeu seule, avec une couleur par type. Vif à portée, atténué trop loin, gris si votre compétence est trop basse.",
         "Sous les onglets d'un marchand, une ligne dit d'où viennent vos rachats habituels : « Vous rachetez souvent ». Wanderer les apprend tout seul d'après ce que vous achetez par piles et gardez sur vous en partant. Ce n'est pas votre liste d'achats, et l'infobulle explique comment lui en faire oublier un."
       ]
     },
@@ -163,12 +172,20 @@
       "paragraphs": [
         "L'accueil vous guide pas à pas, chaque étape nommée sur le côté, ou garde les réglages conseillés en un clic. Un accueil au coin du feu propose six façons de jouer (le nouveau venu, le vagabond, le conteur, l'aventurier aguerri, l'explorateur des profondeurs, l'artisan) et règle ce qui convient pour ce personnage seulement, avec une annulation possible. Chaque réglage est prérempli, et chaque réglage peut être changé.",
         "Une seule fenêtre de réglages réunit toute la famille, avec une recherche, une page Ce que vous avez changé et des profils par personnage et par type de lieu. Six styles habillent ensemble l'étiquette et les infobulles. Désactivez Wanderer et chaque réglage du jeu qu'il avait changé vous est rendu.",
-        "Une page Image dans les réglages rassemble les réglages d'image du jeu, y compris les cachés : distance d'affichage, herbe, ombres, eau, météo, couleurs et netteté, zoom maximal de la caméra et HDR, avec quatre préréglages, Faible, Moyen, Élevé et Extra. La bienvenue propose le même choix à une étape Image, où vos réglages restent tant que vous n'en prenez pas d'autres. Vos choix sont ceux de ce personnage, chacun peut revenir à votre valeur, et rien n'est modifié en combat."
+        "Une page Image dans les réglages rassemble les réglages d'image du jeu, y compris les cachés : distance d'affichage, herbe, ombres, eau, météo, couleurs et netteté, zoom maximal de la caméra et HDR, avec quatre préréglages, Faible, Moyen, Élevé et Extra. La bienvenue propose le même choix à une étape Image, où vos réglages restent tant que vous n'en prenez pas d'autres. Vos choix sont ceux de ce personnage, chacun peut revenir à votre valeur, et rien n'est modifié en combat.",
+        "Des aperçus en direct à côté des réglages montrent ce qu'un choix change, pour l'étiquette, les infobulles, les cadres d'unité, les barres d'action, les conversations et le butin. Quand un changement demande de recharger l'interface, Wanderer le propose."
       ],
       "image": {
         "file": "options-styles",
         "alt": "Les options de Wanderer dans les réglages du jeu, avec les styles prédéfinis et l'aperçu de l'étiquette en direct"
       }
+    },
+    {
+      "id": "level",
+      "h2": "Que m'a apporté mon nouveau niveau ?",
+      "paragraphs": [
+        "À chaque nouveau niveau, une fois hors combat, une carte montre votre portrait, vos caractéristiques de l'ancienne valeur à la nouvelle, la vie, le mana et les points de talent gagnés, et le temps passé sur le niveau précédent. Avec Wanderer Training, elle ajoute ce qui vous attend chez votre maître. Elle s'en va seule, et /wanderer level la remontre."
+      ]
     },
     {
       "id": "characters",
@@ -234,7 +251,7 @@
       },
       {
         "q": "Wanderer est-il gratuit ?",
-        "a": "Oui, entièrement, et rien ne sort de votre jeu : aucune communication avec d'autres joueurs ou des sites."
+        "a": "Oui, entièrement. Rien n'est envoyé vers un site. Des messages ne partent vers d'autres joueurs que pour les fonctions que vous utilisez ou activez, comme le bouton de couche ou les fonctions de guilde des extensions."
       },
       {
         "q": "Est-ce compatible avec GatherMate2 et HandyNotes ?",
@@ -298,7 +315,7 @@
   "mail": {
     "alt": "Logo de Wanderer Mail",
     "tagline": "La boîte aux lettres",
-    "summary": "Une carte qui résume votre courrier, les lettres choisies prises en un clic, et vos autres personnages dans la liste des destinataires."
+    "summary": "Une boîte aux lettres claire : le courrier trié d'un coup d'œil, pris en un clic, et vos personnages proposés quand vous écrivez."
   },
   "quests": {
     "alt": "Logo de Wanderer Quests : un vieux livre de quêtes dont la couverture porte une rose des vents dorée et lumineuse, une punaise de carte à côté",
@@ -338,7 +355,7 @@
   "adventures": {
     "alt": "Logo de Wanderer Adventures : un portail de pierre avec une lanterne, un livre ouvert et des pièces d'or",
     "tagline": "Groupes et sorties",
-    "summary": "Une fenêtre de recherche de groupe, donjons d'abord, et un carnet qui dit ce que rapporte à l'heure chaque donjon ou tournée."
+    "summary": "Une fenêtre de recherche de groupe, donjons d'abord, le butin de chaque boss, et un carnet qui dit ce que rapportent vos sorties et vos sessions."
   },
   "asked": {
     "kicker": "Déjà là",

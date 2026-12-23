@@ -31,7 +31,7 @@
           "h2": "Comment retrouver un objet rapidement ?",
           "paragraphs": [
             "Une recherche par nom ou par genre met en retrait ce qui ne correspond pas, et dit combien vos autres personnages en portent. Elle connaît aussi les niveaux (>40, 30-40), les qualités, LqE, les emplacements, ! pour « sans » et | pour « ou ». Le niveau d'objet s'affiche dans le coin de votre équipement, « LqE » sur ce qui se lie quand on l'équipe, la flèche verte de Wanderer marque ce qui vaut mieux pour votre façon de jouer, une petite pièce signale la camelote, et un signe de quête les objets qu'une quête vous demande de porter.",
-            "Sur n'importe quel objet, une liste dit lesquels de vos personnages le portent, dans leurs sacs et dans leur banque. Quand vos sacs sont presque pleins, les emplacements libres nomment les choses les moins chères que vous portez.",
+            "Sur n'importe quel objet, une liste dit lesquels de vos personnages le portent, dans leurs sacs et dans leur banque. Quand vos sacs sont presque pleins, les emplacements libres nomment les choses les moins chères que vous portez. Les objets propres à WoW Forever portent un liseré bleu, et un court verdict sur un objet dit pourquoi le garder : une quête, vos marques, une pièce de tenue.",
             "Chaque objet de quête dit à quoi il sert encore : « ? » pour une quête de votre journal, « ! » pour une quête pas encore prise, une coche verte une fois ses quêtes derrière vous, réunis alors dans leur section, Quêtes terminées. Un objet reçu pour être utilisé dans une quête reste avec eux et n'est jamais vendu à un marchand. Les quêtes à venir et terminées demandent Wanderer Quests."
           ]
         },
@@ -68,7 +68,7 @@
           "id": "bank",
           "h2": "Peut-on consulter sa banque de n'importe où ?",
           "paragraphs": [
-            "Chez le banquier, votre banque s'ouvre à côté de vos sacs, rangée de la même façon, avec les onglets du personnage et ceux du bataillon ; un clic droit déplace un objet de l'un à l'autre, et ce que vous avez marqué pour la banque y va tout seul (maintenez Maj pour l'éviter). La carte d'une section la dépose en entier, ou l'envoie à la banque à chaque visite. Loin du banquier, un lien montre votre banque telle que vous l'avez laissée.",
+            "Chez le banquier, votre banque s'ouvre à côté de vos sacs, rangée de la même façon, avec les onglets du personnage et ceux du bataillon ; un clic droit déplace un objet de l'un à l'autre, et ce que vous avez marqué pour la banque y va tout seul (maintenez Maj pour l'éviter). La carte d'une section la dépose en entier, ou l'envoie à la banque à chaque visite. Loin du banquier, un lien montre votre banque telle que vous l'avez laissée. Au pied de la banque, vous voyez vos emplacements de sacs, achetez le suivant, mettez ou retirez des sacs et, quand le jeu le permet, déposez ou retirez l'or du bataillon.",
             "Quand votre guilde a une banque, elle s'ouvre dans la même fenêtre : ses onglets, l'or de la guilde, les dépôts et les retraits, et son journal, autant que votre rang le permet."
           ]
         }
@@ -110,14 +110,14 @@
         "description": "Wanderer Auction, addon gratuit pour WoW Forever : vendre et suivre dans une fenêtre, un prix juste, jamais sous un marchand, une liste d'achats."
       },
       "h1": "L'hôtel des ventes dans une fenêtre sobre, jamais sous un marchand",
-      "lead": "Wanderer Auction est une extension gratuite de Wanderer pour World of Warcraft Forever. Elle met l'hôtel des ventes du jeu dans une seule fenêtre Wanderer, pour vendre, chercher, acheter, suivre vos ventes et lire les prix des derniers jours. Elle ajoute une liste d'achats que vous ouvrez partout. Une règle avant tout : vous ne vendez jamais moins cher que ce qu'un marchand vous donnerait, et un prix appât est mis de côté.",
+      "lead": "Wanderer Auction est une extension gratuite de Wanderer pour World of Warcraft Forever. Elle met l'hôtel des ventes du jeu dans une seule fenêtre Wanderer, pour vendre, chercher, acheter et suivre vos ventes, avec les bonnes affaires, l'équipement à acheter et une liste d'achats que vous ouvrez partout. Une règle avant tout : le prix conseillé ne rapporte jamais moins qu'un marchand, et un prix appât est mis de côté.",
       "sections": [
         {
           "id": "sell",
           "h2": "Comment choisit-il un prix de vente ?",
           "paragraphs": [
-            "Choisissez un objet : son prix est recherché aussitôt. Le prix optimisé se place juste sous la première offre crédible et se mesure aux quatorze derniers jours ; les offres appâts, bien trop basses pour être réelles, sont écartées, et une ligne explique ce prix. Vendre vite ou Au prix du marché sont à un choix de distance.",
-            "Tapez un prix comme vous voulez, 1.5 ou 1g50s ou 75s. Un prix sous la moitié de la valeur habituelle d'un objet, ou au-dessus de trois fois, s'affiche en rouge et vous est demandé avant la mise en vente, et « Retenir comme votre prix » en fait le prix le plus bas jamais proposé pour cet objet. Ce que vous réservez dans Wanderer Bags passe en tête, les objets identiques partent ensemble, et Tout vendre aligne tout ce qui rapporte plus ici que chez un marchand : Espace met en vente le suivant.",
+            "Choisissez un objet : son prix est recherché aussitôt. Le prix conseillé suit la première offre crédible et se mesure aux quatorze derniers jours ; les offres appâts, bien trop basses pour être réelles, sont écartées, et une ligne explique ce prix. Un clic sur une ligne de ce qui est en vente place le vôtre à ce prix.",
+            "Tapez votre prix dans les cases or, argent et cuivre. Un prix sous la moitié de la valeur habituelle d'un objet, ou qu'un marchand dépasse, vous est demandé avant la mise en vente. Ce que vous réservez dans Wanderer Bags passe en tête, les objets identiques partent ensemble, Espace met en vente l'objet choisi et Maj+Espace passe au suivant.",
             "La vente dit aussi combien d'autres vendeurs sont au prix le plus bas. Quand assez de prix se tiennent au-dessus d'un prix le plus bas tenu par un ou deux vendeurs seuls, souvent un appât pour vous faire vendre moins cher, le prix conseillé l'écarte et prend le suivant."
           ]
         },
@@ -134,7 +134,7 @@
           "h2": "Comment chercher et acheter ?",
           "paragraphs": [
             "Cherchez par nom dans les catégories du jeu, avec la rareté, les niveaux, les objets utilisables seulement et vos favoris ; vos dernières recherches attendent sous le champ de recherche. Un prix s'affiche en vert quand il est bien sous son prix habituel, en rouge quand il est bien au-dessus.",
-            "Choisissez combien : le total s'affiche sous le nombre, et un seul bouton dit le prix et achète à votre clic. Une question ne vient que si le prix a monté entre-temps ou dépasse deux fois le prix habituel. Une enchère est toujours confirmée avant. Si le jeu refuse un achat depuis Wanderer, sa propre fenêtre prend le relais jusqu'à votre prochain /reload, avec l'objet en lien dans le chat, et rien n'échoue en silence."
+            "Choisissez combien : le total s'affiche aussitôt, et un seul bouton dit le prix et achète à votre clic. Pour un objet empilable, ses prix sont listés, le plus bas d'abord, avec la quantité à chacun. Une question ne vient que si le prix a monté entre-temps ou dépasse deux fois le prix habituel. Une enchère est toujours confirmée avant. Si le jeu refuse un achat depuis Wanderer, sa propre fenêtre prend le relais jusqu'à votre prochain /reload, avec l'objet en lien dans le chat, et rien n'échoue en silence."
           ]
         },
         {
@@ -159,7 +159,7 @@
           "id": "follow",
           "h2": "Comment suivre ses ventes et ses enchères ?",
           "paragraphs": [
-            "L'onglet Suivi réunit vos ventes et vos enchères : moins cher ailleurs, le moins cher, vendu et en route par courrier, surenchéri. Chaque ligne permet d'annuler ou d'enchérir de nouveau, après confirmation, ou d'acheter tout de suite en un clic. « Reprendre les dépassées » réunit dans une carte les ventes qui valent d'être remises en vente, le dépôt perdu annoncé d'abord."
+            "L'onglet Mes ventes réunit vos ventes et vos enchères : moins cher ailleurs, le moins cher, vendu et en route par courrier, surenchéri. Chaque ligne permet d'annuler ou d'enchérir de nouveau, après confirmation, ou d'acheter tout de suite en un clic. « Reprendre les dépassées » réunit dans une carte les ventes qui valent d'être remises en vente, le dépôt perdu annoncé d'abord."
           ]
         },
         {
@@ -171,10 +171,17 @@
           ]
         },
         {
-          "id": "history",
-          "h2": "Est-ce le bon moment pour vendre ?",
+          "id": "sheet",
+          "h2": "Que m'a rapporté un objet ?",
           "paragraphs": [
-            "L'onglet Historique montre les prix d'un objet sur les quatorze derniers jours dans un petit graphique, avec sa valeur de marché et l'offre la moins chère du jour, et le dit simplement : bon moment pour vendre, prix habituel, mieux vaut attendre, ou mieux chez un marchand. Loin de l'hôtel des ventes, le dernier prix vu s'affiche dans l'infobulle de l'objet."
+            "La fiche de l'objet montre combien vous en avez, son prix et celui du marchand, ce que vos ventes ont rapporté et coûté, tout ce qui lui est arrivé, et un plan de vente avec le prix, la durée et le dépôt. Ouvrez-la depuis la page Vendre, depuis Wanderer Bags ou avec /wauction fiche et le lien d'un objet. Maj sur un objet dit s'il vaut mieux le vendre à un marchand ou à l'hôtel des ventes."
+          ]
+        },
+        {
+          "id": "gold",
+          "h2": "Où est l'argent aujourd'hui ?",
+          "paragraphs": [
+            "Une fenêtre à ouvrir de n'importe où montre ce qui se vend mieux ici que chez un marchand, ce que vos recettes peuvent rapporter, les marchandises des marchands à revendre et vos meilleures sorties, chacune avec son gain et ce que vous risquez. Elle ne compte que des prix de moins de deux jours. Les recettes et les sorties viennent avec Wanderer Professions et Wanderer Adventures. Données des marchands d'après Efficient Games (https://efficient.games), CC BY 4.0."
           ]
         },
         {
@@ -190,7 +197,7 @@
       "faq": [
         {
           "q": "Wanderer Auction remplace-t-il Auctionator ?",
-          "a": "Ce n'est pas son but. Wanderer Auction fait son travail quels que soient les autres addons chargés : avec Auctionator ou TradeSkillMaster installé, vous voyez les deux fenêtres, et Wanderer n'éteint jamais l'autre ni ne touche à ses réglages. Il lit un balayage complet demandé par Auctionator, et utilise les prix d'Auctionator quand il n'en a pas de propres."
+          "a": "Ce n'est pas son but. La fenêtre de Wanderer prend la place de celle du jeu, et un lien ramène celle du jeu pour les autres addons : Wanderer ne les coupe pas et ne touche pas à leurs réglages. Il lit un balayage complet demandé par Auctionator, et utilise les prix d'Auctionator quand il n'en a pas de propres."
         },
         {
           "q": "Wanderer Auction achète-t-il ou vend-il quelque chose tout seul ?",
@@ -198,11 +205,11 @@
         },
         {
           "q": "Et si je tape un mauvais prix par erreur ?",
-          "a": "Un prix sous la moitié de la valeur habituelle de l'objet, ou au-dessus de trois fois, s'affiche en rouge et vous est redemandé avant la mise en vente, aussi dans Tout vendre. Et aucun prix n'est jamais proposé sous ce que donne un marchand."
+          "a": "Un prix sous la moitié de la valeur habituelle de l'objet, ou qu'un marchand dépasse, vous est redemandé avant la mise en vente. Et le prix conseillé ne rapporte jamais moins qu'un marchand."
         },
         {
-          "q": "Pourquoi les prix sont-ils en pièces d'argent entières ?",
-          "a": "Parce que le serveur de WoW Forever refuse le cuivre dans les prix de l'hôtel des ventes. Wanderer Auction écrit chaque prix en pièces d'argent entières pour qu'aucune vente ne soit refusée."
+          "q": "Puis-je mettre un prix avec du cuivre ?",
+          "a": "Oui, il y a une case pour le cuivre. Les prix que Wanderer Auction calcule lui-même sont en pièces d'argent entières, et si le serveur refuse le cuivre, les vôtres sont arrondis de même."
         },
         {
           "q": "Faut-il Wanderer Bags pour Wanderer Auction ?",
@@ -228,20 +235,21 @@
         "description": "Wanderer Mail, addon gratuit pour WoW Forever : votre courrier résumé, les lettres de l'hôtel des ventes en un clic, vos personnages en destinataires."
       },
       "h1": "Votre courrier résumé, vos lettres prises en un clic",
-      "lead": "Wanderer Mail est une extension gratuite de Wanderer pour World of Warcraft Forever. Une carte à côté de la boîte aux lettres du jeu dit ce qu'elle contient et prend les lettres que vous choisissez ; une petite liste remplit le destinataire quand vous écrivez. Elle ne remplace rien : la fenêtre du courrier reste celle du jeu, et Wanderer Mail ne supprime, n'envoie et ne paie jamais rien tout seul.",
+      "lead": "Wanderer Mail est une extension gratuite de Wanderer pour World of Warcraft Forever. Sa fenêtre du courrier montre ce qui attend, prend les lettres que vous choisissez et offre une page claire pour écrire. La fenêtre du jeu reste à un clic, et Wanderer Mail ne supprime, n'envoie et ne paie jamais rien tout seul.",
       "sections": [
         {
           "id": "card",
           "h2": "Puis-je voir d'un coup d'œil ce que contient ma boîte aux lettres ?",
           "paragraphs": [
-            "Oui. Une carte à côté de la boîte aux lettres donne le nombre de lettres, l'or qu'elles contiennent, les lettres contre remboursement, vos emplacements de sac libres et la première lettre sur le point de repartir. Les lettres de l'hôtel des ventes sont triées à part (vendu, retourné, remporté, surenchéri), et quand le serveur en garde plus de cinquante, la carte dit combien attendent encore. Sur chaque lettre de la boîte, un petit mot dit ce qui arrive quand ses jours sont écoulés : retour à l'expéditeur, ou destruction."
+            "Oui. Quatre tuiles, À prendre, Objets, À payer et Bientôt perdues, disent ce qui attend et filtrent les lettres d'un clic. Chaque lettre montre son expéditeur, son or, ses objets et les jours restants, et s'ouvre en carte ; une vente de l'hôtel des ventes se lit comme un reçu.",
+            "Si vous gardez la fenêtre du jeu, une carte à côté donne les lettres, l'or, vos places de sac libres et la première lettre sur le point de repartir."
           ]
         },
         {
           "id": "take",
           "h2": "Comment prendre tout le courrier de l'hôtel des ventes d'un coup ?",
           "paragraphs": [
-            "Chaque bloc a son propre bouton Prendre ceux-ci : les lettres de l'hôtel des ventes seulement, ou celles des joueurs seulement. Prendre l'or ne prend que l'or. Le bouton compte au fur et à mesure et s'arrête d'un clic ; ensuite, la carte dit ce qui a été pris. Maj+clic sur une lettre la prend seule ; Ctrl+clic sur la lettre d'un joueur la lui renvoie, après une question.",
+            "Tout prendre prend tout, ou un seul groupe de lettres, ou seulement l'or. Le bouton compte au fur et à mesure et s'arrête d'un clic ; ensuite, vous voyez ce qui a été pris.",
             "Des sacs pleins n'arrêtent plus tout : un objet rejoint une pile de sa sorte quand il le peut, une place libre est gardée, et le reste attend dans sa lettre pendant que l'or continue d'arriver. Au delà de cinquante lettres, quand le serveur apporte les suivantes, un clic continue. Une lettre que vous devriez payer n'est jamais prise.",
             "L'or des inconnus reste dans la boîte. Une prise en masse (Tout prendre, un groupe, l'or seul) laisse intacte toute lettre avec de l'or d'un joueur qui n'est ni l'un de vos personnages, ni un ami, ni un membre de la guilde, ni quelqu'un de votre groupe, ni un nom à qui vous avez écrit récemment. Elle porte une pastille Inconnu, et le bilan dit combien sont restées. La prendre à la main pose d'abord la question."
           ]
@@ -250,8 +258,8 @@
           "id": "send",
           "h2": "Puis-je écrire à mes autres personnages sans taper leur nom ?",
           "paragraphs": [
-            "Oui. Une petite flèche au bout du champ du destinataire ouvre une liste : vos autres personnages de ce royaume et de ce camp, avec la couleur de leur classe et leur niveau, puis les derniers joueurs à qui vous avez écrit. Un clic écrit le nom ; le champ reste à vous. Vos amis et les membres de votre guilde en ligne sont aussi dans la liste.",
-            "Quand de l'or ou des objets partent vers un nom que vous ne connaissez pas, ou qu'un de vos propres personnages doit payer contre remboursement, un mot discret s'affiche dans le champ. Le bouton Envoyer du jeu reste le seul à envoyer."
+            "Oui. Quand vous écrivez, les noms sont proposés par ligne : les derniers joueurs à qui vous avez écrit, vos autres personnages de ce royaume et de ce camp, vos amis et les membres de votre guilde en ligne. Un clic écrit le nom ; le champ reste à vous.",
+            "Quand de l'or ou des objets partent vers un nom que vous ne connaissez pas, ou qu'un de vos propres personnages doit payer contre remboursement, un mot discret vous le dit. Un résumé montre ce que vous payez avant d'envoyer."
           ]
         },
         {
@@ -265,7 +273,7 @@
       "faq": [
         {
           "q": "Est-ce compatible avec Postal ?",
-          "a": "Oui. Wanderer Mail fait son travail quels que soient les autres addons chargés. Avec Postal ou le courrier de TradeSkillMaster, vous voyez les deux séries de boutons de prise, et vous coupez celles dont vous ne voulez pas dans leurs propres options : Wanderer n'éteint jamais un autre addon et ne touche jamais à ses réglages."
+          "a": "Oui. Wanderer Mail ne coupe pas les autres addons et ne touche pas à leurs réglages. Sa fenêtre prend la place de celle du jeu ; un clic montre la boîte du jeu, avec ce que Postal ou TradeSkillMaster y ajoutent."
         },
         {
           "q": "Peut-il supprimer ou envoyer des lettres tout seul ?",
@@ -289,7 +297,7 @@
           "id": "tabs",
           "h2": "Quelles quêtes Wanderer Quests montre-t-elle ?",
           "paragraphs": [
-            "Cinq onglets : votre classe, par tranches de niveaux ; donjons et raids, avec toutes les quêtes qui y mènent ; zones, celle où vous êtes choisie d'abord ; les livres des bibliothèques ; et votre équipement. Seulement ce qui est pour vous : votre race, votre classe, votre camp.",
+            "Six onglets : votre classe, par tranches de niveaux ; donjons et raids, avec toutes les quêtes qui y mènent ; zones, celle où vous êtes choisie d'abord ; les secrets lancés par des objets du monde ; les livres des bibliothèques ; et votre équipement. Seulement ce qui est pour vous : votre race, votre classe, votre camp.",
             "Chaque lieu se résume avec ses niveaux et ses comptes : à prendre, dans votre journal, faites. Un champ de recherche trouve n'importe quelle quête par son nom dans tous les onglets à la fois, et celles déjà faites peuvent se mettre en retrait.",
             "Un petit infini doré suit le titre de chaque quête que l'ancien monde n'avait pas, nouvelle pour Forever, dans les listes, la fenêtre, la fiche et les scènes."
           ]
@@ -323,7 +331,7 @@
           "id": "tracker",
           "h2": "Peut-on réordonner les quêtes suivies et en mettre une en avant ?",
           "paragraphs": [
-            "Oui. Wanderer Quests peut prendre la place de la liste des quêtes suivies du jeu. Une quête se tient en avant, tout en haut : plus grande, avec une étoile et ses objectifs toujours affichés. Un clic met une quête en avant, un nouveau clic la retire, et rien d'autre ne la change jamais. Le jeu suit cette quête sur sa carte, même quand l'un de ses objectifs change. Son clic droit ouvre aussi la quête dans le journal du jeu, et une quête que vous pouvez terminer à distance le dit : un clic la termine.",
+            "Oui. Wanderer Quests peut prendre la place de la liste des quêtes suivies du jeu. Une quête se tient en avant, tout en haut : plus grande, avec une étoile et ses objectifs affichés. Un clic met une quête en avant, un nouveau clic la retire, et une quête choisie sur la carte du jeu passe aussi en avant. Le jeu la suit également : la flèche de sa minicarte y mène, hors combat et carte du monde fermée. Son clic droit ouvre aussi la quête dans le journal du jeu, et une quête que vous pouvez terminer à distance le dit : un clic la termine.",
             "Les autres suivent dans votre ordre : glissez l'une d'elles par sa poignée ou déplacez-la depuis son clic droit, et Ranger maintenant range la liste une fois, par niveau, par distance ou prêtes à rendre d'abord. La zone où vous êtes vient en premier, les donjons à part, chaque zone repliée comme vous l'avez laissée. Une quête prête dit à qui la rendre, son objet attend sur sa ligne, et la liste reste atténuée au repos et plus discrète en combat. À la manette, le raccourci des quêtes du jeu et l'entrée Quêtes de la roue ouvrent cette liste : la croix va de titre en titre, le bouton du bas choisit et celui de gauche ouvre la carte."
           ]
         },
@@ -331,7 +339,7 @@
           "id": "map",
           "h2": "Peut-il montrer sur la carte du monde les quêtes que je peux prendre ?",
           "paragraphs": [
-            "Oui. Le « ! » du jeu apparaît sur chaque donneur qui a une quête que vous pourriez prendre maintenant, de trois niveaux sous le vôtre à trois au-dessus, et les plus anciennes aussi si vous le souhaitez, grisées. Chaque donneur, objectif et destinataire est à un clic : suivi par la flèche de Wanderer Maps, ou par l'épingle du jeu.",
+            "Oui, activé par défaut. Le « ! » du jeu apparaît sur chaque donneur qui a une quête que vous pourriez prendre maintenant, de trois niveaux sous le vôtre à trois au-dessus, et les plus anciennes aussi si vous le souhaitez, grisées. Chaque donneur, objectif et destinataire est à un clic : suivi par la flèche de Wanderer Maps, ou par l'épingle du jeu.",
             "Chaque donjon et raid a un bouton qui épingle son entrée sur votre carte, à la porte même, y compris là où le jeu n'en donne pas. Près d'un donjon, un avis discret peut dire combien de ses quêtes vous pourriez encore prendre avant.",
             "Sur l'Atlas, les zones d'une quête couvrent davantage de ce qu'elle demande : les objets à ramasser au sol (caisses, plantes, coffres) ont leurs zones, les petits camps d'une créature ne sont plus oubliés, et les créatures trouvées à de nouveaux endroits dans WoW Forever s'y montrent aussi. Les donneurs de quêtes et les créatures de Dun Morogh qui n'existent que dans Forever ont leur place sur la carte. Une quête dont les choses à trouver sont partout ne prend plus toute la carte : chaque quête garde sa part, et celle qui a plus de lieux qu'il n'en est montré reçoit aussi les zones du jeu. Une quinzaine de quêtes de Forever classées sans zone apparaissent maintenant dans la zone où elles sont données."
           ]
@@ -383,7 +391,7 @@
         },
         {
           "q": "D'où viennent ses données ?",
-          "a": "De la base CMaNGOS classic et de pfQuest, les portes des donjons d'Endless Map, les livres des bibliothèques de Wowdee, tous crédités. Wanderer Quests est un logiciel libre sous GPL 3.0."
+          "a": "De la base CMaNGOS classic et de pfQuest, les quêtes propres à WoW Forever de NorgannonDB, quelques détails manquants de DonData (All The Things, ForeverDB.net), les portes des donjons d'Endless Map et les livres des bibliothèques de Wowdee, tous crédités. Wanderer Quests est un logiciel libre sous GPL 3.0."
         }
       ]
     },
@@ -401,14 +409,15 @@
           "paragraphs": [
             "Oui : l'Atlas. La touche de la carte du jeu l'ouvre, une grande carte dans la fenêtre de Wanderer, faite des images du jeu, dans une fenêtre que vous pouvez redimensionner. Il se parcourt comme la carte du jeu : un clic gauche ouvre la carte sous la souris, un clic droit revient à celle qui l'entoure, la molette zoome vers la souris. À la manette, c'est pareil : le stick gauche déplace un curseur de deux lignes dorées, la carte le suit à ses bords, le stick droit zoome vers lui et le bouton du bas agit là où il se trouve. L'entrée Carte de la roue ouvre aussi l'Atlas.",
             "La carte du jeu reste à un clic, et une option dans les options de Wanderer rend la touche. Vos raccourcis restent tels quels. Taper /wmaps atlas l'ouvre aussi.",
-            "Une seule recherche couvre les zones, les donjons, les maîtres de vol et vos notes. Une légende d'une ligne, en bas, montre ou cache chaque sorte de lieu d'un clic : objectifs de quêtes, quêtes à prendre, trajet, notes, vols et bateaux, donjons et raids, services des villes et lieux du jeu. Un panneau latéral lit un lieu à la fois, avec Y aller, Ajouter au trajet et Noter. Le mode marche ne laisse que la carte, transparente, pour la lire sans vous arrêter."
+            "Une seule recherche couvre les zones, les donjons, les maîtres de vol et vos notes. Une légende d'une ligne, en bas, montre ou cache chaque sorte de lieu d'un clic : objectifs de quêtes, quêtes à prendre, trajet, notes, vols et bateaux, donjons et raids, services des villes et lieux du jeu. Un panneau latéral lit un lieu à la fois, avec Y aller, Ajouter au trajet et Noter. Le mode marche ne laisse que la carte, transparente, pour la lire sans vous arrêter.",
+            "L'Atlas glisse d'une carte à l'autre, et la molette continue au-delà des bords. Il ouvre aussi les plans que WoW Forever contient sans les montrer : 26 donjons étage par étage, et 40 grottes et mines. Dans un donjon il s'ouvre sur son plan, et l'entrée d'un donjon propose son plan."
           ]
         },
         {
           "id": "quest-zones",
           "h2": "La carte peut-elle montrer où sont mes objectifs de quêtes ?",
           "paragraphs": [
-            "Oui, avec Wanderer Quests installé. Dans l'Atlas, chaque objectif est une zone bleue autour de l'endroit où se tiennent les créatures et les objets, d'après les données de pfQuest, avec son propre contour pour que les quêtes qui se chevauchent restent distinctes. Ce qui est fait disparaît, et une quête terminée montre qui la reprend. Chaque créature ou objet demandé a sa propre zone, là où il se trouve vraiment : quatre créatures en quatre lieux font quatre zones, et la zone sous la souris nomme ce qui s'y trouve.",
+            "Oui, avec Wanderer Quests installé. Dans l'Atlas, chaque objectif est une zone bleue autour de l'endroit où se tiennent les créatures et les objets, avec son propre contour pour que les quêtes qui se chevauchent restent distinctes. Ce qui est fait disparaît, et une quête terminée montre qui la reprend. Les quêtes à prendre s'affichent aussi, avec les « ! » de la carte du jeu, même sans Wanderer Quests.",
             "Un clic sur une zone met la quête en tête de votre liste de Wanderer Quests, et ses objectifs se lisent dans le panneau latéral. L'Atlas montre la zone de quête propre au jeu pour chaque quête non terminée de la carte, et celle que vous suivez ou choisissez ressort dans une seconde couche, plus marquée. Les zones calculées d'après les données de quêtes ne remplacent que les quêtes que le jeu ne place pas sur cette carte, jamais les deux à la fois. La zone a exactement la forme que le jeu lui donne, îlots compris, et une quête placée sans zone ne montre que son repère. Survolez ou cliquez une zone et le jeu dit de quelle quête il s'agit. Les positions viennent de données publiques : Forever a pu déplacer certaines créatures.",
             "Une quête choisie dans l'Atlas ouvre sa fiche de Wanderer Quests à côté, tout ce qu'elle dit, demande et donne, et le panneau garde sa liste, la quête éclairée d'or. La quête que vous suivez reste choisie sur sa carte tant que rien d'autre ne l'est, une case à côté de chaque quête la suit dans vos objectifs ou la laisse, et un clic droit propose d'y aller, de la partager ou de l'abandonner, après confirmation.",
             "La liste Sur cette carte du panneau latéral se lit comme le journal : mêmes lignes, niveau coloré selon la difficulté, objectifs faits sur total, Échouée en rouge, une case pour suivre la quête et une icône sur celle à rendre, dans une vraie liste défilante. Un clic choisit la quête et la cadre, un clic droit ouvre sa fiche, Maj+clic la met en lien. Une recherche au-dessus du journal et de cette liste trouve vos quêtes par titre, objectif ou zone, sans tenir compte des majuscules ni des accents, et Échap l'efface."
@@ -457,7 +466,8 @@
             "Oui. Une petite flèche, placée où vous voulez, pointe vers l'étape que vous suivez, avec la distance en mètres : dorée dans la bonne direction, ambre quand le point est derrière vous. Près d'une étape, elle se coche toute seule et la suivante est suivie. Le marqueur flottant du jeu et une ligne pointillée sur la minicarte suivent le même point. Elle donne aussi l'heure d'arrivée et, sur un trajet, le temps pour l'ensemble.",
             "Quand aucune étape n'est suivie, la flèche pointe vers l'épingle que le jeu garde sur votre carte : la vôtre, un lieu de Wanderer Quests, un maître. Un clic droit dessus donne l'étape suivante, un nouveau tracé du chemin, ou la fenêtre.",
             "Des coordonnées tirées d'un guide marchent aussi : /way 45 62 nom, ou plusieurs lignes collées d'un coup, ajoutent ces lieux à votre trajet, et /way seul dit comment faire. /wmaps way fait la même chose même quand un autre addon tient déjà /way. Cliquez sur la marque d'un compagnon dans l'Atlas et la flèche vous mène à lui, avec la distance, jusqu'à ce que vous cessiez de le suivre.",
-            "Après une mort, la flèche pointe vers votre corps tant que vous êtes un fantôme, et votre trajet revient à la résurrection."
+            "Après une mort, la flèche pointe vers votre corps tant que vous êtes un fantôme, et votre trajet revient à la résurrection.",
+            "En chemin, la flèche vous prévient des créatures trop fortes pour vous avant que vous n'y soyez, dit de quel côté c'est plus calme, et cette partie du trajet devient rouge sur les cartes et la minicarte. C'est activé par défaut, d'après la base CMaNGOS."
           ]
         },
         {
@@ -518,7 +528,7 @@
         },
         {
           "q": "Comment ouvrir Wanderer Maps ?",
-          "a": "L'Atlas s'ouvre avec la touche de la carte du jeu ou /wmaps atlas. La fenêtre du trajet et des notes s'ouvre depuis le menu de Wanderer, une touche à vous dans les raccourcis du jeu, ou en tapant /wmaps."
+          "a": "L'Atlas s'ouvre avec la touche de la carte du jeu, /wmaps atlas ou /watlas. La fenêtre du trajet et des notes s'ouvre depuis le menu de Wanderer, une touche à vous dans les raccourcis du jeu, ou en tapant /wmaps."
         }
       ]
     },
@@ -528,7 +538,7 @@
         "description": "Wanderer Training, addon gratuit pour WoW Forever : les nouveaux rangs de sorts vont seuls sur vos barres, plus les coûts des maîtres et vos talents."
       },
       "h1": "Vos nouveaux rangs de sorts se placent seuls sur vos barres",
-      "lead": "Wanderer Training est une extension gratuite de Wanderer pour World of Warcraft Forever. Apprenez un nouveau rang et les boutons de vos barres qui portaient l'ancien le prennent seuls, jamais en combat, et un clic annule. Vos macros qui nomment un rang plus ancien sont listées et mises à jour en un clic. Un onglet de votre grimoire montre aussi tout ce que vos maîtres ont encore pour vous (sorts de classe, compétences d'armes et tomes de démon) et ce que cela coûtera : maintenant, à votre prochain niveau et jusqu'au dernier, avec votre or à côté. Il ne compte que ce qui vaut la peine d'être acheté pour votre façon de jouer, sans jamais cacher le reste.",
+      "lead": "Wanderer Training est une extension gratuite de Wanderer pour World of Warcraft Forever. Apprenez un nouveau rang et les boutons de vos barres qui portaient l'ancien le prennent seuls, jamais en combat, et un clic annule. Vos macros qui nomment un rang plus ancien sont listées et mises à jour en un clic. Un bouton sur votre grimoire ouvre aussi tout ce que vos maîtres ont encore pour vous (sorts de classe, compétences d'armes et tomes de démon) et ce que cela coûtera : maintenant, à votre prochain niveau et jusqu'au dernier, avec votre or à côté. Il ne compte que ce qui vaut la peine d'être acheté pour votre façon de jouer, sans jamais cacher le reste.",
       "sections": [
         {
           "id": "ranks",
@@ -569,7 +579,8 @@
           "h2": "Puis-je apprendre tout ce qui compte en un clic chez le maître ?",
           "paragraphs": [
             "Oui. Chaque maître s'ouvre dans une fenêtre Wanderer : Apprendre ce que je joue prend chaque sort qui compte, les moins chers d'abord tant que votre or suffit, et Tout apprendre prend aussi le reste. Elle dit ce que vous paierez et ce qui restera après. La fenêtre du jeu est à un clic. Chez un maître de métier, À apprendre maintenant et Plus tard rangent les recettes dans l'ordre où vous les atteindrez : selon la compétence que chacune demande, puis le niveau.",
-            "Le maître de classe le plus proche peut être épinglé sur votre carte, et la carte de ville de Wanderer vous dit quand il y en a un tout près avec quelque chose pour vous, sans jamais vous envoyer vers une capitale lointaine."
+            "Le maître de classe le plus proche peut être épinglé sur votre carte, et la carte de ville de Wanderer vous dit quand il y en a un tout près avec quelque chose pour vous, sans jamais vous envoyer vers une capitale lointaine.",
+            "À chaque nouveau niveau, la carte de niveau de Wanderer montre ce qui attend chez votre maître, ce que cela coûte et le chemin, ainsi que le prochain talent de votre plan."
           ]
         },
         {
@@ -578,7 +589,8 @@
           "paragraphs": [
             "Oui, à n'importe quel niveau. Le calculateur se place à côté de la fenêtre des talents du jeu : cliquez sur Simuler, puis sur les talents dans l'ordre voulu, jusqu'aux 51 points. Rien n'est dépensé, et les règles du jeu s'appliquent. L'onglet Ordre liste chaque point niveau par niveau, et le prochain point à dépenser ressort sur l'arbre. À la manette, le calculateur commence sur Simuler et les gâchettes passent de lui à l'arbre du jeu.",
             "Survolez un talent pour voir ce qu'il change dans vos propres chiffres : dégâts ou soins, coût, incantation, recharge et portée, maintenant, avec un point de plus et à son dernier rang. Chaque chiffre dit s'il est lu dans le jeu ou calculé, et ce qui ne peut pas être déduit reste inconnu plutôt que deviné.",
-            "Gardez plusieurs plans par personnage, chacun avec sa note, un par spécialisation si vous le souhaitez. Comparez un plan avec vos talents, un autre plan ou un joueur de votre classe que vous avez inspecté, voyez-le à n'importe quel niveau, cherchez les talents qui nomment un sort, et partagez-le avec un code."
+            "Gardez plusieurs plans par personnage, chacun avec sa note, un par spécialisation si vous le souhaitez. Comparez un plan avec vos talents, un autre plan ou un joueur de votre classe que vous avez inspecté, voyez-le à n'importe quel niveau, cherchez les talents qui nomment un sort, et partagez-le avec un code.",
+            "Un bouton Caractéristiques sur la fenêtre des talents du jeu montre aussi votre force, votre vie, votre puissance d'attaque et vos autres chiffres. Survolez un talent de l'arbre pour voir ce que son rang suivant changerait, ou tous ses rangs avec Maj. Un bonus qui ne vaut que dans certains cas est listé à part."
           ]
         }
       ],
@@ -597,7 +609,7 @@
         },
         {
           "q": "Comment ouvrir Wanderer Training ?",
-          "a": "Depuis son onglet dans votre grimoire, le menu de Wanderer, une touche à vous, ou en tapant /wtraining. /wtraining talents ouvre le planificateur."
+          "a": "Depuis le bouton de votre grimoire, le menu de Wanderer, une touche à vous, ou en tapant /wtraining. /wtraining talents ouvre le planificateur."
         },
         {
           "q": "D'où viennent ses données ?",
@@ -650,7 +662,15 @@
           "id": "sheet",
           "h2": "Ma fiche de personnage peut-elle être plus belle ?",
           "paragraphs": [
-            "Oui. Wanderer Outfits habille la fiche de personnage : votre personnage au centre, vos pièces sur deux colonnes autour, et à côté vos caractéristiques, vos tenues et vos titres. Chaque clic fonctionne comme sur la fiche du jeu, et un lien rend celle du jeu."
+            "Oui. Wanderer Outfits habille la fiche de personnage : votre personnage au centre, vos pièces sur deux colonnes autour, et à côté vos caractéristiques, vos talents, votre richesse et vos statistiques, puis vos tenues et vos titres. Chaque clic fonctionne comme sur la fiche du jeu, et un lien rend celle du jeu."
+          ]
+        },
+        {
+          "id": "next",
+          "h2": "Quelle pièce d'équipement chercher maintenant ?",
+          "paragraphs": [
+            "Ma prochaine pièce montre, emplacement par emplacement, tout ce qui est mieux pour vous que ce que vous portez, le meilleur d'abord, avec le chemin pour chacun. Elle lit vos sacs et les marchands, et avec Wanderer Quests, Adventures, Auction et Professions les récompenses de quêtes, les boss, les ventes et l'artisanat. Les raids sont laissés de côté tant que vous ne les demandez pas.",
+            "L'onglet Par lieu range les mêmes pièces par zone, donjon et raid. Ouvrez-la depuis la fiche de personnage, les options, une touche à vous ou /woutfits next."
           ]
         },
         {
@@ -658,7 +678,15 @@
           "h2": "Où voir ses réputations et ses monnaies ?",
           "paragraphs": [
             "Ouvrez votre fiche de personnage : Réputation, Monnaies, Compétences, JcJ et Statistiques s'ouvrent à côté, dans un tiroir qui sort de derrière elle, sans la quitter. Des onglets sur le bord de la fiche passent d'une page à l'autre, et les touches du jeu pour Réputation, Monnaies ou JcJ ouvrent la fiche sur la bonne page. Les cinq pages se présentent de la même façon : les chiffres clés en haut, une recherche, vos lignes épinglées d'abord, des groupes qui se replient, et sur chaque ligne une barre qui annonce la suite, le prochain rang ou la prochaine récompense, le plafond de la semaine avec son compte à rebours.",
-            "En bas, le détail de la ligne choisie et ses actions : la montrer sur la barre, la rendre inactive, la mettre en guerre, afficher la monnaie sur le sac à dos. Vous y voyez aussi la réputation et les montants de vos autres personnages. Ce que vous avez épinglé, replié et consulté en dernier est gardé pour chaque personnage. À la manette, LB et RB tournent les pages et B referme le tiroir."
+            "En bas, le détail de la ligne choisie et ses actions : la montrer sur la barre, la rendre inactive, la mettre en guerre, afficher la monnaie sur le sac à dos. Vous y voyez aussi la réputation et les montants de vos autres personnages. Ce que vous avez épinglé, replié et consulté en dernier est gardé pour chaque personnage. À la manette, LB et RB tournent les pages et B referme le tiroir.",
+            "Sous la faction choisie, le volet dit aussi combien de victoires il reste jusqu'au rang suivant, contre quelles créatures, où et à quels niveaux, pour seize factions (données de la base CMaNGOS et de pfQuest)."
+          ]
+        },
+        {
+          "id": "inspect",
+          "h2": "Voit-on davantage en inspectant un joueur ?",
+          "paragraphs": [
+            "Oui. L'inspection ouvre la fiche de Wanderer : son personnage, ses pièces comparées aux vôtres dans l'infobulle, ses talents, sa richesse et ses statistiques face aux vôtres. Rien n'est gardé une fois la fiche fermée, et la fenêtre du jeu reste à un clic. Cela peut se couper."
           ]
         },
         {
@@ -673,7 +701,7 @@
           "h2": "Ma canne à pêche peut-elle se mettre en main et se ranger toute seule ?",
           "paragraphs": [
             "D'une touche, avec le bouton de la canne dans la fenêtre ou /woutfits pole, la canne arrive en main et vos armes sont retenues ; appuyez de nouveau et elles reviennent. Une tenue liée à En pêchant ajoute votre chapeau et vos bottes tant que la canne est en main.",
-            "Si vous le souhaitez, le double clic droit de Wanderer sur l'eau apporte la canne à un endroit où vous avez déjà pêché, et vos armes reviennent quand vous avez fini : plus de ligne depuis un moment, éloigné, en monture, à la nage, un combat ou une autre zone. Les deux options de pêche sont désactivées tant que vous ne les activez pas."
+            "Si vous le souhaitez, le double clic droit de Wanderer sur l'eau apporte la canne à un endroit où vous avez déjà pêché, et vos armes reviennent quand vous avez fini : plus de ligne depuis un moment, éloigné, en monture, à la nage, un combat ou une autre zone. Les deux options de pêche sont activées pour les nouveaux personnages ; les personnages existants gardent leurs réglages."
           ]
         },
         {
@@ -687,7 +715,7 @@
       "faq": [
         {
           "q": "Va-t-elle changer mon équipement quand je ne le veux pas ?",
-          "a": "Non. Rien ne se met seul tant que vous n'avez pas lié une tenue à un moment, les options de pêche sont coupées, rien ne change pendant un combat, et une seule case à cocher coupe tout. Si ItemRack ou les ensembles automatiques de Naowh Forever sont aussi actifs, les deux peuvent agir : gardez vos moments dans un seul des deux. Wanderer n'éteint jamais un autre addon et ne touche jamais à ses réglages."
+          "a": "Non. Aucune tenue ne se met seule tant que vous ne l'avez pas liée à un moment, rien ne change pendant un combat, et une seule case à cocher coupe tout. La canne à pêche a ses deux options, activées pour les nouveaux personnages, que vous pouvez décocher. Si ItemRack ou les ensembles automatiques de Naowh Forever sont aussi actifs, les deux peuvent agir : gardez vos moments dans un seul des deux. Wanderer n'éteint jamais un autre addon et ne touche jamais à ses réglages."
         },
         {
           "q": "Utilise-t-elle le gestionnaire d'équipement du jeu ?",
@@ -779,6 +807,20 @@
           ]
         },
         {
+          "id": "fishing",
+          "h2": "Y a-t-il un carnet de pêche ?",
+          "paragraphs": [
+            "Oui. Il montre ce qui mord ici, les eaux à votre portée, les poissons et les raretés, la part de chaque prise et la compétence demandée, et apprend de vos propres prises. Ouvrez-le depuis l'établi ou avec /wprof fish. Données CMaNGOS et pfQuest."
+          ]
+        },
+        {
+          "id": "rare",
+          "h2": "Quels marchands vendent ce qui est difficile à trouver ?",
+          "paragraphs": [
+            "Le stock rare des marchands liste ce qu'ils vendent en petit nombre, pour vos métiers ou à revendre avec Wanderer Auction, les rayons que vous avez vus vides, et vous y mène. Tapez /wprof stock. Données d'Efficient Games (https://efficient.games, CC BY 4.0), CMaNGOS et pfQuest."
+          ]
+        },
+        {
           "id": "characters",
           "h2": "Lequel de mes personnages peut fabriquer ceci ?",
           "paragraphs": [
@@ -803,7 +845,7 @@
         },
         {
           "q": "D'où viennent ses données ?",
-          "a": "Des tables du jeu, de la base CMaNGOS (GPL v3) et de pfQuest par Shagu (MIT, pour les zones) ; les coûts en Faveur et d'autres faits de Forever viennent de guides publics. Wanderer Professions est un logiciel libre sous GPL 3.0 ou ultérieure."
+          "a": "Des tables du jeu, de la base CMaNGOS (GPL v3) et de pfQuest par Shagu (MIT, pour les zones) ; le stock des marchands vient aussi d'Efficient Games (https://efficient.games, CC BY 4.0) ; les coûts en Faveur et d'autres faits de Forever viennent de guides publics. Wanderer Professions est un logiciel libre sous GPL 3.0 ou ultérieure."
         },
         {
           "q": "Comment ouvrir Wanderer Professions ?",
@@ -864,7 +906,7 @@
           "id": "whispers",
           "h2": "Les chuchotements peuvent-ils se lire comme une conversation ?",
           "paragraphs": [
-            "Si vous l'activez, vos chuchotements passent dans une fenêtre à part entière, une conversation par personne en bulles, les vôtres en doré. Un nouveau message l'ouvre sans prendre votre clavier, jamais pendant un combat. Épinglez une conversation, cherchez-y, invitez, ajoutez un ami, tout depuis son menu.",
+            "Oui. Vos chuchotements ont une fenêtre à part, activée par défaut, une conversation par personne en bulles, les vôtres en doré. Un nouveau message l'ouvre sans prendre votre clavier, jamais pendant un combat. Épinglez une conversation, cherchez-y, invitez, ajoutez un ami, tout depuis la fenêtre.",
             "Les mots que vous aviez commencés restent dans leur conversation quand vous passez à une autre ou fermez la fenêtre."
           ]
         }
@@ -913,7 +955,8 @@
           "h2": "Que montre la fiche d'une créature ?",
           "paragraphs": [
             "Un clic sur une créature ouvre sa fiche à côté de la fenêtre, sans jamais la déplacer. Son modèle 3D tourne quand vous le faites glisser et s'approche à la molette. Puis ses niveaux, son rang et sa famille, sa vie, ses coups et son armure, ses sorts, l'or qu'elle porte, et si elle peut être dépecée ou détroussée.",
-            "Où elle vit vient avec ses zones, et un clic montre le chemin. Dessous, votre propre histoire avec elle : combien vous en avez tué, la première et la dernière fois, ce que vous y avez ramassé, et si elle vous a déjà tué."
+            "Où elle vit vient avec ses zones, et un clic montre le chemin. Dessous, votre propre histoire avec elle : combien vous en avez tué, la première et la dernière fois, ce que vous y avez ramassé, et si elle vous a déjà tué.",
+            "Après votre première victoire, la fiche en dit plus : ce qui ne lui fait rien, comme une école de magie, l'étourdissement, la peur ou le poison, ce qu'elle encaisse mieux, avec qui elle attaque, si elle appelle à l'aide ou s'enfuit en chercher, et si elle fait une ronde."
           ]
         },
         {
@@ -944,7 +987,7 @@
           "id": "together",
           "h2": "Fonctionne-t-il avec Wanderer Quests et Wanderer Maps ?",
           "paragraphs": [
-            "Main dans la main. Avec Wanderer Quests, une créature nommée sur la fiche d'une quête, celle à tuer ou celle qui laisse tomber ce qu'elle demande, ouvre sa fiche à côté. Avec Wanderer Maps, les créatures que vos quêtes demandent sur une carte sont listées dans l'Atlas, et Sur l'Atlas dessine où vit une créature en zones d'un rouge doux, le reste de la carte s'effaçant pendant ce temps.",
+            "Main dans la main. Avec Wanderer Quests, une créature nommée sur la fiche d'une quête, celle à tuer ou celle qui laisse tomber ce qu'elle demande, ouvre sa fiche à côté. Avec Wanderer Maps, les créatures que vos quêtes demandent sur une carte sont listées dans l'Atlas, et Sur l'Atlas dessine où vit une créature en zones d'un rouge doux, le reste de la carte s'effaçant pendant ce temps, avec la ronde des élites et des rares qui en font une.",
             "Vous venez de KillTrack ? Records propose de reprendre vos comptes tant que KillTrack est chargé, montre d'abord ce qui changerait, ne baisse jamais un compte, et la reprise peut être annulée."
           ]
         }
@@ -956,7 +999,7 @@
         },
         {
           "q": "Ralentit-il mon jeu ?",
-          "a": "Non. Les créatures ne sont lues que quand la fenêtre en a besoin, et ce que vous ramassez reste court : douze objets par créature."
+          "a": "Non. Les créatures ne sont lues que quand la fenêtre en a besoin, et ce que vous ramassez est gardé comme un simple compte par objet."
         },
         {
           "q": "Mon tableau de chasse est-il partagé entre mes personnages ?",
@@ -975,7 +1018,7 @@
     "adventures": {
       "meta": {
         "title": "Wanderer Adventures : groupes et carnet de sorties",
-        "description": "Wanderer Adventures, addon gratuit pour WoW Forever : trouver un groupe de donjon et voir ce que rapporte à l'heure chaque sortie."
+        "description": "Wanderer Adventures, addon gratuit pour WoW Forever : groupes de donjon, butin des boss, clés d'entrée et ce que rapportent vos sorties."
       },
       "h1": "Trouver un groupe, et savoir ce que rapportent vos sorties",
       "lead": "Wanderer Adventures est une extension gratuite de Wanderer pour World of Warcraft Forever. Elle donne à la recherche de groupe du jeu sa propre fenêtre, les donjons d'abord, et tient un carnet de sorties pour savoir quel donjon ou quelle tournée vaut votre soirée. Elle ne publie rien, ne chuchote rien et ne cherche rien d'elle-même : chaque action part de votre clic.",
@@ -984,7 +1027,7 @@
           "id": "find",
           "h2": "Comment trouver un groupe de donjon sur WoW Forever ?",
           "paragraphs": [
-            "Ouvrez Adventures avec /wadventures, le menu de Wanderer, votre touche de recherche de groupe (une option) ou un bouton dans la fenêtre de groupe du jeu. Les lieux de votre niveau viennent en premier, en grandes images, chacun avec son nombre de groupes et combien ont une place libre pour votre rôle. Les raids, puis les quêtes et zones, ont leur page.",
+            "Ouvrez Adventures avec /wadventures, le menu de Wanderer, votre touche de recherche de groupe (une option) ou un bouton dans la fenêtre de groupe du jeu. Les lieux de votre niveau viennent en premier, en liste sur leur image, chacun avec son nombre de groupes et combien ont une place libre pour votre rôle. Le lieu choisi s'ouvre à droite. Les raids, puis les quêtes et zones, ont leur page.",
             "Pour le lieu choisi, chaque groupe tient sur une carte : ses membres par classe et rôle, la couronne du chef, les places libres avec la vôtre cerclée d'or, sa langue, son commentaire et les boss déjà vaincus. Un champ de recherche retrouve un lieu.",
             "Un bouton Filtres à côté des rôles ouvre une carte : une place pour mon rôle, à mon niveau, le rôle que cherchent les joueurs seuls, les classes à voir. La liste dit combien sont masqués par vos filtres, et Tout montrer les ramène. Un groupe dont le jeu ne dit pas la classe, le niveau ou le rôle n'est jamais masqué."
           ]
@@ -1003,6 +1046,22 @@
           "h2": "Peut-on chercher des groupes dans ses langues seulement ?",
           "paragraphs": [
             "Oui. Cherchez dans les langues du jeu, dans toutes, ou dans votre sélection. C'est le même choix que le bouton de Wanderer dans la fenêtre de groupe du jeu, gardé pour chaque personnage, comme votre rôle."
+          ]
+        },
+        {
+          "id": "bosses",
+          "h2": "Quel boss laisse quoi, et est-ce mieux pour moi ?",
+          "paragraphs": [
+            "Sous un donjon ou un raid, Boss et butin liste ses boss dans l'ordre avec ce que chacun laisse et à quelle fréquence. Une flèche verte signale ce qui est mieux que ce que vous portez, et une case ne montre que cela. Quand rien n'est encore connu d'un boss, son butin s'ajoute au fil de vos victoires. Données de la base CMaNGOS et d'Efficient Games (https://efficient.games), CC BY 4.0.",
+            "De là, ouvrez la fiche du boss dans Wanderer Bestiary ou le plan du lieu avec Wanderer Maps, et voyez les quêtes du lieu avec Wanderer Quests. La bannière dit ce qui vous sépare de la porte : niveau, quête ou objet, clés et où les trouver, et votre instance en cours."
+          ]
+        },
+        {
+          "id": "sessions",
+          "h2": "Où est passé mon or ce soir ?",
+          "paragraphs": [
+            "Le carnet suit votre or tout seul, de la connexion au départ, absences non comptées. Pour chaque session : ce que vous avez reçu et d'où, ce que vous avez dépensé, où vous êtes allé et combien de temps. L'or envoyé, échangé ou mis en banque n'est compté ni comme gain ni comme dépense.",
+            "Un objet vendu se souvient du donjon ou de la récolte d'où il venait. Ce qu'il reste à vendre est estimé à part. Cela se coupe dans les options."
           ]
         },
         {
@@ -1043,11 +1102,11 @@
     },
     "guild": {
       "meta": {
-        "title": "Wanderer Guilds : une fenêtre de guilde calme pour WoW Forever",
-        "description": "Wanderer Guilds, addon gratuit pour WoW Forever : qui est en ligne et où, qui est absent et depuis quand, les notes entières, un journal de guilde sur votre ordinateur."
+        "title": "Wanderer Guilds : une fenêtre de guilde pour WoW Forever",
+        "description": "Wanderer Guilds, addon gratuit pour WoW Forever : qui est en ligne et où, qui est absent et depuis quand, les notes entières et un journal de guilde."
       },
       "h1": "Une fenêtre de guilde qui ne bouge pas, et qui se souvient",
-      "lead": "Wanderer Guilds est une extension gratuite de Wanderer pour World of Warcraft Forever. Elle remplace la fenêtre de guilde du jeu pour la consultation : qui est en ligne et où, qui est absent et depuis quand, les notes en entier, et un journal de la guilde tenu sur votre ordinateur. La fenêtre du jeu reste à un clic pour ce que le jeu garde pour lui, comme écrire les notes et le message du jour.",
+      "lead": "Wanderer Guilds est une extension gratuite de Wanderer pour World of Warcraft Forever. Elle remplace la fenêtre de guilde du jeu pour la consultation : qui est en ligne et où, qui est absent et depuis quand, les notes en entier, et un journal de la guilde tenu sur votre ordinateur. La fenêtre du jeu reste à un clic pour ce que le jeu garde pour lui, comme le message du jour ou le renvoi d'un membre.",
       "sections": [
         {
           "id": "window",
@@ -1095,7 +1154,7 @@
       "faq": [
         {
           "q": "Wanderer Guilds remplace-t-il la fenêtre de guilde du jeu ?",
-          "a": "Pour la consultation, oui. La fenêtre du jeu reste à un clic, et un petit bouton au-dessus d'elle ouvre celle de Wanderer. Écrire les notes et le message du jour, renvoyer un membre et les droits des rangs restent dans la fenêtre du jeu."
+          "a": "Pour la consultation, oui. La fenêtre du jeu reste à un clic, et un petit bouton au-dessus d'elle ouvre celle de Wanderer. Écrire le message du jour, renvoyer un membre et les droits des rangs restent dans la fenêtre du jeu."
         },
         {
           "q": "Envoie-t-il quelque chose aux autres joueurs à mon insu ?",

@@ -31,7 +31,7 @@
           "h2": "How do I find an item quickly?",
           "paragraphs": [
             "A search by name or by kind lets what does not match step back, and says how many your other characters carry. It also knows levels (>40, 30-40), qualities, BoE, equip slots, ! for without and | for or. The item level shows in the corner of your gear, \"BoE\" on gear that binds when equipped, Wanderer's green arrow marks what is better for the way you play, a small coin marks the junk, and a quest sign the items a quest asks you to carry.",
-            "Over any item, a list says which of your characters carry it, in their bags and in their bank. When your bags are nearly full, the free slots name the cheapest things you carry.",
+            "Over any item, a list says which of your characters carry it, in their bags and in their bank. When your bags are nearly full, the free slots name the cheapest things you carry. Items new to WoW Forever wear a blue ring, and a short verdict over an item gives your reasons to keep it: a quest, your marks, an outfit piece.",
             "Each quest item says what it is still for: \"?\" for a quest of your journal, \"!\" for a quest you have not taken yet, a green check once its quests are behind you, gathered in their own section, Finished quests. An item you were given to use for a quest stays with them, never sold to a merchant. Quests to come and finished ones need Wanderer Quests."
           ]
         },
@@ -68,7 +68,7 @@
           "id": "bank",
           "h2": "Can I see my bank from anywhere?",
           "paragraphs": [
-            "At the banker, your bank opens beside your bags, sorted the same way, with your character's tabs and the Warband's; a right click moves an item between the two, and what you marked for the bank goes in by itself (hold Shift to skip it). A section's card deposits the whole section, or sends it to the bank at every visit. Away from the banker, one link shows your bank as you left it.",
+            "At the banker, your bank opens beside your bags, sorted the same way, with your character's tabs and the Warband's; a right click moves an item between the two, and what you marked for the bank goes in by itself (hold Shift to skip it). A section's card deposits the whole section, or sends it to the bank at every visit. Away from the banker, one link shows your bank as you left it. At the foot of the bank you see your bank bag slots, buy the next one and move bags in and out, and where the game allows it you deposit or withdraw Warband gold.",
             "When your guild has a bank, it opens in the same window: its tabs, the guild's gold, deposits and withdrawals, and its log, as far as your rank allows."
           ]
         }
@@ -110,14 +110,14 @@
         "description": "Wanderer Auction, a free WoW Forever addon: sell and follow in one window, a fair price offered, never below a merchant, a shopping list."
       },
       "h1": "The auction house in one quiet window, never below a merchant",
-      "lead": "Wanderer Auction is a free extension of Wanderer for World of Warcraft Forever. It brings the game's own auction house into a single Wanderer window, to sell, search, buy, follow your sales and read the prices of the last days. It adds a shopping list you can open anywhere. One rule above all: you never sell for less than a merchant would give you, and a lure price is set aside.",
+      "lead": "Wanderer Auction is a free extension of Wanderer for World of Warcraft Forever. It brings the game's own auction house into a single Wanderer window, to sell, search, buy and follow your sales, with good deals, gear to buy and a shopping list you can open anywhere. One rule above all: the price it advises never brings you less than a merchant would, and a lure price is set aside.",
       "sections": [
         {
           "id": "sell",
           "h2": "How does it choose a selling price?",
           "paragraphs": [
-            "Choose an item and its price is looked up at once. The optimized price sits just under the first credible offer, weighed against the last fourteen days; bait offers far too low to be real are left out, and a line says why that price. Sell fast or the market's price are one choice away.",
-            "Type a price as you like, 1.5 or 1g50s or 75s. A price under half of an item's usual value, or over three times, shows in red and is asked before posting, and \"Keep as your price\" makes yours the least ever offered for that item. What you set aside in Wanderer Bags comes first, identical items are posted together, and Sell everything lines up all that brings more here than at a merchant: Space posts the next one.",
+            "Choose an item and its price is looked up at once. The advised price follows the first credible offer, weighed against the last fourteen days; bait offers far too low to be real are left out, and a line says why that price. A click on a line of what is on sale puts yours at that price.",
+            "Type your price in the gold, silver and copper boxes. A price under half of an item's usual value, or one a merchant beats, is asked before posting. What you set aside in Wanderer Bags comes first, identical items are posted together, Space posts the item chosen and Shift+Space passes to the next.",
             "Selling also says how many others sell at the cheapest price. When enough prices stand above a cheapest one held by one or two sellers alone, often a lure to make you sell lower, the advised price skips it and takes the next one."
           ]
         },
@@ -134,7 +134,7 @@
           "h2": "How do I search and buy?",
           "paragraphs": [
             "Search by name within the game's categories, with rarity, levels, usable items only and your favorites; your last searches wait under the search box. A price shows in green when it is well under its usual price, in red when well over.",
-            "Choose how many: the total shows under the number, and one button says the price and buys on your click. A question comes only when the price went up meanwhile or is over twice the usual one. Bids are always asked first. Should the game refuse a purchase from Wanderer, its own window takes over until your next /reload, with the item as a link in the chat, and nothing fails silently."
+            "Choose how many: the total shows at once, and one button says the price and buys on your click. For a stackable item, its prices are listed, the lowest first, with how many at each. A question comes only when the price went up meanwhile or is over twice the usual one. Bids are always asked first. Should the game refuse a purchase from Wanderer, its own window takes over until your next /reload, with the item as a link in the chat, and nothing fails silently."
           ]
         },
         {
@@ -159,7 +159,7 @@
           "id": "follow",
           "h2": "How do I follow my auctions and bids?",
           "paragraphs": [
-            "The Following tab gathers your sales and your bids: cheaper elsewhere, the cheapest, sold and on its way by mail, outbid. Each row lets you cancel or bid again, asked first, or buy out on a click. Take back the undercut gathers the auctions worth reposting in one card, the deposit lost said first."
+            "The My auctions tab gathers your sales and your bids: cheaper elsewhere, the cheapest, sold and on its way by mail, outbid. Each row lets you cancel or bid again, asked first, or buy out on a click. Take back the undercut gathers the auctions worth reposting in one card, the deposit lost said first."
           ]
         },
         {
@@ -171,10 +171,17 @@
           ]
         },
         {
-          "id": "history",
-          "h2": "Is now a good time to sell?",
+          "id": "sheet",
+          "h2": "What has an item earned me?",
           "paragraphs": [
-            "The History tab shows an item's prices over the last fourteen days in a small chart, with its market value and today's cheapest, and says it plainly: a good time to sell, the usual price, better to wait, or better at a merchant. Away from the auction house, the last price seen shows in the item's tooltip."
+            "The item sheet shows how many you have, its price and the merchant's, what your sales brought and cost, everything that happened to it, and a sale plan with price, duration and deposit. Open it from the Sell page, from Wanderer Bags or with /wauction sheet and an item link. Holding Shift over an item says whether to sell it at a merchant or at the auction house."
+          ]
+        },
+        {
+          "id": "gold",
+          "h2": "Where is the money today?",
+          "paragraphs": [
+            "A window you can open anywhere shows what sells better here than at a merchant, what your recipes can earn, merchant goods worth selling again and your best runs, each with what it brings and what you risk. It only counts prices less than two days old. Recipes and runs come with Wanderer Professions and Wanderer Adventures. Merchant data from Efficient Games (https://efficient.games), CC BY 4.0."
           ]
         },
         {
@@ -190,7 +197,7 @@
       "faq": [
         {
           "q": "Does Wanderer Auction replace Auctionator?",
-          "a": "It is not meant to. Wanderer Auction does its work whatever else is loaded: with Auctionator or TradeSkillMaster installed, you see both windows, and Wanderer never turns the other off nor touches its settings. It reads a full scan that Auctionator asks for, and uses Auctionator's prices when it has none of its own."
+          "a": "It is not meant to. Wanderer's window takes the place of the game's, and one link brings the game's window back for other addons: Wanderer never turns them off nor touches their settings. It reads a full scan that Auctionator asks for, and uses Auctionator's prices when it has none of its own."
         },
         {
           "q": "Does Wanderer Auction buy or sell anything by itself?",
@@ -198,11 +205,11 @@
         },
         {
           "q": "What if I type a wrong price by mistake?",
-          "a": "A price under half of the item's usual value, or over three times, shows in red and is asked again before it is posted, when selling everything too. And no price is ever offered below what a merchant gives."
+          "a": "A price under half of the item's usual value, or one a merchant beats, is asked again before it is posted. And the advised price never brings less than a merchant gives."
         },
         {
-          "q": "Why are prices in whole silver?",
-          "a": "Because WoW Forever's server refuses copper in auction prices. Wanderer Auction writes every price in whole silver so no sale is refused."
+          "q": "Can I set a price with copper?",
+          "a": "Yes, there is a box for copper. The prices Wanderer Auction works out itself are in whole silver, and if the server refuses copper, yours are rounded to whole silver too."
         },
         {
           "q": "Do I need Wanderer Bags for Wanderer Auction?",
@@ -228,20 +235,21 @@
         "description": "Wanderer Mail, a free WoW Forever addon: your mailbox summed up, auction mail taken in one click, alts as recipients, letters about to expire."
       },
       "h1": "Your mailbox summed up, your letters taken in one click",
-      "lead": "Wanderer Mail is a free extension of Wanderer for World of Warcraft Forever. A card beside the game's mailbox says what it holds and takes the letters you choose; a small list fills the recipient when you write. It replaces nothing: the mail window stays the game's, and Wanderer Mail never deletes, sends or pays anything by itself.",
+      "lead": "Wanderer Mail is a free extension of Wanderer for World of Warcraft Forever. Its mailbox window shows what waits, takes the letters you choose and gives you a clear page to write. The game's own window stays one click away, and Wanderer Mail never deletes, sends or pays anything by itself.",
       "sections": [
         {
           "id": "card",
           "h2": "Can I see what my mailbox holds at a glance?",
           "paragraphs": [
-            "Yes. A card beside the mailbox gives the number of letters, the gold inside, the letters to pay on delivery, your free bag slots and the first letter about to go back. The auction house's letters are sorted apart, sold, back to you, won, outbid, and when the server keeps more than fifty, the card says how many more wait. On each letter of the inbox, a small word says what happens when its days are over: back to its sender, or destroyed."
+            "Yes. Four tiles, To take, Items, To pay and Soon lost, say what waits and filter the letters with one click. Each letter shows its sender, gold, items and days left, and opens as a card; an auction sale reads like a receipt.",
+            "If you keep the game's window, a card beside it gives the letters, the gold, your free bag slots and the first letter about to go back."
           ]
         },
         {
           "id": "take",
           "h2": "How do I take all my auction mail at once?",
           "paragraphs": [
-            "Each block has its own Take these button: the auction house's letters only, or the players' letters only. Take the gold takes just the gold. The button counts as it goes and stops with a click; afterwards the card says what was taken. Shift+click on a letter takes it alone; Ctrl+click on a player's letter sends it back, after a question.",
+            "Take all takes everything, or only one group of letters, or only the gold. The button counts as it goes and stops with a click; afterwards you see what was taken.",
             "Full bags no longer stop everything: an item joins a stack of its own kind when it can, one free slot is kept, and the rest waits in its letter while the gold still comes. Beyond fifty letters, once the server brings the next ones, one click goes on. A letter you would have to pay for is never taken.",
             "Gold from strangers stays in the box. A bulk take (Take all, a group, the gold alone) leaves whole any letter with gold from a player who is not one of your characters, a friend, a guildmate, someone in your group or a name you wrote to lately. It wears an Unknown tag and the report says how many stayed. Taking one by hand asks first."
           ]
@@ -250,8 +258,8 @@
           "id": "send",
           "h2": "Can I send mail to my alts without typing their names?",
           "paragraphs": [
-            "Yes. A small arrow at the end of the recipient field opens a list: your other characters of this realm and side, with their class color and level, then the last players you wrote to. One click writes the name; the field stays yours. Your friends and your guild members online are in the list too.",
-            "When gold or items go to a name you do not know, or when one of your own characters is asked to pay on delivery, a quiet word shows in the field. The game's Send button stays the only one that sends."
+            "Yes. When you write, names are suggested by line: the players you wrote to lately, your other characters of this realm and side, your friends and your guild members online. One click writes the name; the field stays yours.",
+            "When gold or items go to a name you do not know, or when one of your own characters is asked to pay on delivery, a quiet word tells you. A summary shows what you pay before you send."
           ]
         },
         {
@@ -265,7 +273,7 @@
       "faq": [
         {
           "q": "Does it work with Postal?",
-          "a": "Yes. Wanderer Mail does its work whatever else is loaded. With Postal or TradeSkillMaster's mailing you see both sets of take buttons, and you turn off the ones you do not want in their own options: Wanderer never turns another addon off and never touches its settings."
+          "a": "Yes. Wanderer Mail never turns another addon off and never touches its settings. Its window takes the place of the game's; one click shows the game's mailbox, with what Postal or TradeSkillMaster add to it."
         },
         {
           "q": "Can it delete or send letters by itself?",
@@ -289,7 +297,7 @@
           "id": "tabs",
           "h2": "Which quests does Wanderer Quests show?",
           "paragraphs": [
-            "Five tabs: your class, by bands of levels; dungeons and raids, with every quest that leads to them; zones, the one you stand in chosen first; the libraries' books; and your gear. Only what is for you: your race, your class, your side.",
+            "Six tabs: your class, by bands of levels; dungeons and raids, with every quest that leads to them; zones, the one you stand in chosen first; the secrets started by objects of the world; the libraries' books; and your gear. Only what is for you: your race, your class, your side.",
             "Each place sums itself up with its levels and its counts: to take, in your log, done. A search box finds any quest by name in every tab at once, and the done ones can step aside.",
             "A small golden infinity follows the title of every quest that the old world did not have, new to Forever, in the lists, the window, the sheet and the scenes."
           ]
@@ -323,7 +331,7 @@
           "id": "tracker",
           "h2": "Can I reorder my tracked quests and focus on one?",
           "paragraphs": [
-            "Yes. Wanderer Quests can take the place of the game's list of followed quests. One quest stands in front, at the top: bigger, with a star and its objectives always shown. A click puts a quest in front, a click again lets it go, and nothing else ever changes it. The game follows that quest on its map, even when one of its objectives changes. Its right click also opens the quest in the game's own log, and a quest you can complete from afar says so: one click completes it.",
+            "Yes. Wanderer Quests can take the place of the game's list of followed quests. One quest stands in front, at the top: bigger, with a star and its objectives shown. A click puts a quest in front, a click again lets it go, and a quest you choose on the game's map comes in front too. The game follows it as well, so its minimap arrow points to it, out of combat and with the world map closed. Its right click also opens the quest in the game's own log, and a quest you can complete from afar says so: one click completes it.",
             "The others follow in your own order: drag one by its handle or move it from its right click, and Arrange now orders the list once, by level, by distance or ready to hand in first. The zone you stand in comes first, the dungeons apart, each zone folded as you left it. A quest ready says to whom it goes, its item waits on its line, and the list stays faded at rest and quieter in a fight. With a controller, the game's quest shortcut and the Quests entry of the radial wheel open this list: the cross goes from title to title, the bottom button chooses and the left one opens the map."
           ]
         },
@@ -331,7 +339,7 @@
           "id": "map",
           "h2": "Can it show the quests I can take on the world map?",
           "paragraphs": [
-            "Yes. The game's own \"!\" appears at each giver with a quest you could take now, from three levels below yours to three above, and the older ones too if you wish, greyed. Every giver, objective and ender is a click away: followed by the arrow of Wanderer Maps, or the game's own pin.",
+            "Yes, on by default. The game's own \"!\" appears at each giver with a quest you could take now, from three levels below yours to three above, and the older ones too if you wish, greyed. Every giver, objective and ender is a click away: followed by the arrow of Wanderer Maps, or the game's own pin.",
             "Every dungeon and raid has a button to pin its entrance on your map, at the door itself, even where the game gives none. Near a dungeon, a quiet notice can say how many of its quests you could still take first.",
             "On the Atlas, the areas of a quest cover more of what it asks: things to gather on the ground (crates, plants, chests) have their areas, the smaller camps of a creature are no longer left out, and creatures found at new places in WoW Forever show there too. The quest givers and creatures of Dun Morogh that only exist in Forever have their place on the map. A quest whose things to find are everywhere no longer takes the whole map: each quest keeps its share, and one with more places than shown also gets the game's own areas. About fifteen Forever quests filed under no zone now appear under the zone where they are given."
           ]
@@ -383,7 +391,7 @@
         },
         {
           "q": "Where does its data come from?",
-          "a": "From the CMaNGOS classic database and pfQuest, dungeon doors from Endless Map, library books from Wowdee, all credited. Wanderer Quests is free software under the GPL 3.0."
+          "a": "From the CMaNGOS classic database and pfQuest, WoW Forever's own quests from NorgannonDB, some missing details from DonData (All The Things, ForeverDB.net), dungeon doors from Endless Map and library books from Wowdee, all credited. Wanderer Quests is free software under the GPL 3.0."
         }
       ]
     },
@@ -401,14 +409,15 @@
           "paragraphs": [
             "Yes: the Atlas. The game's map key opens it, a big map in Wanderer's window, built from the game's own pictures, in a window you can resize. It navigates as the game's map does: a left click opens the map under the mouse, a right click goes back to the one around it, and the wheel zooms toward the mouse. With a controller it works the same way: the left stick moves a cursor of two gold lines, the map follows at its edges, the right stick zooms toward it and the bottom button acts where it stands. The Map entry of the radial wheel opens the Atlas too.",
             "The game's map stays one click away, and an option in Wanderer's options gives the key back. Your key bindings stay as they are. Typing /wmaps atlas opens it too.",
-            "One search covers zones, dungeons, flight masters and your notes. A legend in one line along the bottom shows or hides each kind of place, one click each: quest objectives, quests to take, route, notes, flights and boats, dungeons and raids, town services and the game's places. A side panel reads one place at a time, with Go there, Add to route and Note. Walk mode leaves only the map, see-through, to read it without stopping."
+            "One search covers zones, dungeons, flight masters and your notes. A legend in one line along the bottom shows or hides each kind of place, one click each: quest objectives, quests to take, route, notes, flights and boats, dungeons and raids, town services and the game's places. A side panel reads one place at a time, with Go there, Add to route and Note. Walk mode leaves only the map, see-through, to read it without stopping.",
+            "The Atlas glides from one map to the next, and the wheel carries on past the ends. It also opens the maps WoW Forever ships but never shows: 26 dungeons floor by floor, and 40 caves and mines. In a dungeon it opens on its map, and a dungeon's entrance offers its Dungeon map."
           ]
         },
         {
           "id": "quest-zones",
           "h2": "Can the map show where my quest objectives are?",
           "paragraphs": [
-            "Yes, with Wanderer Quests installed. In the Atlas, each objective is a blue zone around where the creatures and objects stand, from pfQuest data, with its own outline so that quests that overlap stay apart. What is done goes away, and a finished quest shows who takes it back. Each creature or object asked has its own zone, where it really stands: four creatures in four places make four zones, and the zone under the mouse names what is there.",
+            "Yes, with Wanderer Quests installed. In the Atlas, each objective is a blue zone around where the creatures and objects stand, with its own outline so that quests that overlap stay apart. What is done goes away, and a finished quest shows who takes it back. Quests to take are shown too, with the \"!\" of the game's own map, even without Wanderer Quests.",
             "A click on a zone puts the quest in front of your Wanderer Quests list, and its objectives can be read in the side panel. The Atlas shows the game's own quest area for every unfinished quest of the map, and the one you follow or choose stands out in a second, stronger layer. The zones worked out from the quest data only stand in for the quests the game does not place on this map, never both. The area has the very shape the game gives it, islands included, and a quest placed without an area shows only its mark. Hover or click an area and the game says which quest it is. Positions come from public data, so Forever may have moved some creatures.",
             "A quest you choose in the Atlas opens its Wanderer Quests sheet beside it, all it says, asks and gives, and the panel keeps its list with the quest lit in gold. The quest you follow stays chosen on its map whenever nothing else is, a box beside each quest follows it in your objectives or lets it go, and a right click offers to go there, share it or abandon it, asked first.",
             "The On this map list of the side panel reads like the journal: the same lines, the level colored by difficulty, objectives done over total, Failed in red, a box to follow the quest and an icon on the one to hand in, in a real scrolling list. A click chooses and frames the quest, a right click opens its sheet, Shift+click links it. A search above the journal and this list finds your quests by title, objective or zone, ignoring capitals and accents, and Escape clears it."
@@ -457,7 +466,8 @@
             "Yes. A small arrow you place where you like points toward the step you follow, with the distance in yards: gold on course, amber when the point is behind you. Near a step it ticks itself and the next one is followed. The game's own floating marker and a dotted line on the minimap follow the same point. It also gives the time of arrival and, on a route, the time for all of it.",
             "When no step is followed, the arrow points to the pin the game keeps on your map: yours, a place from Wanderer Quests, a trainer. A right click on it gives the next step, a new plan of the way, or the window.",
             "Coordinates from a guide work too: /way 45 62 name, or several lines pasted at once, add those places to your route, and /way alone says how. /wmaps way does the same even when another addon already holds /way. Click a companion's mark in the Atlas and the arrow leads you to them, with the distance, until you stop following.",
-            "After a death, the arrow points to your corpse while you are a ghost, and your route comes back at resurrection."
+            "After a death, the arrow points to your corpse while you are a ghost, and your route comes back at resurrection.",
+            "On the way, the arrow warns you of creatures too strong for you before you are among them, says which side is calmer, and that part of the route turns red on the maps and minimap. It is on by default, from the CMaNGOS database."
           ]
         },
         {
@@ -518,7 +528,7 @@
         },
         {
           "q": "How do I open Wanderer Maps?",
-          "a": "The Atlas opens with the game's map key or /wmaps atlas. The route and notes window opens from Wanderer's menu, a key of yours in the game's key bindings, or by typing /wmaps."
+          "a": "The Atlas opens with the game's map key, /wmaps atlas or /watlas. The route and notes window opens from Wanderer's menu, a key of yours in the game's key bindings, or by typing /wmaps."
         }
       ]
     },
@@ -528,7 +538,7 @@
         "description": "Wanderer Training, a free WoW Forever addon: new spell ranks go on your action bars by themselves, plus trainer costs and talent plans."
       },
       "h1": "New spell ranks on your action bars by themselves, and what your trainer holds",
-      "lead": "Wanderer Training is a free extension of Wanderer for World of Warcraft Forever. Learn a new rank and the buttons of your bars that carried the old one take it by themselves, never in a fight, and one click undoes it. Your macros that name an older rank are listed and updated in one click. A tab of your spellbook also shows everything your trainers still have for you, class spells, weapon skills and demon tomes, and what it will cost: now, at your next level and up to the last one, with your gold beside it. It counts only what is worth buying for the way you play, without ever hiding the rest.",
+      "lead": "Wanderer Training is a free extension of Wanderer for World of Warcraft Forever. Learn a new rank and the buttons of your bars that carried the old one take it by themselves, never in a fight, and one click undoes it. Your macros that name an older rank are listed and updated in one click. A button on your spellbook also opens everything your trainers still have for you, class spells, weapon skills and demon tomes, and what it will cost: now, at your next level and up to the last one, with your gold beside it. It counts only what is worth buying for the way you play, without ever hiding the rest.",
       "sections": [
         {
           "id": "ranks",
@@ -569,7 +579,8 @@
           "h2": "Can I learn everything that counts in one click at the trainer?",
           "paragraphs": [
             "Yes. Every trainer opens in a Wanderer window: Learn what I play takes every spell that counts, the cheapest first while your gold lasts, and Learn everything takes the rest too. It says what you will pay and what is left after. The game's window is one click away. At a profession trainer, To learn now and Later list the recipes in the order you reach them: by the skill each one asks, then by level.",
-            "The closest class trainer can be pinned on your map, and Wanderer's town card says when one stands nearby with something for you, never pointing to a capital far away."
+            "The closest class trainer can be pinned on your map, and Wanderer's town card says when one stands nearby with something for you, never pointing to a capital far away.",
+            "At each new level, Wanderer's level card shows what waits at your trainer, what it costs and the way there, and the next talent of your plan."
           ]
         },
         {
@@ -578,7 +589,8 @@
           "paragraphs": [
             "Yes, at any level. The calculator sits beside the game's talent window: click Simulate, then click the talents in the order you want, up to all 51 points. Nothing is spent, and the game's rules apply. The Order tab lists every point level by level, and the next point to spend stands out on the tree. With a controller, the calculator starts on Simulate and the triggers switch between it and the game's tree.",
             "Hover a talent to see what it changes in your own numbers: damage or healing, cost, cast time, cooldown and range, now, with one more point and at its last rank. Each figure says whether it is read in the game or calculated, and what cannot be worked out stays unknown rather than guessed.",
-            "Keep several plans per character, each with a note, one tied to each specialization if you wish. Compare a plan with your talents, another plan or a player of your class you inspected, see it at any level, search the talents that name a spell, and share it as a code."
+            "Keep several plans per character, each with a note, one tied to each specialization if you wish. Compare a plan with your talents, another plan or a player of your class you inspected, see it at any level, search the talents that name a spell, and share it as a code.",
+            "A Characteristics button on the game's talent window also shows your strength, health, attack power and other figures. Hover a talent of the tree to see what its next rank would change, or every rank with Shift. A bonus that holds only in some cases is listed apart."
           ]
         }
       ],
@@ -597,7 +609,7 @@
         },
         {
           "q": "How do I open Wanderer Training?",
-          "a": "From its tab in your spellbook, Wanderer's menu, a key of yours, or by typing /wtraining. /wtraining talents opens the planner."
+          "a": "From the button on your spellbook, Wanderer's menu, a key of yours, or by typing /wtraining. /wtraining talents opens the planner."
         },
         {
           "q": "Where does its data come from?",
@@ -650,7 +662,15 @@
           "id": "sheet",
           "h2": "Can my character sheet look better?",
           "paragraphs": [
-            "Yes. Wanderer Outfits dresses the character sheet: your character in the middle, your pieces in two columns around it, and beside it your characteristics, your outfits and your titles. Every click works as on the game's sheet, and a link brings the game's own back."
+            "Yes. Wanderer Outfits dresses the character sheet: your character in the middle, your pieces in two columns around it, and beside it your characteristics, talents, wealth and statistics, then your outfits and titles. Every click works as on the game's sheet, and a link brings the game's own back."
+          ]
+        },
+        {
+          "id": "next",
+          "h2": "Which piece of gear should I look for next?",
+          "paragraphs": [
+            "My next piece shows, place by place, everything better for you than what you wear, the best first, with the way to each. It reads your bags and the merchants, and with Wanderer Quests, Adventures, Auction and Professions the quest rewards, bosses, auctions and crafts. Raids are set aside until you ask for them.",
+            "The By place tab sorts the same pieces by zone, dungeon and raid. Open it from the character sheet, the options, a key of yours or /woutfits next."
           ]
         },
         {
@@ -658,7 +678,15 @@
           "h2": "Where can I see my reputations and currencies?",
           "paragraphs": [
             "Open your character sheet: Reputation, Currency, Skills, PvP and Statistics open beside it, in a drawer that slides out from behind it, without leaving it. Tabs on the edge of the sheet switch from one page to another, and the game's keys for Reputation, Currency or PvP open the sheet on the right page. The five pages look the same: the key figures at the top, a search, your pinned rows first, groups that fold, and on every row a bar that announces what comes next, the next rank or reward, the week's cap with its countdown.",
-            "At the bottom, the detail of the chosen row and its actions: show it on the bar, make it inactive, set it at war, show the currency on the backpack. You also see the reputation and amounts of your other characters. What you pinned, folded and looked at last is kept for each character. With a controller, LB and RB turn the pages and B closes the drawer."
+            "At the bottom, the detail of the chosen row and its actions: show it on the bar, make it inactive, set it at war, show the currency on the backpack. You also see the reputation and amounts of your other characters. What you pinned, folded and looked at last is kept for each character. With a controller, LB and RB turn the pages and B closes the drawer.",
+            "Under a chosen faction, the drawer also says how many victories are left to the next standing, against which creatures, where and at which levels, for sixteen factions (data from the CMaNGOS database and pfQuest)."
+          ]
+        },
+        {
+          "id": "inspect",
+          "h2": "Can I see more when I inspect a player?",
+          "paragraphs": [
+            "Yes. Inspecting opens Wanderer's sheet: their character, their pieces compared with yours in the tooltip, their talents, wealth and statistics beside yours. Nothing is kept once it closes, and the game's window stays a click away. It can be turned off."
           ]
         },
         {
@@ -673,7 +701,7 @@
           "h2": "Can my fishing pole swap in and out by itself?",
           "paragraphs": [
             "On a key, the window's pole button or /woutfits pole, the fishing pole comes in hand and your weapons are remembered; press again and they are back. An outfit tied to Fishing adds your hat and boots while the pole is in hand.",
-            "If you like, Wanderer's double right click on the water brings the pole at a spot you have fished from, and your weapons come back once you are done: no line for a while, walked away, mounted, swimming, a fight or another zone. Both fishing options are off until you turn them on."
+            "If you like, Wanderer's double right click on the water brings the pole at a spot you have fished from, and your weapons come back once you are done: no line for a while, walked away, mounted, swimming, a fight or another zone. Both fishing options are on for new characters; existing characters keep their settings."
           ]
         },
         {
@@ -687,7 +715,7 @@
       "faq": [
         {
           "q": "Will it change my gear when I do not want it to?",
-          "a": "No. Nothing goes on by itself until you tie an outfit to a moment, the fishing options are off, nothing changes during a fight, and one checkbox turns it all off. If ItemRack or Naowh Forever's automatic gear sets are on too, both can act: keep your moments in only one of them. Wanderer never turns another addon off and never touches its settings."
+          "a": "No. No outfit goes on by itself until you tie it to a moment, nothing changes during a fight, and one checkbox turns it all off. The fishing pole has its own two options, on for new characters, which you can untick. If ItemRack or Naowh Forever's automatic gear sets are on too, both can act: keep your moments in only one of them. Wanderer never turns another addon off and never touches its settings."
         },
         {
           "q": "Does it use the game's equipment manager?",
@@ -779,6 +807,20 @@
           ]
         },
         {
+          "id": "fishing",
+          "h2": "Is there a fishing book?",
+          "paragraphs": [
+            "Yes. It shows what bites here, the waters within your reach, fish and rarities, the share of each catch and the skill it needs, and learns from your own catches. Open it from the workbench or with /wprof fish. Data from CMaNGOS and pfQuest."
+          ]
+        },
+        {
+          "id": "rare",
+          "h2": "Which merchants sell what is hard to find?",
+          "paragraphs": [
+            "Merchants' rare stock lists what they sell in small numbers, for your professions or to sell again with Wanderer Auction, the shelves you saw empty, and takes you there. Type /wprof stock. Data from Efficient Games (https://efficient.games, CC BY 4.0), CMaNGOS and pfQuest."
+          ]
+        },
+        {
           "id": "characters",
           "h2": "Which of my characters can make this?",
           "paragraphs": [
@@ -803,7 +845,7 @@
         },
         {
           "q": "Where does its data come from?",
-          "a": "From the game's tables, the CMaNGOS database (GPL v3) and pfQuest by Shagu (MIT, for zones); Favor costs and other Forever facts come from public guides. Wanderer Professions is free software under the GPL 3.0 or later."
+          "a": "From the game's tables, the CMaNGOS database (GPL v3) and pfQuest by Shagu (MIT, for zones); merchant stock also comes from Efficient Games (https://efficient.games, CC BY 4.0); Favor costs and other Forever facts come from public guides. Wanderer Professions is free software under the GPL 3.0 or later."
         },
         {
           "q": "How do I open Wanderer Professions?",
@@ -864,7 +906,7 @@
           "id": "whispers",
           "h2": "Can whispers read like a conversation?",
           "paragraphs": [
-            "If you turn it on, your whispers move to a window of their own, one conversation per person in bubbles, yours in gold. A new message opens it without taking your keyboard, never during a fight. Pin a conversation, search it, invite, add a friend, all from its menu.",
+            "Yes. Your whispers have a window of their own, on by default, one conversation per person in bubbles, yours in gold. A new message opens it without taking your keyboard, never during a fight. Pin a conversation, search it, invite, add a friend, all from the window.",
             "The words you started stay in their conversation when you switch to another one or close the window."
           ]
         }
@@ -913,7 +955,8 @@
           "h2": "What does a creature's card show?",
           "paragraphs": [
             "A click on a creature opens its card beside the window, never moving it. Its 3D model turns as you drag it and comes closer with the wheel. Then its levels, rank and kind, its health, blows and armor, its spells, the gold it carries, and whether it can be skinned or pickpocketed.",
-            "Where it lives comes with its zones, and a click shows the way there. Under it, your own story with it: how many you killed, the first and the last time, what you looted from it, and whether it ever killed you."
+            "Where it lives comes with its zones, and a click shows the way there. Under it, your own story with it: how many you killed, the first and the last time, what you looted from it, and whether it ever killed you.",
+            "After your first kill the card says more: what does nothing to it, such as a school of magic, stuns, fear or poison, what it resists, who attacks with it, whether it calls for help or runs to fetch it, and whether it walks a round."
           ]
         },
         {
@@ -944,7 +987,7 @@
           "id": "together",
           "h2": "Does it work with Wanderer Quests and Wanderer Maps?",
           "paragraphs": [
-            "Hand in hand. With Wanderer Quests, a creature named on a quest's sheet, the one to kill or the one that drops what it asks, opens its card beside the sheet. With Wanderer Maps, the creatures your quests ask for on a map are listed in the Atlas, and On the atlas draws where a creature lives as soft red zones, the rest of the map stepping aside meanwhile.",
+            "Hand in hand. With Wanderer Quests, a creature named on a quest's sheet, the one to kill or the one that drops what it asks, opens its card beside the sheet. With Wanderer Maps, the creatures your quests ask for on a map are listed in the Atlas, and On the atlas draws where a creature lives as soft red zones, the rest of the map stepping aside meanwhile, with the round of the elites and rares that walk one.",
             "Coming from KillTrack? Records offers to bring your counts while KillTrack is loaded, shows what would change first, never lowers a count, and the import can be taken back."
           ]
         }
@@ -956,7 +999,7 @@
         },
         {
           "q": "Does it slow down my game?",
-          "a": "No. The creatures are read only when the window needs them, and what you loot stays short: twelve items per creature."
+          "a": "No. The creatures are read only when the window needs them, and what you loot is kept as a plain count of each item."
         },
         {
           "q": "Is my hunting log shared between characters?",
@@ -975,7 +1018,7 @@
     "adventures": {
       "meta": {
         "title": "Wanderer Adventures: group finder and run book",
-        "description": "Wanderer Adventures, a free WoW Forever addon: find a dungeon group in a calm window and see what each run or farming tour brings per hour."
+        "description": "Wanderer Adventures, a free WoW Forever addon: dungeon groups, boss loot, entrance keys and what your runs and sessions bring in."
       },
       "h1": "Find a group, and know what your runs bring in",
       "lead": "Wanderer Adventures is a free extension of Wanderer for World of Warcraft Forever. It gives the game's group finder a window of its own, dungeons first, and keeps a run book so you know which dungeon or farming tour is worth your evening. It never posts, never whispers and never searches on its own: every action starts with your click.",
@@ -984,7 +1027,7 @@
           "id": "find",
           "h2": "How do I find a dungeon group in WoW Forever?",
           "paragraphs": [
-            "Open Adventures with /wadventures, Wanderer's menu, your group finder key (an option) or a button in the game's group window. The places at your level come first, as large pictures, each with its number of groups and how many have a free place for your role. Raids, and quests and zones, have their own page.",
+            "Open Adventures with /wadventures, Wanderer's menu, your group finder key (an option) or a button in the game's group window. The places at your level come first, in a list over their pictures, each with its number of groups and how many have a free place for your role. The place you choose opens on the right. Raids, and quests and zones, have their own page.",
             "For the place chosen, each group stands on a card: its members by class and role, the leader's crown, the free places with yours ringed in gold, its language, its comment and the bosses already defeated. A search field finds a place.",
             "A Filters button beside the roles opens a card: a place for my role, at my level, the role lone players seek, the classes to see. The list says how many are hidden by your filters, and Show all brings them back. A group whose class, level or role the game does not say is never hidden."
           ]
@@ -1003,6 +1046,22 @@
           "h2": "Can I search groups in my languages only?",
           "paragraphs": [
             "Yes. Search in the game's languages, in all of them, or in your own selection. It is the same choice as Wanderer's button in the game's group window, and it is kept for each character, like your role."
+          ]
+        },
+        {
+          "id": "bosses",
+          "h2": "Which boss drops what, and is it better for me?",
+          "paragraphs": [
+            "Under a dungeon or a raid, Bosses and loot lists its bosses in order with what each one drops and how often. A green arrow marks what is better than what you wear, and one box shows only that. Where nothing is known of a boss yet, its loot is added as you defeat it. Data from the CMaNGOS database and Efficient Games (https://efficient.games), CC BY 4.0.",
+            "From there, open the boss's page in Wanderer Bestiary or the dungeon map on Wanderer Maps, and see the quests of the place with Wanderer Quests. The banner says what stands between you and the door: level, quest or item, keys and where to get them, and your run under way."
+          ]
+        },
+        {
+          "id": "sessions",
+          "h2": "Where did my gold go tonight?",
+          "paragraphs": [
+            "The run book follows your gold by itself, from login to logout, time away not counted. For each session: what you received and where from, what you spent, where you went and for how long. Gold sent, traded or put in a bank counts neither as earned nor as spent.",
+            "An item sold remembers the dungeon or the gathering it came from. What is still to be sold is estimated apart. It can be turned off in the options."
           ]
         },
         {
@@ -1044,10 +1103,10 @@
     "guild": {
       "meta": {
         "title": "Wanderer Guilds: a calm guild window for WoW Forever",
-        "description": "Wanderer Guilds, a free WoW Forever addon: see who is online and where, who has been away and since when, full notes, and a guild log kept on your computer."
+        "description": "Wanderer Guilds, a free WoW Forever addon: see who is online and where, who has been away and since when, full notes, and a guild log on your computer."
       },
       "h1": "A guild window that stays put, and remembers",
-      "lead": "Wanderer Guilds is a free extension of Wanderer for World of Warcraft Forever. It replaces the game's guild window for reading: who is online and where, who has been away and since when, notes in full, and a log of the guild kept on your computer. The game's own window stays one click away for what the game keeps to itself, like writing notes and the message of the day.",
+      "lead": "Wanderer Guilds is a free extension of Wanderer for World of Warcraft Forever. It replaces the game's guild window for reading: who is online and where, who has been away and since when, notes in full, and a log of the guild kept on your computer. The game's own window stays one click away for what the game keeps to itself, like the message of the day or removing a member.",
       "sections": [
         {
           "id": "window",
@@ -1095,7 +1154,7 @@
       "faq": [
         {
           "q": "Does Wanderer Guilds replace the game's guild window?",
-          "a": "For reading, yes. The game's window stays one click away, and a small button above it opens Wanderer's. Writing notes and the message of the day, removing a member and rank rights stay in the game's window."
+          "a": "For reading, yes. The game's window stays one click away, and a small button above it opens Wanderer's. Writing the message of the day, removing a member and rank rights stay in the game's window."
         },
         {
           "q": "Does it send anything to other players without my knowing?",

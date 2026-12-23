@@ -93,7 +93,7 @@
       "id": "assistant",
       "h2": "¿Pueden los hechizos y beneficios de mi clase aparecer bajo mi marco?",
       "paragraphs": [
-        "Sí. Una fila de iconos bajo tu marco muestra los hechizos propios de tu clase con su cuenta atrás y sus cargas, como en tus barras de acción: venenos y mejoras del pícaro, tótems, sellos y auras, armaduras, munición, fragmentos de alma, piedras de salud, gemas de maná y agua, Fuego interior, gritos y posturas.",
+        "Sí. Una fila de iconos bajo tu marco muestra los hechizos propios de tu clase con su cuenta atrás y sus cargas, como en tus barras de acción: venenos y Hacer picadillo, Escudo de relámpagos y mejoras de arma, sellos y auras, armaduras, munición, fragmentos de alma, piedras de salud, gemas de maná y agua, Fuego interno, gritos y posturas. Los tótems de un chamán se quedan en los botones del propio juego, bajo el marco.",
         "En combate muestra lo que importa en ese momento. En reposo muestra solo lo que falta, está a punto de acabar o se agota, con un borde naranja y un icono atenuado. Nunca te dice qué hechizo lanzar y nunca hace ruido. Una chispa en tu barra de recurso sigue el pulso de energía de 2 segundos, o la regla de los 5 segundos de tu maná. Un druida en forma de oso o de gato mantiene su maná a la vista en una tercera barra, y el ánimo de la mascota de un cazador se ve junto a su marco, en naranja cuando quiere comer. Todo está en Marcos de unidad, Asistente de clase, activado por defecto, y se queda en su sitio aunque otro addon oculte tu marco."
       ]
     },
@@ -112,11 +112,20 @@
       }
     },
     {
+      "id": "keep",
+      "h2": "¿Qué guardar, y qué vender o destruir?",
+      "paragraphs": [
+        "Al pie de la descripción emergente de un objeto, Wanderer da un veredicto: guardar, con aquello para lo que aún sirve (tu misión, tus hechizos, una profesión, tu mascota, otro de tus personajes), o ya no te sirve, con el porqué. Un objeto sin uso conocido no recibe veredicto, y los objetos nuevos de WoW Forever nunca se dan por inútiles; llevan un anillo azul.",
+        "Cuando tus bolsas están llenas, una tarjeta lista lo que podría irse, lo menos útil primero, y nada sale sin tu clic. Si vendes a mano un objeto que aún sirve, un aviso te deja recomprarlo; antes de que destruyas uno, te advierte."
+      ]
+    },
+    {
       "id": "comfort",
       "h2": "¿Un solo addon para vender la chatarra, reparar, despojar al instante y pescar con doble clic?",
       "paragraphs": [
         "Wanderer vende tu chatarra y repara en los mercaderes, despoja al instante con el despojo automático del juego y te deja pescar con un doble clic derecho o con una tecla o un botón del mando que lanza y luego recoge, mientras la etiqueta sobre el corcho cuenta cada captura. Lo que siempre vuelves a comprar (flechas, agua, componentes) se te ofrece de nuevo con un clic, y los instructores tienen un botón Aprender todo.",
         "Al llegar a una ciudad, un solo aviso reúne lo que te espera allí: reparaciones, hechizos nuevos, tu lista de la compra, tu correo. Todo lo que actúa por ti se puede desactivar, y mantener Mayús siempre deja las cosas en tus manos. Los avisos llegan de uno en uno, los del mismo tipo reunidos en uno: un clic derecho cierra el que se muestra y llega el siguiente, y Mayús con clic derecho silencia ese tipo.",
+        "La hierba, la veta, el objeto de misión o el cofre que tienes delante se señalan: estrellas que titilan, un halo, anillos, una columna de luz, chispas que suben o solo el icono del juego, con un color por tipo. Brilla cuando está a tu alcance, se atenúa si está demasiado lejos y se vuelve gris cuando tu habilidad es demasiado baja.",
         "Bajo las pestañas de un mercader, una línea dice de dónde vienen tus recompras habituales: «Sueles volver a comprar». Wanderer las aprende solo, a partir de lo que compras por pilas y llevas contigo al marcharte. No son tu lista de compras, y el texto emergente explica cómo hacerle olvidar una."
       ]
     },
@@ -163,12 +172,20 @@
       "paragraphs": [
         "La bienvenida te guía paso a paso, cada paso nombrado a un lado, o mantiene los ajustes aconsejados con un clic. Una bienvenida junto al fuego ofrece seis formas de jugar (el recién llegado, el trotamundos, el narrador, el aventurero curtido, el explorador de profundidades, el artesano) y ajusta lo que encaja solo para este personaje, con deshacer. Cada ajuste viene preajustado, y cada ajuste se puede cambiar.",
         "Una sola ventana de ajustes reúne a toda la familia, con buscador, una página Lo que has cambiado y perfiles por personaje y por tipo de lugar. Seis estilos visten a la vez la etiqueta y las descripciones emergentes. Desactiva Wanderer y recuperas cada ajuste del juego que había cambiado.",
-        "Una página Imagen en los ajustes reúne las opciones gráficas del juego, también las ocultas: distancia de visión, hierba, sombras, agua, clima, color y nitidez, zoom máximo de la cámara y HDR, con cuatro preajustes, Bajo, Medio, Alto y Extra. La bienvenida ofrece la misma elección en un paso Imagen, donde se conservan los tuyos mientras no elijas otros. La elección es de este personaje, cada valor puede volver al tuyo y en combate no se cambia nada."
+        "Una página Imagen en los ajustes reúne las opciones gráficas del juego, también las ocultas: distancia de visión, hierba, sombras, agua, clima, color y nitidez, zoom máximo de la cámara y HDR, con cuatro preajustes, Bajo, Medio, Alto y Extra. La bienvenida ofrece la misma elección en un paso Imagen, donde se conservan los tuyos mientras no elijas otros. La elección es de este personaje, cada valor puede volver al tuyo y en combate no se cambia nada.",
+        "Las vistas previas en vivo junto a los ajustes muestran lo que cambia una elección, en la etiqueta, las descripciones emergentes, los marcos de unidad, las barras de acción, las conversaciones y el botín. Cuando un cambio pide recargar la interfaz, Wanderer te ofrece hacerlo."
       ],
       "image": {
         "file": "options-styles",
         "alt": "Las opciones de Wanderer en los ajustes del juego, con los estilos predefinidos y la vista previa de la etiqueta en directo"
       }
+    },
+    {
+      "id": "level",
+      "h2": "¿Qué me ha traído mi nuevo nivel?",
+      "paragraphs": [
+        "En cada nuevo nivel, ya fuera de combate, una tarjeta muestra tu retrato, tus características del valor antiguo al nuevo, la salud, el maná y los puntos de talento ganados, y el tiempo que duró el nivel anterior. Con Wanderer Training, añade lo que te espera en tu instructor. Se va sola, y /wanderer level la vuelve a mostrar."
+      ]
     },
     {
       "id": "characters",
@@ -234,7 +251,7 @@
       },
       {
         "q": "¿Wanderer es gratuito?",
-        "a": "Sí, del todo, y nada sale de tu juego: ninguna comunicación con otros jugadores ni con sitios web."
+        "a": "Sí, del todo. No se envía nada a ningún sitio web. Los mensajes a otros jugadores solo salen para las funciones que usas o activas, como el botón de capa o las funciones de hermandad de las extensiones."
       },
       {
         "q": "¿Funciona con GatherMate2 y HandyNotes?",
@@ -298,7 +315,7 @@
   "mail": {
     "alt": "Logo de Wanderer Mail",
     "tagline": "El buzón",
-    "summary": "Una tarjeta que resume tu buzón, las cartas que eliges recogidas con un clic y tus otros personajes en la lista de destinatarios."
+    "summary": "Una ventana de correo clara: las cartas ordenadas de un vistazo, recogidas con un clic y tus otros personajes propuestos cuando escribes."
   },
   "quests": {
     "alt": "Logo de Wanderer Quests: un viejo libro de misiones con una rosa de los vientos dorada y luminosa en la cubierta, y una chincheta de mapa a su lado",
@@ -338,7 +355,7 @@
   "adventures": {
     "alt": "Logo de Wanderer Adventures: un portal de piedra con un farol, un libro abierto y monedas de oro",
     "tagline": "Grupos y salidas",
-    "summary": "Una ventana para buscar grupo, mazmorras primero, y un cuaderno que dice cuánto da por hora cada mazmorra o ronda de farmeo."
+    "summary": "Una ventana para buscar grupo, mazmorras primero, el botín de cada jefe y un cuaderno que dice cuánto rinden tus salidas y sesiones."
   },
   "asked": {
     "kicker": "Ya está aquí",

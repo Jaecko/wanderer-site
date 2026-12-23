@@ -93,7 +93,7 @@
       "id": "assistant",
       "h2": "Gli incantesimi e i potenziamenti della mia classe possono comparire sotto il mio riquadro?",
       "paragraphs": [
-        "Sì. Una fila di icone sotto il tuo riquadro mostra gli incantesimi propri della tua classe con il conto alla rovescia e le cariche, come sulle tue barre delle azioni: veleni e potenziamenti del ladro, totem, sigilli e aure, armature, munizioni, frammenti d'anima, pietre della salute, gemme di mana e acqua, Fuoco interiore, grida e posture.",
+        "Sì. Una fila di icone sotto il tuo riquadro mostra gli incantesimi propri della tua classe con il conto alla rovescia e le cariche, come sulle tue barre delle azioni: veleni e Slice and Dice, Lightning Shield e potenziamenti dell'arma, sigilli e aure, armature, munizioni, frammenti d'anima, pietre della salute, gemme di mana e acqua, Inner Fire, grida e posture. I totem di uno sciamano restano nei pulsanti del gioco sotto il riquadro.",
         "In combattimento mostra ciò che conta in quel momento. A riposo mostra solo ciò che manca, sta finendo o si esaurisce, con un bordo arancione e un'icona attenuata. Non ti dice mai quale incantesimo lanciare e non fa mai rumore. Una scintilla sulla tua barra della risorsa segue il tick di energia di 2 secondi, o la regola dei 5 secondi del tuo mana. Un druido in forma di orso o di gatto tiene il mana in vista su una terza barra, e l'umore del compagno di un cacciatore sta accanto al suo riquadro, arancione quando vuole mangiare. Tutto si trova sotto Riquadri delle unità, Assistente di classe, attivo per impostazione predefinita, e resta al suo posto anche quando un altro addon nasconde il tuo riquadro."
       ]
     },
@@ -112,11 +112,20 @@
       }
     },
     {
+      "id": "keep",
+      "h2": "Cosa tenere, e cosa vendere o distruggere?",
+      "paragraphs": [
+        "In fondo al tooltip di un oggetto, Wanderer dà un verdetto: da tenere, con ciò per cui serve ancora (la tua missione, i tuoi incantesimi, una professione, il tuo famiglio, un altro dei tuoi personaggi), oppure non ti serve più, con il perché. Un oggetto senza un uso noto non riceve un verdetto, e gli oggetti nuovi di WoW Forever non sono mai detti inutili; hanno un anello blu.",
+        "Quando le borse sono piene, una scheda elenca ciò che potrebbe andarsene, il meno utile per primo, e nulla esce senza il tuo clic. Se vendi a mano un oggetto ancora utile, un avviso ti permette di ricomprarlo; prima che tu ne distrugga uno, ti avvisa."
+      ]
+    },
+    {
       "id": "comfort",
       "h2": "Un solo addon per vendere la cianfrusaglia, riparare, raccogliere il bottino all'istante e pescare con un doppio clic?",
       "paragraphs": [
         "Wanderer vende la tua cianfrusaglia e ripara dai mercanti, raccoglie il bottino all'istante con il bottino automatico del gioco e ti fa pescare con un doppio clic destro o con un solo tasto o pulsante del controller che lancia, poi recupera la lenza, mentre l'etichetta sopra il galleggiante racconta ogni pesce preso. Ciò che ricompri sempre (frecce, acqua, reagenti) ti viene riproposto con un clic, e gli istruttori hanno un pulsante Impara tutto.",
         "Quando arrivi in una città, un solo avviso riunisce ciò che ti aspetta lì: riparazioni, nuovi incantesimi, la tua lista della spesa, la posta. Tutto ciò che agisce per te si può disattivare, e tenere premuto Maiusc lascia sempre tutto nelle tue mani. Gli avvisi arrivano uno alla volta, quelli dello stesso tipo riuniti in uno: un clic destro chiude quello mostrato e arriva il successivo, e Maiusc con un clic destro zittisce quel tipo.",
+        "L'erba, il filone, l'oggetto di missione o il forziere davanti a te vengono segnalati: stelle che scintillano, un alone, anelli, una colonna di luce, scintille che salgono o solo l'icona del gioco, con un colore per tipo. Si accende quando è a portata, si attenua se è troppo lontano, diventa grigio quando la tua abilità è troppo bassa.",
         "Sotto le schede di un mercante, una riga dice da dove vengono i tuoi riacquisti abituali: «Ricompri spesso». Wanderer li impara da solo da ciò che compri a pile e porti con te quando te ne vai. Non sono la tua lista della spesa, e il suggerimento spiega come fargliene dimenticare uno."
       ]
     },
@@ -163,12 +172,20 @@
       "paragraphs": [
         "Il benvenuto ti guida passo dopo passo, ogni passo nominato a lato, oppure mantiene le impostazioni consigliate con un clic. Un benvenuto accanto al fuoco propone sei modi di giocare (il novizio, il viandante, il narratore, l'avventuriero esperto, l'esploratore di spedizioni, l'artigiano) e imposta ciò che serve solo per questo personaggio, con la possibilità di annullare. Ogni impostazione è già preparata, e ogni impostazione si può cambiare.",
         "Una sola finestra delle impostazioni contiene tutta la famiglia, con una ricerca, una pagina Ciò che hai cambiato e profili per personaggio e per tipo di luogo. Sei stili vestono insieme l'etichetta e le descrizioni. Disattiva Wanderer e ogni impostazione del gioco che aveva cambiato ti viene restituita.",
-        "Una pagina Immagine nelle impostazioni raccoglie le opzioni grafiche del gioco, anche quelle nascoste: distanza visiva, erba, ombre, acqua, meteo, colori e nitidezza, zoom massimo della visuale e HDR, con quattro preimpostazioni, Basso, Medio, Alto ed Extra. Il benvenuto offre la stessa scelta in un passo Immagine, dove le tue restano finché non ne scegli altre. La scelta vale per questo personaggio, ogni valore può tornare al tuo e in combattimento non si modifica nulla."
+        "Una pagina Immagine nelle impostazioni raccoglie le opzioni grafiche del gioco, anche quelle nascoste: distanza visiva, erba, ombre, acqua, meteo, colori e nitidezza, zoom massimo della visuale e HDR, con quattro preimpostazioni, Basso, Medio, Alto ed Extra. Il benvenuto offre la stessa scelta in un passo Immagine, dove le tue restano finché non ne scegli altre. La scelta vale per questo personaggio, ogni valore può tornare al tuo e in combattimento non si modifica nulla.",
+        "Le anteprime dal vivo accanto alle impostazioni mostrano cosa cambia una scelta, per l'etichetta, i tooltip, i riquadri delle unità, le barre delle azioni, le conversazioni e il bottino. Quando una modifica richiede di ricaricare l'interfaccia, Wanderer ti propone di farlo."
       ],
       "image": {
         "file": "options-styles",
         "alt": "Le opzioni di Wanderer nelle impostazioni del gioco, con gli stili predefiniti e l'anteprima dal vivo dell'etichetta"
       }
+    },
+    {
+      "id": "level",
+      "h2": "Cosa mi ha portato il nuovo livello?",
+      "paragraphs": [
+        "A ogni nuovo livello, una volta fuori dal combattimento, una scheda mostra il tuo ritratto, le tue caratteristiche dal vecchio valore al nuovo, la salute, il mana e i punti talento guadagnati, e il tempo passato sul livello precedente. Con Wanderer Training, aggiunge ciò che ti aspetta dal tuo istruttore. Se ne va da sola, e /wanderer level la mostra di nuovo."
+      ]
     },
     {
       "id": "characters",
@@ -234,7 +251,7 @@
       },
       {
         "q": "Wanderer è gratuito?",
-        "a": "Sì, del tutto, e nulla esce dal tuo gioco: nessuna comunicazione con altri giocatori o siti web."
+        "a": "Sì, del tutto. Nulla viene inviato a siti web. I messaggi ad altri giocatori partono solo per le funzioni che usi o attivi, come il pulsante del layer o le funzioni di gilda delle estensioni."
       },
       {
         "q": "Funziona con GatherMate2 e HandyNotes?",
@@ -298,7 +315,7 @@
   "mail": {
     "alt": "Logo di Wanderer Mail",
     "tagline": "La cassetta della posta",
-    "summary": "Una scheda che riassume la tua posta, le lettere che scegli prese con un clic, e i tuoi alt nell'elenco dei destinatari."
+    "summary": "Una finestra della posta chiara: le lettere ordinate a colpo d'occhio, prese con un clic, e i tuoi alt proposti quando scrivi."
   },
   "quests": {
     "alt": "Logo di Wanderer Quests: un vecchio libro di missioni con una rosa dei venti dorata e luminosa sulla copertina, accanto una puntina da mappa",
@@ -338,7 +355,7 @@
   "adventures": {
     "alt": "Logo di Wanderer Adventures: un portale di pietra con una lanterna, un libro aperto e monete d'oro",
     "tagline": "Gruppi e uscite",
-    "summary": "Una finestra per cercare un gruppo, prima le spedizioni, e un registro che dice quanto rende all'ora ogni spedizione o giro di farming."
+    "summary": "Una finestra per cercare un gruppo, prima le spedizioni, il bottino di ogni boss e un taccuino che dice quanto rendono le tue uscite e sessioni."
   },
   "asked": {
     "kicker": "Già qui",

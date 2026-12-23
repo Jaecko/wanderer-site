@@ -93,7 +93,7 @@
       "id": "assistant",
       "h2": "Können die Zauber und Stärkungen meiner Klasse unter meinem Rahmen erscheinen?",
       "paragraphs": [
-        "Ja. Eine Reihe von Symbolen unter deinem Rahmen zeigt die eigenen Zauber deiner Klasse mit Abklingzeit und Aufladungen, wie auf deinen Aktionsleisten: Gifte und Zerhäckseln, Totems, Siegel und Auren, Rüstungen, Munition, Seelensplitter, Gesundheitssteine, Manasteine und Wasser, Inneres Feuer, Rufe und Haltungen.",
+        "Ja. Eine Reihe von Symbolen unter deinem Rahmen zeigt die eigenen Zauber deiner Klasse mit Abklingzeit und Aufladungen, wie auf deinen Aktionsleisten: Gifte und Zerhäckseln, Blitzschlagschild und Waffenverzauberungen, Siegel und Auren, Rüstungen, Munition, Seelensplitter, Gesundheitssteine, Manasteine und Wasser, Inneres Feuer, Rufe und Haltungen. Die Totems eines Schamanen bleiben in den Knöpfen des Spiels unter dem Rahmen.",
         "Im Kampf zeigt sie, was dann zählt. In Ruhe zeigt sie nur, was fehlt, endet oder knapp wird, mit orangem Rand und abgedunkeltem Symbol. Sie sagt dir nie, welchen Zauber du wirken sollst, und macht nie ein Geräusch. Ein Funke auf deiner Ressourcenleiste folgt dem Energietick von 2 Sekunden oder der 5-Sekunden-Regel deines Manas. Ein Druide in Bären- oder Katzengestalt behält sein Mana auf einer dritten Leiste im Blick, und die Stimmung des Begleiters eines Jägers steht neben seinem Rahmen, orange, wenn er Futter will. Alles liegt unter Einheitenrahmen, Klassenassistent, standardmäßig an, und die Reihe behält ihren Platz, auch wenn ein anderes Addon deinen Rahmen ausblendet."
       ]
     },
@@ -112,11 +112,20 @@
       }
     },
     {
+      "id": "keep",
+      "h2": "Was soll ich behalten, und was kann ich verkaufen oder zerstören?",
+      "paragraphs": [
+        "Am Fuß des Tooltips eines Gegenstands fällt Wanderer ein Urteil: behalten, mit dem, wofür er noch dient (deine Quest, deine Zauber, ein Beruf, dein Begleiter, ein anderer deiner Charaktere), oder für dich nicht mehr von Nutzen, mit dem Grund. Ein Gegenstand ohne bekannten Nutzen bekommt kein Urteil, und Gegenstände, die neu in WoW Forever sind, heißen nie nutzlos; sie tragen einen blauen Ring.",
+        "Sind deine Taschen voll, listet eine Karte, was gehen könnte, das am wenigsten Nützliche zuerst, und nichts verschwindet ohne deinen Klick. Verkaufst du von Hand einen noch nützlichen Gegenstand, kannst du ihn über einen Hinweis zurückkaufen; bevor du einen zerstörst, warnt es dich."
+      ]
+    },
+    {
       "id": "comfort",
       "h2": "Ein Addon, um Plunder zu verkaufen, zu reparieren, sofort zu plündern und per Doppelklick zu angeln?",
       "paragraphs": [
         "Wanderer verkauft bei Händlern deinen Plunder und repariert, plündert sofort mit dem automatischen Plündern des Spiels und lässt dich mit einem Doppel-Rechtsklick oder mit einer Taste oder Controller-Taste angeln, die auswirft und dann einholt, während das Schildchen über dem Schwimmer jeden Fang erzählt. Was du immer wieder kaufst (Pfeile, Wasser, Reagenzien), wird mit einem Klick erneut angeboten, und Lehrer bekommen einen Knopf Alles lernen.",
         "Kommst du in eine Stadt, fasst ein Hinweis zusammen, was dort auf dich wartet: Reparaturen, neue Zauber, deine Einkaufsliste, deine Post. Alles, was für dich handelt, lässt sich ausschalten, und mit gehaltener Umschalttaste bleibt immer alles von Hand. Hinweise kommen einer nach dem anderen, die der gleichen Art zu einem vereint: Ein Rechtsklick schließt den gezeigten, und der nächste kommt, und Umschalt mit Rechtsklick bringt diese Art zum Schweigen.",
+        "Das Kraut, die Ader, das Questobjekt oder die Truhe vor dir wird markiert: funkelnde Sterne, ein Schein, Ringe, eine Lichtsäule, aufsteigende Funken oder nur das Symbol des Spiels, mit einer Farbe je Art. Hell in Reichweite, gedämpft, wenn zu weit weg, grau, wenn deine Fertigkeit zu niedrig ist.",
         "Unter den Reitern eines Händlers sagt eine Zeile, woher deine üblichen Nachkäufe kommen: „Du kaufst oft nach“. Wanderer lernt sie von selbst aus dem, was du stapelweise kaufst und beim Weggehen bei dir trägst. Sie sind nicht deine Einkaufsliste, und der Tooltip erklärt, wie du einen vergessen lässt."
       ]
     },
@@ -163,12 +172,20 @@
       "paragraphs": [
         "Die Begrüßung führt dich Schritt für Schritt, jeder Schritt seitlich benannt, oder behält mit einem Klick die empfohlenen Einstellungen. Eine Begrüßung am Feuer bietet sechs Spielweisen an (der Neuling, der Wanderer, der Erzähler, der erfahrene Abenteurer, der Tiefenforscher, der Handwerker) und stellt nur für diesen Charakter ein, was passt, mit Rückgängig. Jede Einstellung ist voreingestellt, und jede Einstellung lässt sich ändern.",
         "Ein einziges Einstellungsfenster vereint die ganze Familie, mit einer Suche, einer Seite Was du geändert hast und Profilen pro Charakter und pro Art von Ort. Sechs Stile gestalten das Schildchen und die Tooltips einheitlich. Schaltest du Wanderer aus, bekommst du jede Spieleinstellung zurück, die es geändert hat.",
-        "Eine Seite Bild in den Einstellungen versammelt die Grafikeinstellungen des Spiels, auch die versteckten: Sichtweite, Gras, Schatten, Wasser, Wetter, Farben und Schärfe, größter Kameraabstand und HDR, mit vier Voreinstellungen, Niedrig, Mittel, Hoch und Extra. Die Begrüßung bietet dieselbe Wahl in einem Schritt Bild, in dem deine Einstellungen bleiben, solange du keine anderen nimmst. Die Wahl gilt für diesen Charakter, jeder Wert lässt sich auf deinen eigenen zurücksetzen, und im Kampf wird nichts geändert."
+        "Eine Seite Bild in den Einstellungen versammelt die Grafikeinstellungen des Spiels, auch die versteckten: Sichtweite, Gras, Schatten, Wasser, Wetter, Farben und Schärfe, größter Kameraabstand und HDR, mit vier Voreinstellungen, Niedrig, Mittel, Hoch und Extra. Die Begrüßung bietet dieselbe Wahl in einem Schritt Bild, in dem deine Einstellungen bleiben, solange du keine anderen nimmst. Die Wahl gilt für diesen Charakter, jeder Wert lässt sich auf deinen eigenen zurücksetzen, und im Kampf wird nichts geändert.",
+        "Live-Vorschauen neben den Einstellungen zeigen, was eine Wahl ändert, für die Beschriftung, Tooltips, Einheitenfenster, Aktionsleisten, Gespräche und Beute. Verlangt eine Änderung, die Oberfläche neu zu laden, bietet Wanderer das an."
       ],
       "image": {
         "file": "options-styles",
         "alt": "Die Optionen von Wanderer in den Einstellungen des Spiels, mit den vordefinierten Stilen und der Live-Vorschau des Schildchens"
       }
+    },
+    {
+      "id": "level",
+      "h2": "Was hat mir meine neue Stufe gebracht?",
+      "paragraphs": [
+        "Bei jeder neuen Stufe zeigt, sobald du nicht mehr kämpfst, eine Karte dein Porträt, deine Werte vom alten zum neuen Stand, die gewonnene Gesundheit, das Mana und die Talentpunkte und die Zeit, die die vorige Stufe gedauert hat. Mit Wanderer Training kommt dazu, was bei deinem Lehrer wartet. Sie verschwindet von selbst, und /wanderer level zeigt sie wieder."
+      ]
     },
     {
       "id": "characters",
@@ -234,7 +251,7 @@
       },
       {
         "q": "Ist Wanderer kostenlos?",
-        "a": "Ja, vollständig, und nichts verlässt dein Spiel: keine Verbindung zu anderen Spielern oder Websites."
+        "a": "Ja, vollständig. Nichts wird an eine Website geschickt. Nachrichten an andere Spieler gehen nur für Funktionen raus, die du nutzt oder einschaltest, etwa den Knopf zum Ebenenwechsel oder die Gildenfunktionen der Erweiterungen."
       },
       {
         "q": "Funktioniert es mit GatherMate2 und HandyNotes?",
@@ -298,7 +315,7 @@
   "mail": {
     "alt": "Logo von Wanderer Mail",
     "tagline": "Der Briefkasten",
-    "summary": "Eine Karte, die deinen Briefkasten zusammenfasst, die gewählten Briefe mit einem Klick genommen und deine Twinks in der Empfängerliste."
+    "summary": "Ein klares Briefkastenfenster: Briefe auf einen Blick sortiert, mit einem Klick genommen, und deine Twinks werden vorgeschlagen, wenn du schreibst."
   },
   "quests": {
     "alt": "Logo von Wanderer Quests: ein altes Questbuch mit einer leuchtenden goldenen Kompassrose auf dem Einband, daneben eine Kartennadel",
@@ -338,7 +355,7 @@
   "adventures": {
     "alt": "Logo von Wanderer Adventures: ein Steinportal mit Laterne, ein offenes Buch und Goldmünzen",
     "tagline": "Gruppen und Läufe",
-    "summary": "Ein Fenster für die Gruppensuche, Dungeons zuerst, und ein Buch, das sagt, was ein Dungeon oder eine Farmrunde pro Stunde bringt."
+    "summary": "Ein Fenster für die Gruppensuche, Dungeons zuerst, die Beute jedes Bosses und ein Buch, das sagt, was deine Ausflüge und Sitzungen einbringen."
   },
   "asked": {
     "kicker": "Schon da",
